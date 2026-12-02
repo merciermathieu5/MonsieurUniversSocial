@@ -24,21 +24,13 @@
 
 articles:
 
-  # ---------------- À JUGER ----------------
+  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2304395/alerte-los-angeles-inondations-el-nino"
     fiche: "04"
     media: "Radio-Canada"
     date: "2026-12-02"
     titre: "Alerte maximale à Los Angeles face aux risques d’inondations « potentiellement mortelles »"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2304267/femmes-autochtones-disparues-territoires"
-    fiche: "12"
-    media: "Radio-Canada"
-    date: "2026-12-01"
-    titre: "Femmes autochtones disparues ou assassinées : les trois territoires resserrent leurs liens"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2304373/agriculture-rendement-manitoba-elevage-marche"
@@ -46,7 +38,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-01"
     titre: "2025, une bonne année pour l’agriculture manitobaine"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2304190/port-quebec-electrification-quai-croisieres-ges"
@@ -54,15 +46,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-01"
     titre: "La Ville de Québec investit 3M $ pour électrifier le Port de Québec"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2304124/rimouski-parc-industriel-achat-terrain"
-    fiche: "09"
-    media: "Radio-Canada"
-    date: "2026-12-01"
-    titre: "La Ville de Rimouski achète un terrain pour 260 000 $ dans le parc industriel"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.journaldemontreal.com/2026/12/01/un-trace-dhydro-quebec-fait-monter-la-tension-dans-brome-missisquoi"
@@ -70,7 +54,7 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-01"
     titre: "Un tracé d'Hydro-Québec fait monter la tension dans Brome-Missisquoi"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2304202/serie-seismes-cb-expert-rassurant"
@@ -78,7 +62,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-01"
     titre: "Un expert se fait rassurant malgré les séismes ayant secoué les côtes du Pacifique"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.lapresse.ca/affaires/2026-12-01/opposition-citoyenne/un-projet-de-810-logements-deraille-a-brossard.php"
@@ -86,35 +70,9 @@ articles:
     media: "La Presse"
     date: "2026-12-01"
     titre: "Opposition citoyenne | Un projet de 810 logements déraille à Brossard"
-    garder: ""
+    garder: "O"
     note: ""
 
-  - adresse: "https://ici.radio-canada.ca/article/info/2304112/comptoir-alimentaire-baisse-dons-denrees"
-    fiche: "11"
-    media: "Radio-Canada"
-    date: "2026-11-30"
-    titre: "Insécurité alimentaire : les effets se font sentir à la Guignolée de Drummondville"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2304092/factures-electricite-augmentation-gouvernement-yukon"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-11-30"
-    titre: "Le Yukon annule la hausse des tarifs d’électricité prévue en janvier"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.lapresse.ca/international/etats-unis/2026-11-30/tempete-et-inondations/los-angeles-en-alerte-maximale.php"
-    fiche: "04"
-    media: "La Presse"
-    date: "2026-11-30"
-    titre: "Tempête et inondations | Los Angeles en alerte maximale"
-    garder: ""
-    note: ""
-
-
-  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2304030/centre-donnees-ontario-doug-ford"
     fiche: "07"
     media: "Radio-Canada"
@@ -144,6 +102,14 @@ articles:
     media: "Radio-Canada"
     date: "2026-11-30"
     titre: "Une hausse des revenus supérieure à l’augmentation de la fréquentation dans les hôtels"
+    garder: "O"
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/international/etats-unis/2026-11-30/tempete-et-inondations/los-angeles-en-alerte-maximale.php"
+    fiche: "04"
+    media: "La Presse"
+    date: "2026-11-30"
+    titre: "Tempête et inondations | Los Angeles en alerte maximale"
     garder: "O"
     note: ""
 
@@ -3837,11 +3803,35 @@ articles:
 
 
   # ---------------- REFUSÉS (N) ----------------
+  - adresse: "https://ici.radio-canada.ca/article/info/2304267/femmes-autochtones-disparues-territoires"
+    fiche: "12"
+    media: "Radio-Canada"
+    date: "2026-12-01"
+    titre: "Femmes autochtones disparues ou assassinées : les trois territoires resserrent leurs liens"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2304124/rimouski-parc-industriel-achat-terrain"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-01"
+    titre: "La Ville de Rimouski achète un terrain pour 260 000 $ dans le parc industriel"
+    garder: "N"
+    note: ""
+
   - adresse: "https://ici.radio-canada.ca/article/info/2303985/l200-route-175-neige-fermeture"
     fiche: "13"
     media: "Radio-Canada"
     date: "2026-11-30"
     titre: "Les routes 169 et 175 rouvertes dans la réserve faunique des Laurentides"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2304112/comptoir-alimentaire-baisse-dons-denrees"
+    fiche: "11"
+    media: "Radio-Canada"
+    date: "2026-11-30"
+    titre: "Insécurité alimentaire : les effets se font sentir à la Guignolée de Drummondville"
     garder: "N"
     note: ""
 
@@ -3882,6 +3872,14 @@ articles:
     media: "Radio-Canada"
     date: "2026-11-30"
     titre: "Le Bureau de la concurrence du Canada mène un vaste examen sur la chaîne d’approvisionnement alimentaire canadienne et vous pouvez y participer!"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2304092/factures-electricite-augmentation-gouvernement-yukon"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-11-30"
+    titre: "Le Yukon annule la hausse des tarifs d’électricité prévue en janvier"
     garder: "N"
     note: ""
 
