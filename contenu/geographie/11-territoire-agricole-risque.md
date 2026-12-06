@@ -324,9 +324,10 @@ développement explique que lors d'événements météorologiques extrêmes, une
 telle ceinture verte peut faire la différence entre la vie et la mort.
 
 ::: savais-tu
-Une comparaison résume tout. Le cyclone de 1960 n'a fait aucune victime au
-Bangladesh. Celui de 1991 en a fait environ 138 000. Entre ces deux dates,
-190 000 hectares de mangroves avaient été rasés.
+Entre 1960 et 1991, environ 190 000 hectares de mangroves ont été rasés sur
+les côtes du Bangladesh. Le cyclone de 1991 y a fait environ 138 000 victimes :
+sans la muraille verte, l'onde de tempête pénètre beaucoup plus loin dans les
+terres.
 :::
 
 La mangrove semble aujourd'hui atteindre ses limites. La coupe illégale du
