@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block titre %}Page introuvable | {{ site.titre }}{% endblock %}
+
+{# Servie par Cloudflare Pages, avec le code 404, pour toute adresse qui ne
+   correspond a aucun fichier. build.py la rend avec base vide : ses liens
+   sont absolus, car elle peut s'afficher a n'importe quelle profondeur. #}
+{% block corps %}
+<article class="page">
+
+  <header class="entete entete--page">
+    <div class="entete__interieur">
+      <p class="fil">Erreur 404</p>
+      <h1>Page introuvable</h1>
+      <p class="chapeau">Cette adresse ne mène à aucune page du site. Elle a peut-être été déplacée ou mal recopiée.</p>
+    </div>
+  </header>
+
+  <div class="page__corps">
+    <div class="texte">
+      <p>Tu peux repartir de l'une de ces pages :</p>
+      <ul>
+        <li><a href="/">Accueil</a></li>
+        {% for cle, s in sections.items() %}
+        <li><a href="/{{ cle }}/">{{ s.titre }}</a></li>
+        {% endfor %}
+        <li><a href="/ressources.html">Ressources pédagogiques</a></li>
+        <li><a href="/actualite.html">Actualité</a></li>
+      </ul>
+    </div>
+  </div>
+
+</article>
+{% endblock %}

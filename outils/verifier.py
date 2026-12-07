@@ -579,13 +579,17 @@ def adresse_attendue(page: Path) -> str:
 
     docs/ est la racine du site publié, donc le chemin du fichier est déjà
     l'adresse, à ceci près qu'un index.html ne s'écrit jamais : il se dit par
-    le dossier qui le contient, barre oblique finale comprise.
+    le dossier qui le contient, barre oblique finale comprise. Les autres
+    pages perdent leur extension .html, comme Cloudflare Pages les sert :
+    il redirige chaque adresse en .html vers sa forme sans extension.
     """
     relatif = page.relative_to(DOCS).as_posix()
     if relatif == "index.html":
         return "/"
     if relatif.endswith("/index.html"):
         return "/" + relatif[: -len("index.html")]
+    if relatif.endswith(".html"):
+        relatif = relatif[: -len(".html")]
     return "/" + relatif
 
 
@@ -728,7 +732,7 @@ def controler_canonique(reseau: bool = True) -> tuple[list[str], str]:
     # Les interfaces d'administration sont copiées telles quelles, portent
     # noindex et n'ont pas de canonique. Elles sont hors du contrôle.
     pages = [p for p in sorted(DOCS.rglob("*.html"))
-             if not p.name.startswith("admin-")]
+             if not p.name.startswith("admin-") and p.name != "404.html"]
     attendues = []
     for page in pages:
         court = page.relative_to(DOCS).as_posix()
