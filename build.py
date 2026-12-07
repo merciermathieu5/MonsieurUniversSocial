@@ -572,7 +572,13 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     # Les adresses canoniques des pages construites, dans l'ordre de
     # construction. Elles servent au sitemap et, une par une, a la balise
     # <link rel="canonical"> posee par theme/base.html. Toujours absolues,
-    # toujours sans index.html : c'est docs/ qui est la racine du site publie.
+    # toujours sans index.html et sans extension .html : Cloudflare Pages
+    # redirige (308) chaque adresse en .html vers sa forme sans extension.
+    # Une canonique en .html designait donc une adresse qui redirige vers la
+    # page meme qui la declare. Google ecartait la page servie comme simple
+    # « autre page » et ne gardait pas l'autre, qui redirige (decembre 2026).
+    # Les liens internes gardent .html : ils fonctionnent ainsi hors ligne et
+    # avec --servir, et Cloudflare les redirige sans dommage.
     adresses: list[str] = []
 
     # Toutes les ecritures ci-dessous passent newline="\n". Sans ca, Python
@@ -603,9 +609,9 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
             (dossier / f"{fiche['nom']}.html").write_text(
                 gabarit_fiche.render(**contexte, section=section,
                                      fiche=fiche, base="..",
-                                     canonique=f"/{cle}/{fiche['nom']}.html"),
+                                     canonique=f"/{cle}/{fiche['nom']}"),
                 encoding="utf-8", newline="\n")
-            adresses.append(f"/{cle}/{fiche['nom']}.html")
+            adresses.append(f"/{cle}/{fiche['nom']}")
             total += 1
 
     # Pages hors matière. Elles sortent à la racine, à côté de l'accueil, et
@@ -618,9 +624,9 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
         page = lire_page(chemin, credits)
         (sortie / f"{page['nom']}.html").write_text(
             gabarit_page.render(**contexte, page=page, base=".",
-                                canonique=f"/{page['nom']}.html"),
+                                canonique=f"/{page['nom']}"),
             encoding="utf-8", newline="\n")
-        adresses.append(f"/{page['nom']}.html")
+        adresses.append(f"/{page['nom']}")
         pages += 1
 
     shutil.copy2(THEME / "style.css", sortie / "style.css")
@@ -636,6 +642,20 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
         if copies or retires:
             print(f"  medias : {copies} copiée(s), {retires} retirée(s)")
     (sortie / ".nojekyll").write_text("", encoding="utf-8", newline="\n")
+
+    # Page 404. Sans 404.html a la racine, Cloudflare Pages traite le site
+    # comme une application d'une seule page : toute adresse inconnue recoit
+    # l'accueil avec un code 200. Comme l'accueil n'a que des liens relatifs
+    # (./histoire/), chaque adresse inventee en engendrait d'autres, plus
+    # profondes, et Google explorait des chemins comme
+    # /medias/03-ville-patrimoniale/histoire/geographie/actualite.html.
+    # Avec ce fichier, une adresse inconnue repond 404. Ses liens sont
+    # absolus (base vide), puisqu'elle peut s'afficher a n'importe quelle
+    # profondeur, et elle porte noindex sans canonique. Hors sitemap.
+    (sortie / "404.html").write_text(
+        env.get_template("404.html").render(**contexte, base="",
+                                            introuvable=True),
+        encoding="utf-8", newline="\n")
 
     # Sitemap et robots.txt. Ils sont regeneres comme le reste : le sitemap ne
     # peut donc pas se desynchroniser des pages reellement construites.

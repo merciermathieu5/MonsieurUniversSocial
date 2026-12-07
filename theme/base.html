@@ -6,12 +6,16 @@
 <title>{% block titre %}{{ site.titre }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
 {# L'URL canonique est fournie par build.py a chaque rendu. Elle est absolue,
-   en https, sans www et sans index.html, sur l'hote declare dans site.yml :
+   en https, sans www, sans index.html et sans .html, sur l'hote declare dans site.yml :
    c'est la seule adresse que les moteurs doivent retenir pour cette page.
    Trois adresses servent le meme site, le domaine nu, le www et
    merciermathieu5.github.io : cette balise est ce qui dit a Google que la
    premiere est la bonne. outils/verifier.py la controle avant publication. #}
+{% if introuvable %}
+<meta name="robots" content="noindex">
+{% else %}
 <link rel="canonical" href="{{ site.url }}{{ canonique|default('/') }}">
+{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
