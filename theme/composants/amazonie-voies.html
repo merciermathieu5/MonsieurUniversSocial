@@ -1,0 +1,200 @@
+<section class="av" id="amazonie-voies" aria-label="Situer les voies de protection de l'Amazonie entre protéger et exploiter">
+<style>
+.av { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.av .av__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.av .av__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
+.av .av__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.av .av__corps { padding: 1rem 1.2rem 1.2rem; }
+.av .av__echelle, .av .av__ligne { display: grid; grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr); gap: .4rem 1.2rem; align-items: center; }
+.av .av__echelle { margin-bottom: .3rem; }
+.av .av__poles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); font-family: var(--donnee); font-size: .64rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-doux); line-height: 1.3; }
+.av .av__poles span { text-align: center; }
+.av .av__poles span:first-child { text-align: left; }
+.av .av__poles span:last-child { text-align: right; }
+.av .av__liste { list-style: none; margin: 0; padding: 0; }
+.av .av__liste > li { margin: 0; padding: .7rem 0; border-top: 1px solid var(--trait); }
+.av .av__liste > li::before { display: none; }
+.av .av__nom { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .9rem; color: var(--encre); line-height: 1.35; }
+.av .av__piste { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); justify-items: center; }
+.av .av__piste::before { content: ""; position: absolute; left: 10%; right: 10%; top: 50%; border-top: 2px solid var(--trait); }
+.av .av__cran { position: relative; width: 1.9rem; height: 1.9rem; border-radius: 50%; border: 2px solid var(--encre-pale); background: var(--surface); cursor: pointer; padding: 0; transition: background .15s, border-color .15s, transform .15s; }
+.av .av__cran:hover { border-color: var(--matiere); transform: scale(1.08); }
+.av .av__cran:focus-visible { outline: 3px solid var(--matiere); outline-offset: 2px; }
+.av .av__cran[aria-checked="true"] { background: var(--encre); border-color: var(--encre); }
+.av .av__cran.est-repere::after { content: ""; position: absolute; inset: -7px; border: 2px dashed var(--matiere-fonce); border-radius: 50%; }
+.av .av__lecture { grid-column: 2; margin: .5rem 0 0; padding: .6rem .85rem; border-left: 3px solid var(--matiere); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .9rem; line-height: 1.55; color: var(--encre); }
+.av .av__lecture[hidden] { display: none; }
+.av .av__ecart { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-doux); margin-bottom: .2rem; }
+.av .av__barre { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--trait); }
+.av .av__progres { margin: 0; font-family: var(--donnee); font-size: .72rem; color: var(--encre-doux); }
+.av .av__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; line-height: 1.25; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.av .av__bouton:hover:not(:disabled) { color: var(--matiere-fonce); background: var(--matiere-voile); }
+.av .av__bouton--plein { color: #fff; background: var(--matiere); border-color: var(--matiere); }
+.av .av__bouton--plein:hover:not(:disabled) { color: #fff; background: var(--matiere-fonce); }
+.av .av__bouton:disabled { opacity: .5; cursor: default; }
+.av .av__bilan { margin: 1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.6; }
+.av .av__bilan[hidden] { display: none; }
+.av .av__bilan strong { color: var(--matiere-fonce); }
+html[data-sombre="on"] .av .av__entete { background: var(--matiere-voile); }
+html[data-sombre="on"] .av .av__titre { color: var(--encre); }
+html[data-sombre="on"] .av .av__consigne { color: var(--encre-pale); }
+html[data-sombre="on"] .av .av__bouton--plein, html[data-sombre="on"] .av .av__bouton--plein:hover:not(:disabled) { color: #10171F; }
+html[data-sombre="on"] .av .av__bilan strong { color: var(--encre); }
+@media (max-width: 40rem) {
+  .av .av__corps { padding: .9rem .9rem 1rem; }
+  .av .av__echelle, .av .av__ligne { grid-template-columns: minmax(0, 1fr); }
+  .av .av__echelle > span:first-child { display: none; }
+  .av .av__lecture { grid-column: 1; }
+}
+@media print {
+  .av { border-color: #000; }
+  .av .av__entete { background: none; color: #000; border-bottom: 1px solid #000; }
+  .av .av__titre, .av .av__consigne { color: #000; }
+  .av .av__barre, .av .av__lecture, .av .av__bilan { display: none !important; }
+  .av .av__cran { border-color: #000; background: #fff !important; }
+  .av .av__cran.est-repere::after { display: none; }
+  .av .av__liste > li { page-break-inside: avoid; }
+}
+</style>
+
+<div class="av__entete">
+  <p class="av__titre" role="heading" aria-level="3">Entre protéger et exploiter</p>
+  <p class="av__consigne">Place chaque voie sur la ligne</p>
+</div>
+
+<div class="av__corps">
+  <div class="av__echelle" aria-hidden="true">
+    <span></span>
+    <div class="av__poles"><span>Protéger intégralement</span><span></span><span>Exploiter durablement</span><span></span><span>Exploiter librement</span></div>
+  </div>
+  <ul class="av__liste"></ul>
+  <div class="av__barre">
+    <p class="av__progres" aria-live="polite"></p>
+    <button type="button" class="av__bouton av__bouton--plein av__comparer" disabled>Comparer avec une lecture possible</button>
+    <button type="button" class="av__bouton av__recommencer">Recommencer</button>
+  </div>
+  <p class="av__bilan" hidden><strong>À retenir. </strong>Il n'y a pas une seule bonne réponse : ce qui compte, c'est de pouvoir justifier la place que tu donnes à chaque voie. Remarque aussi qu'aucune voie ne se trouve à l'extrémité « Exploiter librement ». C'est ce qui arrive quand aucune d'elles ne s'applique.</p>
+</div>
+
+<script>
+(function () {
+  var racine = document.getElementById("amazonie-voies");
+  if (!racine) { return; }
+  var positions = ["Protéger intégralement", "Plutôt protéger", "Exploiter durablement", "Plutôt exploiter", "Exploiter librement"];
+  var voies = [
+    { nom: "Le projet agroécologique de la transamazonienne", repere: 4,
+      lecture: "Il vise des pratiques agricoles plus durables là où la forêt a déjà reculé, le long de la route. On continue d'exploiter le territoire, mais en limitant les dégâts." },
+    { nom: "Les réserves écologiques", repere: 1,
+      lecture: "On met un secteur à l'abri de l'exploitation, surtout pour l'étudier. C'est la protection la plus stricte, mais rien ne change à l'extérieur de ses limites." },
+    { nom: "Les territoires autochtones", repere: 2,
+      lecture: "Des peuples y vivent, y chassent, y pêchent et y cultivent. Leur présence freine pourtant la déforestation : on protège la forêt en l'habitant." },
+    { nom: "L'écotourisme à Mamirauá", repere: 3,
+      lecture: "On tire un revenu de la forêt sans abattre d'arbres, avec des aménagements légers et un nombre limité de visiteurs. Tout tourisme laisse cependant des traces." },
+    { nom: "La certification FSC", repere: 4,
+      lecture: "On coupe bel et bien des arbres pour les vendre, mais en suivant des règles de gestion responsable." },
+    { nom: "Le moratoire du soja", repere: 4,
+      lecture: "Le soja continue de s'étendre, mais seulement sur des terres déjà déboisées. L'accord limite les dégâts sans freiner la production." },
+    { nom: "La pêche gérée du pirarucu", repere: 3,
+      lecture: "On prélève une ressource, mais seulement la part qu'elle peut renouveler, à partir de comptages faits chaque année." },
+    { nom: "Le fonds TFFF", repere: 2,
+      lecture: "Le fonds n'exploite rien : il paie les pays qui gardent leur forêt debout, pour que la protection rapporte davantage que la coupe." }
+  ];
+
+  var liste = racine.querySelector(".av__liste");
+  var progres = racine.querySelector(".av__progres");
+  var comparer = racine.querySelector(".av__comparer");
+  var recommencer = racine.querySelector(".av__recommencer");
+  var bilan = racine.querySelector(".av__bilan");
+  var choix = voies.map(function () { return 0; });
+  var compare = false;
+
+  function majProgres() {
+    var placees = choix.filter(function (c) { return c > 0; }).length;
+    progres.textContent = placees + " voie" + (placees > 1 ? "s" : "") + " placée" + (placees > 1 ? "s" : "") + " sur " + voies.length;
+    comparer.disabled = placees < voies.length;
+  }
+
+  function ecart(choisi, repere) {
+    var d = Math.abs(choisi - repere);
+    if (d === 0) { return "Même place que la lecture proposée"; }
+    return "Écart de " + d + " cran" + (d > 1 ? "s" : "") + " : justifie ton choix";
+  }
+
+  function afficherLecture(index) {
+    var item = liste.children[index];
+    var crans = item.querySelectorAll(".av__cran");
+    var boite = item.querySelector(".av__lecture");
+    Array.prototype.forEach.call(crans, function (cran, rang) {
+      cran.classList.toggle("est-repere", compare && rang + 1 === voies[index].repere);
+    });
+    if (!compare) { boite.hidden = true; return; }
+    boite.querySelector(".av__ecart").textContent = ecart(choix[index], voies[index].repere);
+    boite.querySelector(".av__texte").textContent = voies[index].lecture;
+    boite.hidden = false;
+  }
+
+  voies.forEach(function (voie, index) {
+    var item = document.createElement("li");
+    item.className = "av__ligne";
+    var nom = document.createElement("p");
+    nom.className = "av__nom";
+    nom.id = "av-nom-" + index;
+    nom.textContent = voie.nom;
+    var piste = document.createElement("div");
+    piste.className = "av__piste";
+    piste.setAttribute("role", "radiogroup");
+    piste.setAttribute("aria-labelledby", nom.id);
+    positions.forEach(function (libelle, rang) {
+      var cran = document.createElement("button");
+      cran.type = "button";
+      cran.className = "av__cran";
+      cran.setAttribute("role", "radio");
+      cran.setAttribute("aria-checked", "false");
+      cran.setAttribute("aria-label", (rang + 1) + " sur 5 : " + libelle);
+      cran.title = libelle;
+      cran.addEventListener("click", function () {
+        choix[index] = rang + 1;
+        Array.prototype.forEach.call(piste.children, function (autre, r) {
+          autre.setAttribute("aria-checked", r === rang ? "true" : "false");
+        });
+        majProgres();
+        if (compare) { afficherLecture(index); }
+      });
+      piste.appendChild(cran);
+    });
+    var lecture = document.createElement("p");
+    lecture.className = "av__lecture";
+    lecture.hidden = true;
+    var etiquette = document.createElement("span");
+    etiquette.className = "av__ecart";
+    var texte = document.createElement("span");
+    texte.className = "av__texte";
+    lecture.appendChild(etiquette);
+    lecture.appendChild(texte);
+    item.appendChild(nom);
+    item.appendChild(piste);
+    item.appendChild(lecture);
+    liste.appendChild(item);
+  });
+
+  comparer.addEventListener("click", function () {
+    compare = true;
+    voies.forEach(function (voie, index) { afficherLecture(index); });
+    bilan.hidden = false;
+  });
+
+  recommencer.addEventListener("click", function () {
+    compare = false;
+    choix = voies.map(function () { return 0; });
+    Array.prototype.forEach.call(liste.querySelectorAll(".av__cran"), function (cran) {
+      cran.setAttribute("aria-checked", "false");
+    });
+    voies.forEach(function (voie, index) { afficherLecture(index); });
+    bilan.hidden = true;
+    majProgres();
+  });
+
+  majProgres();
+})();
+</script>
+</section>

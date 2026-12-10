@@ -556,10 +556,48 @@ remonter.
 
 ## Protéger l'Amazonie
 
-La protection de l'Amazonie et son exploitation responsable sont réclamées par
-plusieurs acteurs : les écologistes, les peuples autochtones, les entrepreneurs
-forestiers et les agriculteurs. Ils ne s'entendent pas sur les moyens, mais trois
-voies se sont ouvertes.
+Plusieurs acteurs réclament la protection de l'Amazonie ou son exploitation
+responsable : les écologistes, les peuples autochtones, les communautés
+riveraines, les entrepreneurs forestiers, les agriculteurs et le gouvernement
+brésilien. Ils n'attendent pas la même chose de la forêt et ne s'entendent donc
+pas sur les moyens. Plusieurs voies se sont ouvertes.
+
+### Pourquoi c'est urgent
+
+Une étude publiée dans la revue *Nature* en mai 2026 a calculé jusqu'où la forêt
+peut reculer avant de changer de nature. Si la déforestation atteint 22 à 28 % de
+l'Amazonie et que le réchauffement de la planète atteint 1,5 à 1,9 degré, de 62 à
+77 % de la forêt pourrait se dégrader ou basculer vers un état de savane. Le
+mécanisme tient à l'eau. Les arbres de l'Amazonie produisent une bonne partie de
+leur propre pluie en rejetant de l'humidité dans l'air. Quand on coupe la forêt
+à un endroit, des régions situées des centaines de kilomètres plus loin reçoivent
+moins de pluie et s'affaiblissent à leur tour.
+
+Or, environ 17 à 18 % de la forêt a déjà disparu, comme le montre la
+[section précédente](#la-deforestation-une-courbe-qui-sinverse). Il reste donc
+peu de marge avant d'atteindre le seuil. C'est ce qui donne son poids à chaque
+point de pourcentage gagné ou perdu.
+
+Source : Wunderling et collab., revue *Nature*, 2026
+{: .source-texte }
+
+### Qui veut quoi
+
+Avant de comparer les solutions, il faut savoir qui les porte. Chaque acteur
+défend ses intérêts et privilégie les moyens qui les servent.
+
+| Acteur | Ce qu'il veut | Le moyen qu'il privilégie | Ce qu'il craint |
+|---|---|---|---|
+| Les peuples autochtones | Garder leur territoire et leur mode de vie | La reconnaissance légale de leurs terres et leur surveillance | L'accaparement de terres et les invasions |
+| Les communautés riveraines | Vivre de la pêche, de l'agriculture familiale et du tourisme | La gestion de leurs ressources par elles-mêmes | Dépendre d'une seule activité |
+| Les écologistes | Freiner la déforestation et protéger la biodiversité | Les réserves et la pression sur les entreprises | L'abandon des accords qui protègent la forêt |
+| Les agriculteurs et les éleveurs | Étendre leurs champs et leurs pâturages pour vendre davantage | Le défrichement et l'assouplissement des règles | Des règles qui limitent leurs terres et leurs ventes |
+| Les entrepreneurs forestiers | Récolter et vendre du bois | Les permis de coupe et la certification | Perdre l'accès à la ressource |
+| Le gouvernement brésilien | Concilier la croissance économique et la protection de la forêt | Les lois, les contrôles et les fonds internationaux | Être accusé de freiner l'économie ou de laisser détruire la forêt |
+
+Ce tableau simplifie les positions : à l'intérieur d'un même groupe, tout le
+monde ne pense pas de la même façon. Garde-le sous les yeux en lisant les voies
+qui suivent et demande-toi chaque fois qui y gagne et qui y perd.
 
 ### Le projet agroécologique de la transamazonienne
 
@@ -577,9 +615,28 @@ Source : Alloprof
 La forêt reste le principal moteur économique de l'Amazonie. Le Brésil a créé des
 réserves écologiques pour protéger certains secteurs, surtout afin d'étudier ce
 milieu encore mal connu. Les limites d'exploitation et les habitudes de coupe
-n'ont pas été modifiées pour autant à l'extérieur de ces réserves. Certaines
-compagnies forestières ont tout de même obtenu la certification FSC, qui atteste
-d'une gestion responsable.
+n'ont pas été modifiées pour autant à l'extérieur de ces réserves.
+
+### Les territoires autochtones
+
+Une autre voie ne consiste pas à vider la forêt de ses habitants, mais à
+reconnaître les droits de ceux qui y vivent déjà. Les images satellites en
+montrent l'effet. MapBiomas, un réseau brésilien qui suit l'évolution de la
+végétation par satellite, a comparé les terres du pays sur trente ans. Les
+territoires autochtones ont perdu environ 1 % de leur végétation naturelle,
+contre 20,6 % pour les terres privées. Entre 1990 et 2020, le Brésil a perdu 69
+millions d'hectares de végétation naturelle, dont à peine 1,1 million dans les
+territoires autochtones.
+
+Cette voie a aussi ses limites. L'exemple des
+[Uru-Eu-Wau-Wau](#les-uru-eu-wau-wau-gardiens-dun-territoire) montre qu'un
+territoire reconnu doit encore être défendu contre les envahisseurs. De plus, le
+cadre adopté par le Congrès brésilien, présenté dans la
+[section précédente](#ce-qui-explique-le-retournement), ralentit la
+reconnaissance de nouveaux territoires.
+
+Source : MapBiomas
+{: .source-texte }
 
 ### L'écotourisme
 
@@ -635,18 +692,113 @@ Mendonça a abandonné l'exploitation forestière pour fonder une entreprise
 d'écotourisme. Le même homme, la même forêt, deux façons d'en vivre.
 :::
 
+### Exploiter autrement
+
+Certaines solutions ne cherchent pas à fermer la forêt. Elles visent plutôt à
+changer la façon de l'exploiter ou d'acheter ce qu'elle produit.
+
+#### La certification FSC
+
+Certaines compagnies forestières ont obtenu la certification FSC, pour Forest
+Stewardship Council, qui atteste d'une gestion responsable de la forêt. Le logo
+FSC, apposé sur le bois ou le papier, permet à l'acheteur de reconnaître les
+produits qui en proviennent. C'est donc le consommateur qui, par ses choix,
+pousse les entreprises à mieux gérer la ressource.
+
+#### Le moratoire du soja
+
+Le moratoire du soja montre ce qu'un accord commercial peut accomplir, mais aussi
+à quel point il reste fragile. En 2006, l'organisation Greenpeace révèle que du
+soja cultivé sur des terres récemment déboisées sert à nourrir le bétail de
+grandes chaînes de restauration rapide. Sous la pression, les négociants de soja
+signent la même année un pacte volontaire, le moratoire du soja. Ensemble, ils
+achètent environ 90 % du soja de l'Amazonie brésilienne. Ils s'engagent à ne pas
+acheter ni financer de soja cultivé sur des terres déboisées après juillet 2008.
+
+L'effet est spectaculaire. Au début du moratoire, près du tiers de l'expansion du
+soja en Amazonie se faisait en abattant directement la forêt. Une fois l'accord
+en place, la déforestation liée aux nouveaux champs de soja tombe presque à zéro.
+
+Puis l'accord s'effondre. Le 1er janvier 2026 entre en vigueur une loi de l'État
+du Mato Grosso, le plus grand producteur de soja du Brésil, qui retire ses
+avantages fiscaux aux entreprises qui respectent encore le moratoire. Quelques
+jours plus tard, l'association des grands négociants de soja annonce qu'elle
+quitte le pacte et la plupart des entreprises l'abandonnent au début de 2026.
+Selon une analyse publiée dans la revue *Science* en juillet 2026, cette fin
+pourrait entraîner la coupe d'au moins 1,4 million d'hectares de forêt d'ici
+2035.
+
+Attention à qui produit les chiffres. Deux des six auteurs de l'analyse de
+*Science* travaillent pour Greenpeace et pour le WWF, des organisations qui
+défendent le moratoire. Cela ne veut pas dire que leurs chiffres sont faux : les
+autres auteurs sont des chercheurs universitaires et l'analyse paraît dans une
+revue scientifique reconnue. Mais un bon géographe se demande toujours qui
+parle et pourquoi.
+
+Source : Greenpeace; Reporterre; Rausch et collab., revue *Science*, 2026
+{: .source-texte }
+
+#### La pêche gérée du pirarucu
+
+Dans la réserve de Mamirauá, présentée plus haut, on exploite aussi la forêt
+inondée sans la vider. Le pirarucu, l'un des plus grands poissons d'eau douce du
+monde, avait presque disparu de plusieurs secteurs de l'Amazonie à cause de la
+surpêche. Depuis 1999, les pêcheurs de la réserve comptent eux-mêmes les poissons
+de chaque lac. Comme le pirarucu doit remonter à la surface pour respirer, un
+pêcheur entraîné peut le repérer et le compter. Les autorités fixent ensuite un
+quota : on ne pêche qu'une partie des poissons recensés.
+
+Les résultats ont été rapides. Entre 1999 et 2006, le nombre de pirarucus dans
+les lacs gérés a été multiplié par neuf, passant d'environ 2 200 à 20 650
+poissons. Les quotas de pêche, eux, ont été multipliés par dix. Ce qui protège ici
+la ressource, ce n'est pas une interdiction, c'est l'intérêt des pêcheurs, qui
+gagnent davantage quand le poisson abonde.
+
+Source : Castello et collab., 2009
+{: .source-texte }
+
+### Payer pour garder la forêt debout
+
+Pour beaucoup de propriétaires, une forêt rapporte davantage une fois coupée que
+debout. Le Brésil a voulu renverser ce calcul. Le 6 novembre 2025, à Belém, lors du
+sommet des chefs d'État qui ouvre la COP30, il lance un fonds appelé en anglais Tropical Forest
+Forever Facility, ou TFFF, qu'on peut traduire par « Fonds Forêts tropicales
+pour toujours ». Le principe : verser chaque année de l'argent aux pays qui
+conservent leurs forêts tropicales, jusqu'à 74 pays au total. Au moins 20 % des
+sommes doivent aller directement aux peuples autochtones et aux communautés
+locales.
+
+Le fonds vise à réunir 125 milliards de dollars, dont 25 milliards provenant des
+États et le reste d'investisseurs privés. À la COP30, il n'a obtenu que 6,7
+milliards de dollars des pays donateurs, moins du quart des 25 milliards
+attendus. Comme le Fonds Amazonie présenté dans la
+[section précédente](#ce-qui-explique-le-retournement), cette voie dépend donc de
+la volonté des pays donateurs et des investisseurs.
+
+Source : ONU Info; Mongabay
+{: .source-texte }
+
+### Situer les voies
+
+Toutes ces voies ne se situent pas au même endroit entre protéger la forêt et
+l'exploiter. Place chacune sur la ligne, puis compare tes choix avec une lecture
+possible.
+
+::: composant amazonie-voies
+
 ::: note
-Une étude publiée dans la revue *Nature* en mai 2026 avance que les deux tiers de
-la forêt amazonienne pourraient basculer vers un état de savane si le
-réchauffement dépasse 1,5 à 1,9 degré et si la déforestation atteint 22 à 28 % du
-territoire. On approche donc d'un seuil au-delà duquel la forêt ne se
-régénérerait plus d'elle-même. C'est ce qui donne son poids à chaque point de
-pourcentage gagné ou perdu.
+Protéger l'Amazonie ne se résume pas à interdire. Les voies les plus solides
+associent à la protection les gens qui vivent de la forêt : les peuples
+autochtones qui défendent leur territoire, les riverains de Mamirauá qui gèrent
+leur pêche et leur tourisme. Les accords commerciaux et l'argent international
+peuvent changer le calcul des producteurs, mais ils restent fragiles, comme le
+montre la fin du moratoire du soja. Et le temps presse : la forêt approche d'un
+seuil au-delà duquel elle ne se régénérerait plus d'elle-même.
 :::
 
 ::: questions
-1. Parmi les trois voies présentées, laquelle te semble la plus efficace? Nomme
-   qui pourrait s'y opposer et pourquoi.
+1. Parmi les voies présentées, laquelle te semble la plus efficace? À l'aide du
+   tableau des acteurs, nomme qui pourrait s'y opposer et pourquoi.
 2. L'écotourisme demande des aménagements. Explique la contradiction apparente,
    puis comment on essaie de la résoudre.
 :::
@@ -661,3 +813,13 @@ pourcentage gagné ou perdu.
 - [FAO, les forêts et la biodiversité](https://www.fao.org/3/cb5879fr/cb5879fr.pdf)
 - [Climats et voyages, le climat de Manaus (normales 1991-2020)](https://www.climatsetvoyages.com/climat/bresil/manaus)
 - [Wittmann et collab. (2022), les forêts inondées d'Amazonie, várzea et igapó](https://www.mdpi.com/2073-4441/14/21/3360)
+- [Wunderling et collab. (2026), la déforestation abaisse le seuil climatique de l'Amazonie, revue Nature](https://doi.org/10.1038/s41586-026-10456-0)
+- [MapBiomas, les territoires autochtones freinent la déforestation au Brésil](https://brasil.mapbiomas.org/en/?p=2210)
+- [Greenpeace, le moratoire sur le soja en Amazonie doit être défendu](https://www.greenpeace.org/luxembourg/fr/actualites/26945/le-moratoire-sur-le-soja-en-amazonie-doit-etre-defendu/)
+- [Reporterre, les géants du soja quittent le moratoire contre la déforestation (janvier 2026)](https://reporterre.net/Amazonie-les-geants-du-soja-quittent-le-moratoire-contre-la-deforestation)
+- [Rausch et collab. (2026), l'essor et la chute du moratoire du soja, revue Science](https://doi.org/10.1126/science.aeg5368)
+- [Castello et collab. (2009), la gestion de la pêche du pirarucu dans la réserve de Mamirauá](https://agris.fao.org/search/en/records/65de62786eef00c2cea07eb4)
+- [ONU Info, le Brésil lance le fonds Tropical Forests Forever (novembre 2025)](https://news.un.org/en/story/2025/11/1166290)
+- [Mongabay, un projet de fonds de 125 milliards pour les forêts tropicales (septembre 2025)](https://news.mongabay.com/2025/09/brazil-leads-push-for-novel-forest-finance-mechanism-ahead-of-cop30-summit/)
+- [Mongabay, les débuts du fonds à la COP30 (novembre 2025)](https://news.mongabay.com/2025/11/brazils-forest-fund-faces-a-slow-takeoff-at-cop30-despite-initial-support/)
+- [Business and Human Rights Resource Centre, 20 % du fonds réservés aux peuples autochtones et aux communautés locales](https://www.business-humanrights.org/en/latest-news/cop30-brazil-launches-tropical-forests-forever-facility-to-compensate-countries-for-conservation-and-saves-20-for-indigenous-peoples-and-traditional-communities/)
