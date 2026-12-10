@@ -564,7 +564,7 @@ pas sur les moyens. Plusieurs voies se sont ouvertes.
 
 ### Pourquoi c'est urgent
 
-![Une sécheresse sévère dans l'Amazonie brésilienne, près de Tefé](../medias/06-territoire-forestier/secheresse-tefe.jpg)
+![Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge](../medias/06-territoire-forestier/secheresse-tefe.jpg)
 
 Une étude publiée dans la revue *Nature* en mai 2026 a calculé jusqu'où la forêt
 peut reculer avant de changer de nature. Si la déforestation atteint 22 à 28 % de
@@ -623,7 +623,7 @@ n'ont pas été modifiées pour autant à l'extérieur de ces réserves.
 
 ### Les territoires autochtones
 
-![Le territoire autochtone du Xingu, au Mato Grosso, entouré de terres déboisées, vu par satellite en 2022](../medias/06-territoire-forestier/xingu-satellite.jpg)
+![Le territoire autochtone du Xingu, au Mato Grosso, vu par satellite en mai 2022 : le bloc de forêt vert foncé au centre est entouré de terres déboisées](../medias/06-territoire-forestier/xingu-satellite.jpg)
 
 Une autre voie ne consiste pas à vider la forêt de ses habitants, mais à
 reconnaître les droits de ceux qui y vivent déjà. Les images satellites en
