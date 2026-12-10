@@ -564,6 +564,8 @@ pas sur les moyens. Plusieurs voies se sont ouvertes.
 
 ### Pourquoi c'est urgent
 
+![Une sécheresse sévère dans l'Amazonie brésilienne, près de Tefé](../medias/06-territoire-forestier/secheresse-tefe.jpg)
+
 Une étude publiée dans la revue *Nature* en mai 2026 a calculé jusqu'où la forêt
 peut reculer avant de changer de nature. Si la déforestation atteint 22 à 28 % de
 l'Amazonie et que le réchauffement de la planète atteint 1,5 à 1,9 degré, de 62 à
@@ -601,6 +603,8 @@ qui suivent et demande-toi chaque fois qui y gagne et qui y perd.
 
 ### Le projet agroécologique de la transamazonienne
 
+![La route transamazonienne dans l'État du Pará](../medias/06-territoire-forestier/transamazonienne-para.jpg)
+
 Lancé en 1996, ce projet réunit des chercheurs et des environnementalistes autour
 d'un même but : promouvoir des pratiques agricoles durables et une meilleure
 gestion des ressources forestières pour les quelque 40 000 familles qui vivent le
@@ -619,6 +623,8 @@ n'ont pas été modifiées pour autant à l'extérieur de ces réserves.
 
 ### Les territoires autochtones
 
+![Le territoire autochtone du Xingu, au Mato Grosso, entouré de terres déboisées, vu par satellite en 2022](../medias/06-territoire-forestier/xingu-satellite.jpg)
+
 Une autre voie ne consiste pas à vider la forêt de ses habitants, mais à
 reconnaître les droits de ceux qui y vivent déjà. Les images satellites en
 montrent l'effet. MapBiomas, un réseau brésilien qui suit l'évolution de la
@@ -626,7 +632,9 @@ végétation par satellite, a comparé les terres du pays sur trente ans. Les
 territoires autochtones ont perdu environ 1 % de leur végétation naturelle,
 contre 20,6 % pour les terres privées. Entre 1990 et 2020, le Brésil a perdu 69
 millions d'hectares de végétation naturelle, dont à peine 1,1 million dans les
-territoires autochtones.
+territoires autochtones. L'image satellite du territoire du Xingu, au Mato
+Grosso, permet de comparer la forêt du territoire et les terres déboisées
+qui l'entourent.
 
 Cette voie a aussi ses limites. L'exemple des
 [Uru-Eu-Wau-Wau](#les-uru-eu-wau-wau-gardiens-dun-territoire) montre qu'un
@@ -707,6 +715,8 @@ pousse les entreprises à mieux gérer la ressource.
 
 #### Le moratoire du soja
 
+![Du bétail et un champ de soja sur des terres déboisées près de Porto Velho, au Rondônia, en 2020](../medias/06-territoire-forestier/soja-rondonia.jpg)
+
 Le moratoire du soja montre ce qu'un accord commercial peut accomplir, mais aussi
 à quel point il reste fragile. En 2006, l'organisation Greenpeace révèle que du
 soja cultivé sur des terres récemment déboisées sert à nourrir le bétail de
@@ -739,6 +749,8 @@ Source : Greenpeace; Reporterre; Rausch et collab., revue *Science*, 2026
 {: .source-texte }
 
 #### La pêche gérée du pirarucu
+
+![La pêche du pirarucu dans la région de Tefé, dans l'État d'Amazonas](../medias/06-territoire-forestier/peche-pirarucu.jpg)
 
 Dans la réserve de Mamirauá, présentée plus haut, on exploite aussi la forêt
 inondée sans la vider. Le pirarucu, l'un des plus grands poissons d'eau douce du
