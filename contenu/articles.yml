@@ -24,13 +24,13 @@
 
 articles:
 
-  # ---------------- À JUGER ----------------
+  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     fiche: "07"
     media: "Radio-Canada"
     date: "2026-12-11"
     titre: "Centres de données : Google a tenté de conclure un accord spécial avec le Québec"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/autochtones/2306430/ottawa-premieres-nations-controle-statut-indien"
@@ -38,23 +38,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "Ottawa veut donner aux Premières Nations la liberté de réglementer le statut d’Indien"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/autochtones/2306323/comite-senat-tire-sonnette-dalarme-c-39"
-    fiche: "12"
-    media: "Radio-Canada"
-    date: "2026-12-10"
-    titre: "Consultations des Autochtones : un comité du Sénat sonne l’alarme sur C-39"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/en-bref/90-18161/c-39-politique-environnement-autochtones"
-    fiche: "12"
-    media: "Radio-Canada"
-    date: "2026-12-10"
-    titre: "L’opposition autochtone à C-39 prend de l’ampleur"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2306395/sirop-financiere-agricole-cereales-indemnisation"
@@ -62,7 +46,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "Des acériculteurs indemnisés par l’assurance récolte au Bas-Saint-Laurent"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.lapresse.ca/affaires/entreprises/2026-12-10/centre-de-donnees-a-beauharnois/google-a-tente-de-conclure-un-accord-special-avec-le-quebec-sur-l-approvisionnement-energetique.php"
@@ -70,7 +54,7 @@ articles:
     media: "La Presse"
     date: "2026-12-10"
     titre: "Centre de données à Beauharnois | Google a tenté de conclure un accord spécial avec le Québec sur l’approvisionnement énergétique"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.lapresse.ca/affaires/economie/2026-12-10/hydro-quebec/action-concertee-a-bersimis-le-tribunal-emet-des-ordonnances.php"
@@ -78,7 +62,7 @@ articles:
     media: "La Presse"
     date: "2026-12-10"
     titre: "Hydro-Québec | Action concertée à Bersimis : le Tribunal émet des ordonnances"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2306483/centre-donnees-emissions-electricite"
@@ -86,7 +70,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "La demande d’électricité pourrait doubler en Alberta d’ici 2050"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2306562/toronto-moratoire-centres-donnees-ia"
@@ -94,7 +78,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "Moratoire sur les centres de données : Toronto emboîte le pas"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/ohdio/premiere/emissions/dans-la-mosaique/segments/rattrapage/2553123/inquietudes-quant-aux-centres-donnees-a-toronto"
@@ -102,23 +86,15 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "Des citoyens préoccupés par les centres de données à Toronto"
-    garder: ""
+    garder: "O"
     note: ""
 
-  - adresse: "https://www.journaldemontreal.com/2026/12/10/etats-unis-un-chantier-de-centre-de-donnees-geant-suspendu-faute-de-financement"
-    fiche: "07"
-    media: "Journal de Montréal"
-    date: "2026-12-10"
-    titre: "États-Unis: un chantier de centre de données géant suspendu faute de financement"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2552534/michel-vincent-president-conseil-industrie-forestiere-quebec"
-    fiche: "06"
+  - adresse: "https://ici.radio-canada.ca/article/info/2306126/tgv-alto-agriculteurs-lanaudiere"
+    fiche: "10"
     media: "Radio-Canada"
-    date: "2026-12-10"
-    titre: "Michel Vincent, président du Conseil de l’industrie forestière du Québec"
-    garder: ""
+    date: "2026-12-09"
+    titre: "Manifestation des agriculteurs contre le TGV : une « épée de Damoclès » nommée Alto"
+    garder: "O"
     note: ""
 
   - adresse: "https://www.journaldemontreal.com/2026/12/09/eoliennes-et-hydrogene-vert-en-mauricie-de-lopposition-a-un-projet-de-seulement-25-ans"
@@ -126,16 +102,6 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-09"
     titre: "Éoliennes et hydrogène vert: le Projet Mauricie de TES Canada pourrait durer plus de 25 ans"
-    garder: ""
-    note: ""
-
-
-  # ---------------- PUBLIÉS (O) ----------------
-  - adresse: "https://ici.radio-canada.ca/article/info/2306126/tgv-alto-agriculteurs-lanaudiere"
-    fiche: "10"
-    media: "Radio-Canada"
-    date: "2026-12-09"
-    titre: "Manifestation des agriculteurs contre le TGV : une « épée de Damoclès » nommée Alto"
     garder: "O"
     note: ""
 
@@ -4213,6 +4179,38 @@ articles:
 
 
   # ---------------- REFUSÉS (N) ----------------
+  - adresse: "https://ici.radio-canada.ca/article/autochtones/2306323/comite-senat-tire-sonnette-dalarme-c-39"
+    fiche: "12"
+    media: "Radio-Canada"
+    date: "2026-12-10"
+    titre: "Consultations des Autochtones : un comité du Sénat sonne l’alarme sur C-39"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/en-bref/90-18161/c-39-politique-environnement-autochtones"
+    fiche: "12"
+    media: "Radio-Canada"
+    date: "2026-12-10"
+    titre: "L’opposition autochtone à C-39 prend de l’ampleur"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/10/etats-unis-un-chantier-de-centre-de-donnees-geant-suspendu-faute-de-financement"
+    fiche: "07"
+    media: "Journal de Montréal"
+    date: "2026-12-10"
+    titre: "États-Unis: un chantier de centre de données géant suspendu faute de financement"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2552534/michel-vincent-president-conseil-industrie-forestiere-quebec"
+    fiche: "06"
+    media: "Radio-Canada"
+    date: "2026-12-10"
+    titre: "Michel Vincent, président du Conseil de l’industrie forestière du Québec"
+    garder: "N"
+    note: ""
+
   - adresse: "https://ici.radio-canada.ca/article/info/2306246/etudiant-etranger-banque-alimentaire"
     fiche: "11"
     media: "Radio-Canada"
