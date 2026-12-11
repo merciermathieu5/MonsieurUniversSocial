@@ -24,6 +24,64 @@
 
 articles:
 
+  # ---------------- À JUGER ----------------
+  - adresse: "https://www.journaldemontreal.com/2026/12/11/industrie-automobile-lusine-stellantis-de-brampton-reste-ouverte"
+    fiche: "09"
+    media: "Journal de Montréal"
+    date: "2026-12-11"
+    titre: "Industrie automobile: l'usine Stellantis de Brampton reste ouverte"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Des centres de données au pied de l’Himalaya?"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2305309/centres-donnees-souverainete-numerique-canada"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Centres de données : Ottawa veut bâtir ici, mais plusieurs municipalités ferment la porte"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/marches/2026-12-11/wall-street-temporise-apres-les-secousses-de-jeudi.php"
+    fiche: "04"
+    media: "La Presse"
+    date: "2026-12-11"
+    titre: "Wall Street temporise après les secousses de jeudi"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/11/un-rare-cyclone-atteint-les-maldives-des-degats-mais-pas-de-victimes"
+    fiche: "04"
+    media: "Journal de Montréal"
+    date: "2026-12-11"
+    titre: "Une première depuis 148 ans: un rare cyclone atteint les Maldives"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306622/pro-b-achete-le-punch-pour-lintegrer-a-sa-revitalisation-de-shawinigan"
+    fiche: "02"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Pro-B achète le Punch pour l’intégrer à sa revitalisation de Shawinigan"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306553/logement-abordable-amos-hydro-quebec-electricite"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-10"
+    titre: "Délais d’Hydro-Québec : des familles pourront bientôt intégrer leur nouveau logement"
+    garder: ""
+    note: ""
+
+
   # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     fiche: "07"
