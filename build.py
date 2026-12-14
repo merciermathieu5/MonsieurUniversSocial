@@ -4,6 +4,7 @@ Construit le site Monsieur Univers social à partir des fiches Markdown.
 
     python3 build.py            construit dans public/
     python3 build.py --servir   construit puis démarre un serveur local
+    python3 build.py --hors-ligne   liens relatifs en .html, docs/ lisible sans serveur
 
 Chaque fiche du dossier contenu/ devient une page. Rien d'autre à configurer :
 l'ordre, les menus, la frise et les tables des matières sont déduits des
@@ -35,6 +36,11 @@ MEDIAS = RACINE / "medias"
 SCHEMAS = MEDIAS / "schemas"
 
 BROUILLON = False
+# Extension des liens internes. Vide pour le site publie : les liens visent
+# directement l'adresse propre (/histoire/01-sedentarisation), celle de la
+# canonique et du sitemap, sans passer par la redirection 308 de Cloudflare.
+# « .html » avec --hors-ligne, pour ouvrir docs/ sans serveur (file://).
+EXT = ""
 manquantes: list[str] = []
 
 EXTENSIONS_MD = ["extra", "toc", "sane_lists", "md_in_html"]
@@ -441,7 +447,7 @@ def lire_page(chemin: Path, credits: dict) -> dict:
     donnees, corps = ouvrir(chemin)
     donnees["html"], donnees["sommaire"] = mettre_en_forme(corps, credits)
     donnees["nom"] = chemin.stem
-    donnees["url"] = f"{chemin.stem}.html"
+    donnees["url"] = f"{chemin.stem}{EXT}"
     return donnees
 
 
@@ -449,7 +455,7 @@ def lire_fiche(chemin: Path, credits: dict) -> dict:
     donnees, corps = ouvrir(chemin)
     donnees["html"], donnees["sommaire"] = mettre_en_forme(corps, credits)
     donnees["nom"] = chemin.stem
-    donnees["url"] = f"{donnees['section']}/{chemin.stem}.html"
+    donnees["url"] = f"{donnees['section']}/{chemin.stem}{EXT}"
 
     # Le résumé sert sur la page d'index et dans les métadonnées.
     # On saute les paragraphes du gabarit, qui portent tous une classe.
@@ -540,9 +546,13 @@ def synchroniser_medias(source: Path, cible: Path) -> tuple:
     return copies, retires
 
 
-def construire(servir: bool = False, brouillon: bool = False) -> None:
-    global BROUILLON
+def construire(servir: bool = False, brouillon: bool = False,
+               hors_ligne: bool = False) -> None:
+    global BROUILLON, EXT
     BROUILLON = brouillon
+    EXT = ".html" if hors_ligne else ""
+    # Racine des liens internes : absolue en ligne, relative hors ligne.
+    racine, parent = (".", "..") if hors_ligne else ("", "")
     manquantes.clear()
     config = yaml.safe_load((RACINE / "site.yml").read_text(encoding="utf-8"))
     sortie = RACINE / config.get("sortie", "public")
@@ -568,6 +578,7 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     # L'empreinte force le navigateur à recharger les styles à chaque build.
     empreinte = hashlib.md5((THEME / "style.css").read_bytes()).hexdigest()[:8]
     env.globals["v"] = empreinte
+    env.globals["ext"] = EXT
 
     # Les adresses canoniques des pages construites, dans l'ordre de
     # construction. Elles servent au sitemap et, une par une, a la balise
@@ -577,8 +588,13 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     # Une canonique en .html designait donc une adresse qui redirige vers la
     # page meme qui la declare. Google ecartait la page servie comme simple
     # « autre page » et ne gardait pas l'autre, qui redirige (decembre 2026).
-    # Les liens internes gardent .html : ils fonctionnent ainsi hors ligne et
-    # avec --servir, et Cloudflare les redirige sans dommage.
+    # Les liens internes visent cette meme adresse, absolue et sans .html
+    # (decembre 2026). Quand ils gardaient .html, chaque lien passait par une
+    # redirection et contredisait la canonique : Google retenait parfois
+    # l'adresse en .html et classait la bonne parmi les « autres pages avec
+    # balise canonique ». Relatifs, ils s'empilaient aussi en chemins
+    # inventes. --hors-ligne retrouve les liens relatifs en .html pour
+    # consulter docs/ sans serveur; --servir sert les adresses propres.
     adresses: list[str] = []
 
     # Toutes les ecritures ci-dessous passent newline="\n". Sans ca, Python
@@ -587,7 +603,7 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     # basculerait sans fin d'un format de fin de ligne a l'autre.
     # Accueil
     (sortie / "index.html").write_text(
-        env.get_template("accueil.html").render(**contexte, base=".",
+        env.get_template("accueil.html").render(**contexte, base=racine,
                                                 canonique="/"),
         encoding="utf-8", newline="\n")
     adresses.append("/")
@@ -601,14 +617,14 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
         dossier.mkdir(parents=True, exist_ok=True)
         (dossier / "index.html").write_text(
             gabarit_index.render(**contexte, section=section,
-                                 groupes=grouper(section), base="..",
+                                 groupes=grouper(section), base=parent,
                                  canonique=f"/{cle}/"),
             encoding="utf-8", newline="\n")
         adresses.append(f"/{cle}/")
         for fiche in section["fiches"]:
             (dossier / f"{fiche['nom']}.html").write_text(
                 gabarit_fiche.render(**contexte, section=section,
-                                     fiche=fiche, base="..",
+                                     fiche=fiche, base=parent,
                                      canonique=f"/{cle}/{fiche['nom']}"),
                 encoding="utf-8", newline="\n")
             adresses.append(f"/{cle}/{fiche['nom']}")
@@ -623,7 +639,7 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     for chemin in sorted(PAGES.glob("*.md")) if PAGES.exists() else []:
         page = lire_page(chemin, credits)
         (sortie / f"{page['nom']}.html").write_text(
-            gabarit_page.render(**contexte, page=page, base=".",
+            gabarit_page.render(**contexte, page=page, base=racine,
                                 canonique=f"/{page['nom']}"),
             encoding="utf-8", newline="\n")
         adresses.append(f"/{page['nom']}")
@@ -701,8 +717,16 @@ def construire(servir: bool = False, brouillon: bool = False) -> None:
     if servir:
         import http.server, socketserver, os
         os.chdir(sortie)
-        with socketserver.TCPServer(("", 8000),
-                                    http.server.SimpleHTTPRequestHandler) as srv:
+
+        class Propre(http.server.SimpleHTTPRequestHandler):
+            """Sert les adresses sans .html comme Cloudflare Pages."""
+            def translate_path(self, path):
+                chemin = super().translate_path(path)
+                if not os.path.exists(chemin) and os.path.exists(chemin + ".html"):
+                    return chemin + ".html"
+                return chemin
+
+        with socketserver.TCPServer(("", 8000), Propre) as srv:
             print("  Aperçu sur http://localhost:8000  (Ctrl+C pour arrêter)")
             srv.serve_forever()
 
@@ -711,6 +735,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Construit le site.")
     ap.add_argument("--servir", action="store_true",
                     help="démarre un serveur local après la construction")
+    ap.add_argument("--hors-ligne", action="store_true",
+                    help="liens relatifs en .html, pour ouvrir docs/ sans serveur")
     ap.add_argument("--brouillon", action="store_true",
                     help="affiche l'emplacement des images encore absentes")
     construire(**vars(ap.parse_args()))

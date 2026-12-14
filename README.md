@@ -14,6 +14,7 @@ python3 outils/images.py     # récupère les images depuis Wikimedia Commons
 # registre) ; le crédit avec le lien vers la page d-maps d'origine est
 # composé automatiquement.
 python3 build.py --servir    # construit et ouvre un aperçu local
+python3 build.py --hors-ligne # liens relatifs en .html, pour ouvrir docs/ sans serveur (ne pas pousser)
 ```
 
 Le site se construit dans `docs/` et s'ouvre sur http://localhost:8000.
