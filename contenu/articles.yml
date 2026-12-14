@@ -24,13 +24,13 @@
 
 articles:
 
-  # ---------------- À JUGER ----------------
+  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/videos/1-10833836/ottawa-choisit-soutenir-industrie-automobile-et-sauve-usine-stellantis"
     fiche: "09"
     media: "Radio-Canada"
     date: "2026-12-12"
     titre: "Ottawa choisit de soutenir l'industrie automobile et sauve l'usine Stellantis"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.journaldemontreal.com/2026/12/11/industrie-automobile-lusine-stellantis-de-brampton-reste-ouverte"
@@ -38,15 +38,7 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-11"
     titre: "Industrie automobile: l'usine Stellantis de Brampton reste ouverte"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-11"
-    titre: "Des centres de données au pied de l’Himalaya?"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2305309/centres-donnees-souverainete-numerique-canada"
@@ -54,23 +46,15 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-11"
     titre: "Centres de données : Ottawa veut bâtir ici, mais plusieurs municipalités ferment la porte"
-    garder: ""
+    garder: "O"
     note: ""
 
-  - adresse: "https://ici.radio-canada.ca/article/info/2306797/toronto-queens-park-moratoire-centres-donnees"
+  - adresse: "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
     fiche: "07"
     media: "Radio-Canada"
     date: "2026-12-11"
-    titre: "Centres de données : Queen’s Park reproche à Toronto de freiner sa propre croissance"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.lapresse.ca/affaires/marches/2026-12-11/wall-street-temporise-apres-les-secousses-de-jeudi.php"
-    fiche: "04"
-    media: "La Presse"
-    date: "2026-12-11"
-    titre: "Wall Street temporise après les secousses de jeudi"
-    garder: ""
+    titre: "Centres de données : Google a tenté de conclure un accord spécial avec le Québec"
+    garder: "O"
     note: ""
 
   - adresse: "https://www.journaldemontreal.com/2026/12/11/un-rare-cyclone-atteint-les-maldives-des-degats-mais-pas-de-victimes"
@@ -78,40 +62,6 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-11"
     titre: "Une première depuis 148 ans: un rare cyclone atteint les Maldives"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.journaldemontreal.com/2026/12/11/wall-street-temporise-apres-les-secousses-de-la-veille"
-    fiche: "04"
-    media: "Journal de Montréal"
-    date: "2026-12-11"
-    titre: "Wall Street temporise après les secousses de la veille"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2306622/pro-b-achete-le-punch-pour-lintegrer-a-sa-revitalisation-de-shawinigan"
-    fiche: "02"
-    media: "Radio-Canada"
-    date: "2026-12-11"
-    titre: "Pro-B achète le Punch pour l’intégrer à sa revitalisation de Shawinigan"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2306553/logement-abordable-amos-hydro-quebec-electricite"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-10"
-    titre: "Délais d’Hydro-Québec : des familles pourront bientôt intégrer leur nouveau logement"
-    garder: ""
-    note: ""
-
-
-  # ---------------- PUBLIÉS (O) ----------------
-  - adresse: "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-11"
-    titre: "Centres de données : Google a tenté de conclure un accord spécial avec le Québec"
     garder: "O"
     note: ""
 
@@ -4261,6 +4211,46 @@ articles:
 
 
   # ---------------- REFUSÉS (N) ----------------
+  - adresse: "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Des centres de données au pied de l’Himalaya?"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306797/toronto-queens-park-moratoire-centres-donnees"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Centres de données : Queen’s Park reproche à Toronto de freiner sa propre croissance"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/marches/2026-12-11/wall-street-temporise-apres-les-secousses-de-jeudi.php"
+    fiche: "04"
+    media: "La Presse"
+    date: "2026-12-11"
+    titre: "Wall Street temporise après les secousses de jeudi"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/11/wall-street-temporise-apres-les-secousses-de-la-veille"
+    fiche: "04"
+    media: "Journal de Montréal"
+    date: "2026-12-11"
+    titre: "Wall Street temporise après les secousses de la veille"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306622/pro-b-achete-le-punch-pour-lintegrer-a-sa-revitalisation-de-shawinigan"
+    fiche: "02"
+    media: "Radio-Canada"
+    date: "2026-12-11"
+    titre: "Pro-B achète le Punch pour l’intégrer à sa revitalisation de Shawinigan"
+    garder: "N"
+    note: ""
+
   - adresse: "https://ici.radio-canada.ca/article/autochtones/2306323/comite-senat-tire-sonnette-dalarme-c-39"
     fiche: "12"
     media: "Radio-Canada"
@@ -4274,6 +4264,14 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-10"
     titre: "L’opposition autochtone à C-39 prend de l’ampleur"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306553/logement-abordable-amos-hydro-quebec-electricite"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-10"
+    titre: "Délais d’Hydro-Québec : des familles pourront bientôt intégrer leur nouveau logement"
     garder: "N"
     note: ""
 
