@@ -120,6 +120,15 @@ pincer();
 clic(un(".nat__entete .reinitialiser"));
 verifier("Réinitialiser ramène la carte entière", un(".nat__svg").getAttribute("viewBox") === vbDepart && un(".nat__recentrer").hidden);
 
+console.log("REPÈRES DES NATIONS");
+const reperesOk = D.nations.filter((n) => { racine.nat.choisir({ type: "nation", id: n.id }); const v = vue(); return /Repère historique/.test(v) && /Aujourd’hui|Aujourd'hui/.test(v) && /Source des repères/.test(v); }).length;
+verifier("les 11 fiches de nation affichent un repère historique, une réalité actuelle et leur source", reperesOk === 11, reperesOk);
+racine.nat.choisir({ type: "nation", id: "naskapis" });
+verifier("la rubrique Son nom est omise quand le sens n'est pas établi (Naskapis)", !/Son nom/.test(vue()));
+racine.nat.choisir({ type: "nation", id: "wolastoqiyik" });
+verifier("Wolastoqiyik : sens du nom et cession de Viger", /belle rivière/.test(vue()) && /Viger/.test(vue()));
+racine.nat.choisir(null);
+
 console.log("TYPOGRAPHIE ET STRUCTURE");
 const textes = [un(".nat__lecture").textContent];
 D.nations.forEach((n) => { racine.nat.choisir({ type: "nation", id: n.id }); textes.push(un(".nat__lecture").textContent); racine.nat.choisir(null); });
