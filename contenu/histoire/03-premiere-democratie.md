@@ -186,10 +186,22 @@ La redécouverte des monuments grecs de l'Antiquité, permise grâce au travail 
 Visite d'Athènes dans Assassin's Creed Odyssey
 :::
 
+### Les lieux du monde grec, hier et aujourd'hui
+
+Les grands lieux de la Grèce antique n'ont pas disparu : leurs vestiges se
+voient encore du ciel, parfois au milieu d'une ville moderne. Compare chaque
+lieu tel qu'il était dans l'Antiquité, d'après les fouilles archéologiques, et
+tel qu'il apparaît aujourd'hui sur une image satellite prise sous le même
+angle. Le mode Superposer pose les édifices antiques directement sur la vue
+actuelle.
+
+::: composant grece-lieux
+
 ::: questions
 1. Qui affronte les cités grecques pendant les guerres médiques?
 2. Compare les forces en présence à la bataille de Marathon.
 3. Nomme trois personnages célèbres actifs pendant l'âge d'or d'Athènes.
+4. Dans le comparateur, nomme le lieu où se réunissent les citoyens athéniens et celui où se trouve le Parthénon.
 :::
 
 ## La démocratie athénienne

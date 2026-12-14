@@ -1,0 +1,297 @@
+<section class="gra" id="grece-lieux" data-reinitialiser aria-label="Les lieux emblématiques du monde grec, hier et aujourd'hui">
+<style>
+.gra { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.gra .gra__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
+.gra .gra__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
+.gra .gra__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 10rem; text-align: right; line-height: 1.35; }
+.gra__vues { display: grid; gap: .55rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
+.gra__groupe { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.gra .gra__groupe-nom { display: block; flex: 0 0 7.2rem; margin: 0; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.gra__vue, .gra__mode { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.gra__vue:hover, .gra__mode:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
+.gra__vue[aria-pressed="true"], .gra__mode[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
+.gra__modes { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; padding: .6rem 1.2rem; border-bottom: 1px solid var(--trait); }
+.gra__aide { margin: 0 0 0 .4rem; font-family: var(--titre); font-size: .8rem; color: var(--encre-pale); }
+.gra .gra__figure { margin: 0; }
+.gra__scene { --gra-pos: 50%; --gra-opacite: .7; position: relative; aspect-ratio: 2 / 1; max-width: calc(72vh * 2); margin: 0 auto; overflow: hidden; background: var(--surface-2); cursor: ew-resize; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.gra__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; }
+.gra__image--avant { clip-path: inset(0 calc(100% - var(--gra-pos)) 0 0); }
+.gra__image--fantome { display: none; opacity: var(--gra-opacite); }
+.gra__scene.est-superpose .gra__image--avant, .gra__scene.est-superpose .gra__trait { display: none; }
+.gra__scene.est-superpose .gra__image--fantome { display: block; }
+.gra__scene.est-superpose { cursor: auto; }
+.gra__repere { position: absolute; top: .7rem; z-index: 2; font-family: var(--donnee); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(18,26,34,.78); padding: .3rem .6rem; border-radius: var(--rayon); pointer-events: none; transition: opacity .2s; }
+.gra__repere--avant { left: .7rem; }
+.gra__repere--apres { right: .7rem; }
+.gra__scene.est-a-gauche .gra__repere--avant, .gra__scene.est-a-droite .gra__repere--apres { opacity: 0; }
+.gra__scene.est-superpose .gra__repere--avant { opacity: 1; }
+.gra__scene.est-superpose .gra__repere--apres { display: none; }
+.gra__curseur { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.gra__trait { position: absolute; top: 0; bottom: 0; left: var(--gra-pos); z-index: 2; width: 0; pointer-events: none; }
+.gra__trait::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; width: 2px; background: #fff; box-shadow: 0 0 6px rgba(0,0,0,.45); }
+.gra__poignee { position: absolute; top: 50%; left: 0; width: 2.6rem; height: 2.6rem; margin: -1.3rem 0 0 -1.3rem; border-radius: 50%; background: #fff; color: #1A2530; box-shadow: 0 2px 10px rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+.gra__poignee svg { display: block; width: 1.4rem; height: 1.4rem; }
+.gra__curseur:focus-visible ~ .gra__trait .gra__poignee { outline: 3px solid var(--signal); outline-offset: 2px; }
+.gra__dosage { display: none; align-items: center; gap: .7rem; padding: .6rem 1.2rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); }
+.gra.est-superpose .gra__dosage { display: flex; }
+.gra__dosage input { flex: 1 1 auto; accent-color: var(--matiere); }
+.gra .gra__absent { display: none; position: absolute; inset: 0; z-index: 3; margin: 0; padding: 1.5rem; place-items: center; align-content: center; gap: .5rem; text-align: center; background: var(--surface-2); font-family: var(--titre); font-size: .92rem; color: var(--encre-doux); }
+.gra .gra__absent code { font-family: var(--donnee); font-size: .7rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: var(--rayon); }
+.gra__scene.est-absent { cursor: auto; }
+.gra__scene.est-absent .gra__absent { display: grid; }
+.gra__scene.est-absent .gra__trait, .gra__scene.est-absent .gra__repere { display: none; }
+.gra .gra__pied { display: grid; gap: .45rem; margin: 0; padding: .8rem 1.2rem .9rem; border-top: 1px solid var(--trait); }
+.gra .gra__legende { margin: 0; padding-left: .8rem; border-left: 3px solid var(--matiere); font-family: var(--titre); font-weight: 500; font-size: .9rem; line-height: 1.45; color: var(--encre); }
+.gra .gra__legende strong { font-weight: 700; }
+.gra .gra__note { margin: 0; padding-left: calc(.8rem + 3px); font-family: var(--titre); font-size: .8rem; line-height: 1.4; color: var(--encre-pale); }
+.gra__credits { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.4rem; padding-left: calc(.8rem + 3px); }
+.gra__credit { display: flex; align-items: baseline; gap: .45rem; font-family: var(--donnee); font-size: .68rem; line-height: 1.5; color: var(--encre-pale); }
+.gra__credit[hidden] { display: none; }
+html[data-sombre="on"] .gra .gra__entete { background: var(--matiere-voile); }
+html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
+html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
+html[data-sombre="on"] .gra__vue[aria-pressed="true"], html[data-sombre="on"] .gra__mode[aria-pressed="true"] { color: #10171F; }
+body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { display: none; }
+@media (max-width: 40rem) { .gra__vues, .gra__modes, .gra__dosage { padding-left: .8rem; padding-right: .8rem; } .gra .gra__groupe-nom { flex-basis: 100%; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .62rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } .gra__aide { flex-basis: 100%; margin: 0; } }
+@media print { .gra__vues, .gra__modes, .gra__dosage { display: none; } .gra__scene { cursor: auto; } }
+</style>
+<header class="gra__entete">
+<p class="gra__titre" role="heading" aria-level="3">Les lieux du monde grec, hier et aujourd'hui</p>
+<p class="gra__consigne">Choisis un lieu, puis fais glisser le curseur</p>
+</header>
+<div class="gra__vues" data-gra="vues" role="group" aria-label="Lieux"></div>
+<div class="gra__modes" role="group" aria-label="Façon de comparer">
+<button type="button" class="gra__mode" data-gra="mode-glisser" aria-pressed="true">Comparer</button>
+<button type="button" class="gra__mode" data-gra="mode-superposer" aria-pressed="false">Superposer</button>
+<p class="gra__aide" data-gra="aide">Le curseur sépare l'Antiquité, à gauche, et aujourd'hui, à droite.</p>
+</div>
+<figure class="gra__figure">
+<div class="gra__scene" data-gra="scene">
+<img class="gra__image gra__image--apres" data-gra="apres" src="../medias/03-premiere-democratie/grece-acropole-aujourdhui.jpg" alt="Vue satellite actuelle de l'Acropole d'Athènes" loading="lazy" decoding="async" draggable="false">
+<img class="gra__image gra__image--fantome" data-gra="fantome" src="../medias/03-premiere-democratie/grece-acropole-fantome.svg" alt="" loading="lazy" decoding="async" draggable="false">
+<img class="gra__image gra__image--avant" data-gra="avant" src="../medias/03-premiere-democratie/grece-acropole-antiquite.jpg" alt="Plan reconstitué de l'Acropole d'Athènes dans l'Antiquité" loading="lazy" decoding="async" draggable="false">
+<span class="gra__repere gra__repere--avant" data-gra="repere-avant" aria-hidden="true">Vers -400</span>
+<span class="gra__repere gra__repere--apres" aria-hidden="true">Aujourd'hui</span>
+<input class="gra__curseur" data-gra="curseur" type="range" min="0" max="100" step="1" value="50" aria-label="Comparer l'Antiquité et aujourd'hui">
+<span class="gra__trait" aria-hidden="true"><span class="gra__poignee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
+<p class="gra__absent">Images à récupérer <code>medias/03-premiere-democratie</code></p>
+</div>
+<label class="gra__dosage"><span>Antiquité</span><input type="range" data-gra="dosage" min="0" max="100" step="1" value="70" aria-label="Transparence de la reconstitution posée sur la vue actuelle"><span>Aujourd'hui</span></label>
+<figcaption class="gra__pied">
+<p class="gra__legende" data-gra="legende"></p>
+<p class="gra__note" data-gra="note"></p>
+<div class="gra__credits">
+<div class="gra__credit" data-gra="credit-plan"><span>Reconstitution</span>{{credit:grece-acropole-antiquite.jpg}}</div>
+<div class="gra__credit" data-gra="credit-sat"><span>Vue actuelle</span>{{credit:grece-acropole-aujourdhui.jpg}}</div>
+</div>
+</figcaption>
+</figure>
+<script>
+(function () {
+  var racine = document.getElementById("grece-lieux");
+  if (!racine || racine.dataset.pret) return;
+  racine.dataset.pret = "1";
+
+  // Chaque lieu a trois images de même cadrage, vues du dessus, nord en haut :
+  //   grece-CLE-antiquite.jpg  le plan reconstitué (dessiné pour le site);
+  //   grece-CLE-aujourdhui.jpg la vue satellite actuelle (Google Earth);
+  //   grece-CLE-fantome.svg    les seuls édifices antiques, sur fond transparent.
+  // Les crédits vivent dans medias/sources.yml, comme pour toute image.
+  var DOSSIER = "../medias/03-premiere-democratie/grece-";
+  var GROUPES = [
+    { nom: "Athènes", lieux: [
+      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", date: "Vers -400",
+        legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent le Parthénon, un temple dédié à Athéna, la protectrice de la cité. Au pied de la colline, le théâtre de Dionysos accueille les concours de tragédies.",
+        note: "Repère le Parthénon : ses fondations sont encore bien visibles sur la vue actuelle." },
+      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", date: "Vers -400",
+        legende: "<strong>L'Agora</strong> est la place publique d'Athènes. On y fait du commerce, mais c'est aussi le cœur politique de la cité : la Boulè siège au Bouleutérion, les prytanes logent à la Tholos et les citoyens jugent les procès à l'Héliée.",
+        note: "Le long bâtiment au toit de tuiles sur la vue actuelle est le portique d'Attale, reconstruit au 20e siècle. Il date du 2e siècle av. J.-C. : il n'existait pas encore vers -400." },
+      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", date: "Vers -400",
+        legende: "<strong>La Pnyx</strong> est la colline où se réunit l'ecclésia, l'assemblée des citoyens. Environ 6 000 hommes s'assoient sur la pente pour écouter les orateurs, qui parlent depuis une tribune taillée dans le roc, puis votent à main levée.",
+        note: "Chaque point représente un citoyen. Les femmes, les métèques et les esclaves n'y ont pas leur place." },
+      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", date: "Vers -430",
+        legende: "<strong>Les Longs Murs</strong> relient Athènes à son port, Le Pirée, sur environ 6 km. En cas de guerre, la ville reste ravitaillée par la mer grâce à sa flotte de trières. Le Pirée est bâti selon un plan en damier, avec des rues qui se croisent à angle droit.",
+        note: "Tracés simplifiés. La ville moderne recouvre aujourd'hui tout l'espace entre Athènes et la mer." }
+    ] },
+    { nom: "Grèce", lieux: [
+      { cle: "sounion", nom: "Le cap Sounion", de: "du cap Sounion", date: "Vers -400",
+        legende: "<strong>Le temple de Poséidon</strong>, dieu de la mer, domine la mer Égée à la pointe sud de l'Attique. C'est la dernière terre que les marins athéniens voient en partant et la première qu'ils aperçoivent au retour.",
+        note: "Le mur de la forteresse est dessiné de façon approximative." },
+      { cle: "delphes", nom: "Delphes", de: "du sanctuaire de Delphes", date: "Vers -330",
+        legende: "<strong>Delphes</strong> est le sanctuaire d'Apollon, au flanc du mont Parnasse. Les Grecs de toutes les cités viennent y consulter l'oracle. Le long de la Voie sacrée, les cités élèvent des trésors pour exposer leurs offrandes au dieu.",
+        note: "Seuls quelques trésors sont dessinés : il y en avait bien davantage." },
+      { cle: "olympie", nom: "Olympie", de: "du sanctuaire d'Olympie", date: "Vers -400",
+        legende: "<strong>Olympie</strong> est le sanctuaire de Zeus, dans le Péloponnèse. Tous les quatre ans, les Grecs y célèbrent les Jeux olympiques en l'honneur du dieu. Les athlètes courent dans le stade, à l'est de l'Altis, le bois sacré.",
+        note: "Le temple de Zeus abritait une statue d'or et d'ivoire de Phidias, l'une des sept merveilles du monde." }
+    ] },
+    { nom: "Monde grec", lieux: [
+      { cle: "rhodes", nom: "Rhodes", de: "de la ville de Rhodes", date: "Vers -250",
+        legende: "<strong>Rhodes</strong> est une riche cité marchande, bâtie en damier. Vers -280, ses habitants y élèvent le Colosse, une statue de bronze du dieu Hélios haute d'environ 33 m. Un séisme le renverse une cinquantaine d'années plus tard.",
+        note: "Personne ne sait exactement où se dressait le Colosse : la carte montre deux hypothèses. L'image d'une statue enjambant l'entrée du port est une légende." },
+      { cle: "alexandrie", nom: "Alexandrie", de: "d'Alexandrie", date: "Vers -250",
+        legende: "<strong>Alexandrie</strong>, en Égypte, est fondée par Alexandre le Grand en -331. Ce n'est pas une cité de la Grèce antique, mais une grande ville grecque. Son phare, l'une des sept merveilles du monde, guide les navires vers le port.",
+        note: "Le phare se dressait là où se trouve aujourd'hui la citadelle de Qaitbay. Le pointillé montre le littoral antique, très différent du littoral actuel." }
+    ] }
+  ];
+  var LIEUX = [];
+  GROUPES.forEach(function (g) { g.lieux.forEach(function (l) { LIEUX.push(l); }); });
+
+  var scene = racine.querySelector('[data-gra="scene"]');
+  var avant = racine.querySelector('[data-gra="avant"]');
+  var apres = racine.querySelector('[data-gra="apres"]');
+  var fantome = racine.querySelector('[data-gra="fantome"]');
+  var curseur = racine.querySelector('[data-gra="curseur"]');
+  var dosage = racine.querySelector('[data-gra="dosage"]');
+  var legende = racine.querySelector('[data-gra="legende"]');
+  var note = racine.querySelector('[data-gra="note"]');
+  var aide = racine.querySelector('[data-gra="aide"]');
+  var zoneVues = racine.querySelector('[data-gra="vues"]');
+  var repereAvant = racine.querySelector('[data-gra="repere-avant"]');
+  var repereApres = racine.querySelector(".gra__repere--apres");
+  var boutonGlisser = racine.querySelector('[data-gra="mode-glisser"]');
+  var boutonSuperposer = racine.querySelector('[data-gra="mode-superposer"]');
+  var boutons = [];
+  var actuel = 0;
+  var superpose = false;
+  var glisse = false;
+
+  // Les crédits sont composés par build.py à partir du premier lieu : tous les
+  // plans ont le même auteur et toutes les vues actuelles la même source.
+
+  function etiquettes(v) {
+    if (superpose) return;
+    var largeur = scene.clientWidth;
+    if (largeur && repereAvant.offsetWidth) {
+      var x = v / 100 * largeur;
+      scene.classList.toggle("est-a-gauche", x < repereAvant.offsetLeft + repereAvant.offsetWidth + 6);
+      scene.classList.toggle("est-a-droite", x > repereApres.offsetLeft - 6);
+    } else {
+      scene.classList.toggle("est-a-gauche", v < 18);
+      scene.classList.toggle("est-a-droite", v > 86);
+    }
+  }
+
+  function poser(valeur) {
+    var v = Math.max(0, Math.min(100, Number(valeur) || 0));
+    v = Math.round(v * 10) / 10;
+    var entier = Math.round(v);
+    scene.style.setProperty("--gra-pos", v + "%");
+    curseur.value = String(entier);
+    curseur.setAttribute("aria-valuetext", "Antiquité sur " + entier + " % de l'image, aujourd'hui sur " + (100 - entier) + " %");
+    etiquettes(v);
+  }
+
+  function doser(valeur) {
+    var v = Math.max(0, Math.min(100, Number(valeur) || 0));
+    dosage.value = String(Math.round(v));
+    scene.style.setProperty("--gra-opacite", String(Math.round(v) / 100));
+    dosage.setAttribute("aria-valuetext", "Reconstitution visible à " + Math.round(v) + " %");
+  }
+
+  function deplacer(x) {
+    var boite = scene.getBoundingClientRect();
+    if (!boite.width) return;
+    poser((x - boite.left) / boite.width * 100);
+  }
+
+  function changer(img, src, alt) {
+    if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+    img.alt = alt;
+  }
+
+  function choisirMode(sup) {
+    superpose = sup;
+    glisse = false;
+    racine.classList.toggle("est-superpose", sup);
+    scene.classList.toggle("est-superpose", sup);
+    scene.classList.remove("est-a-gauche", "est-a-droite");
+    boutonGlisser.setAttribute("aria-pressed", sup ? "false" : "true");
+    boutonSuperposer.setAttribute("aria-pressed", sup ? "true" : "false");
+    curseur.disabled = sup;
+    aide.textContent = sup
+      ? "Les édifices antiques sont posés sur la vue actuelle. Règle leur transparence sous l'image."
+      : "Le curseur sépare l'Antiquité, à gauche, et aujourd'hui, à droite.";
+    if (!sup) etiquettes(Number(curseur.value));
+  }
+
+  function montrer(i) {
+    var l = LIEUX[i];
+    actuel = i;
+    scene.classList.remove("est-absent");
+    changer(avant, DOSSIER + l.cle + "-antiquite.jpg", "Plan reconstitué " + l.de + " dans l'Antiquité, vu du dessus");
+    changer(apres, DOSSIER + l.cle + "-aujourdhui.jpg", "Vue satellite actuelle " + l.de + ", même cadrage");
+    changer(fantome, DOSSIER + l.cle + "-fantome.svg", "Édifices antiques posés sur la vue satellite actuelle");
+    repereAvant.textContent = l.date;
+    legende.innerHTML = l.legende;
+    note.textContent = l.note;
+    note.hidden = !l.note;
+    boutons.forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+    poser(50);
+  }
+
+  GROUPES.forEach(function (g) {
+    var groupe = document.createElement("div");
+    groupe.className = "gra__groupe";
+    var titre = document.createElement("span");
+    titre.className = "gra__groupe-nom";
+    titre.textContent = g.nom;
+    groupe.appendChild(titre);
+    g.lieux.forEach(function (l) {
+      var i = LIEUX.indexOf(l);
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "gra__vue";
+      b.textContent = l.nom;
+      b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+      b.addEventListener("click", function () { montrer(i); });
+      groupe.appendChild(b);
+      boutons.push(b);
+    });
+    zoneVues.appendChild(groupe);
+  });
+
+  [avant, apres].forEach(function (img) {
+    img.addEventListener("error", function () { scene.classList.add("est-absent"); });
+  });
+
+  // À la souris, un clic place la séparation et le glissement la suit. Au
+  // doigt, on attend le mouvement : un défilement vertical de la page reste
+  // possible (touch-action: pan-y) et l'annule sans rien déplacer.
+  scene.addEventListener("pointerdown", function (e) {
+    if (superpose || scene.classList.contains("est-absent")) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    glisse = true;
+    if (scene.setPointerCapture && e.pointerId !== undefined) {
+      try { scene.setPointerCapture(e.pointerId); } catch (erreur) { /* capture facultative */ }
+    }
+    if (e.pointerType !== "touch") deplacer(e.clientX);
+  });
+  scene.addEventListener("pointermove", function (e) { if (glisse) deplacer(e.clientX); });
+  scene.addEventListener("pointerup", function (e) {
+    if (glisse && e.pointerType === "touch") deplacer(e.clientX);
+    glisse = false;
+  });
+  scene.addEventListener("pointercancel", function () { glisse = false; });
+
+  curseur.addEventListener("input", function () { poser(curseur.value); });
+  dosage.addEventListener("input", function () { doser(dosage.value); });
+  boutonGlisser.addEventListener("click", function () { choisirMode(false); });
+  boutonSuperposer.addEventListener("click", function () { choisirMode(true); });
+  window.addEventListener("resize", function () { etiquettes(Number(curseur.value)); });
+
+  // Espace et Entrée activent les boutons du composant : on les garde ici
+  // pour que le diaporama de la page ne change pas de section en même temps.
+  racine.addEventListener("keydown", function (e) {
+    if (e.key === " " || e.key === "Enter") { e.stopPropagation(); }
+  });
+
+  // Réinitialiser (bouton ajouté par page.js grâce à data-reinitialiser) :
+  // premier lieu, mode Comparer, séparation au milieu, transparence par défaut.
+  racine.addEventListener("reinitialiser", function () { choisirMode(false); doser(70); montrer(0); });
+
+  doser(70);
+  choisirMode(false);
+  montrer(0);
+})();
+</script>
+</section>
