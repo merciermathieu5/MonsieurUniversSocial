@@ -1,0 +1,34 @@
+# Positions de caméra Google Earth des vues actuelles du comparateur grece-lieux.
+# Format Google Earth : latitude, longitude, altitude du point visé (m),
+# distance de la caméra (m), champ de vision (degrés), cap (degrés depuis le
+# nord), inclinaison (0 = verticale). Cadre de capture : 1568 x 784 pixels
+# (fenêtre Earth de 1536 x 639 px CSS, échelle 1,25, bande centrale 2:1).
+# Ces valeurs peuvent être transmises à Ancient Athens 3D pour un rendu sous
+# le même angle.
+acropole:
+  url: https://earth.google.com/web/@37.97135,23.72663,120a,300d,35y,-8h,43t,0r
+  lat: 37.97135
+  lon: 23.72663
+  altitude: 120
+  distance: 300
+  champ: 35
+  cap: -8
+  inclinaison: 43
+agora:
+  url: https://earth.google.com/web/@37.97470,23.72330,80a,850d,35y,100h,60t,0r
+  lat: 37.97470
+  lon: 23.72330
+  altitude: 80
+  distance: 850
+  champ: 35
+  cap: 100
+  inclinaison: 60
+pnyx:
+  url: https://earth.google.com/web/@37.97150,23.71970,100a,560d,35y,165h,57t,0r
+  lat: 37.97150
+  lon: 23.71970
+  altitude: 100
+  distance: 560
+  champ: 35
+  cap: 165
+  inclinaison: 57

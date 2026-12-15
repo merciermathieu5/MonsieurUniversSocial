@@ -16,7 +16,8 @@ const html = `<!DOCTYPE html><html lang="fr-CA" data-couleur="histoire"><head><m
 ${composant}
 <h2>La démocratie athénienne</h2><p>Suite.</p>
 </section></article></main></body></html>`;
-const dom = new JSDOM(html, { runScripts: "outside-only", pretendToBeVisual: true });
+const ADRESSE = process.argv[2] === "apercu" ? "https://muniverssocial.ca/histoire/03-premiere-democratie.html?apercu=grece" : "https://muniverssocial.ca/histoire/03-premiere-democratie.html";
+const dom = new JSDOM(html, { runScripts: "outside-only", pretendToBeVisual: true, url: ADRESSE });
 const { window } = dom;
 const { document } = window;
 window.scrollTo = () => {};
@@ -154,7 +155,7 @@ verifier("aucun titre de niveau 2 ou 3", !/<h[23][ >]/.test(composant));
 verifier("aucune liste à puces", !/<[uo]l[ >]/.test(composant));
 verifier("variante pour le thème sombre", composant.includes('html[data-sombre="on"] .gra .gra__entete'));
 verifier("plus de mode Superposer ni de fichiers schématiques",
-  !/superpos|fantome/i.test(composant) && fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).filter((f) => /^grece-/.test(f)).length === 6);
+  !/superpos|fantome/i.test(composant) && !fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).some((f) => /^grece-.*(fantome|\.svg)/.test(f)));
 
 console.log(echecs ? `\n${echecs} échec(s)` : "\nTout est vert.");
 process.exit(echecs ? 1 : 0);
