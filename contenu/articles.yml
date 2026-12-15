@@ -24,37 +24,13 @@
 
 articles:
 
-  # ---------------- À JUGER ----------------
-  - adresse: "https://www.lapresse.ca/affaires/economie/2026-12-14/canada/les-ventes-du-secteur-manufacturier-ont-atteint-un-niveau-record-en-octobre.php"
-    fiche: "09"
-    media: "La Presse"
-    date: "2026-12-14"
-    titre: "Canada | Les ventes du secteur manufacturier ont atteint un niveau record en octobre"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2307351/electricite-centre-donnees-fiabilite"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-14"
-    titre: "Électricité : l’Alberta serre la vis aux centres de données"
-    garder: ""
-    note: ""
-
+  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/en-bref/1-10833226/hydro-quebec-manque-eau-dans-ses-reservoirs"
     fiche: "07"
     media: "Radio-Canada"
     date: "2026-12-14"
     titre: "Hydro-Québec manque d’eau dans ses réservoirs"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.journaldemontreal.com/2026/12/14/des-entrepreneurs-dici-profitent-de-la-manne-des-centres-de-donnees-ia"
-    fiche: "07"
-    media: "Journal de Montréal"
-    date: "2026-12-14"
-    titre: "Des entrepreneurs d’ici profitent de la manne des centres de données IA"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/autochtones/2307330/bresil-deces-raoni-chef-autochtone-amazonie"
@@ -62,15 +38,7 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-14"
     titre: "Brésil : mort du chef autochtone Raoni, défenseur emblématique de l’Amazonie"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2307350/pluie-ontario-toronto"
-    fiche: "04"
-    media: "Radio-Canada"
-    date: "2026-12-14"
-    titre: "Risque d’inondation à Toronto : l’équivalent d’un demi-mois de pluie attendu"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.journaldemontreal.com/2026/12/14/un-seisme-fait-61-morts-dans-le-nord-ouest-de-la-chine"
@@ -78,15 +46,7 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-14"
     titre: "Un séisme fait 62 morts dans le nord-ouest de la Chine"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/pistes-cyclables-a-montreal/l-administration-martinez-ferrada-lance-une-consultation.php"
-    fiche: "02"
-    media: "La Presse"
-    date: "2026-12-14"
-    titre: "Pistes cyclables à Montréal | L’administration Martinez Ferrada lance une consultation"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2306770/nord-sante-nunavik-infirmiere"
@@ -94,7 +54,15 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-12"
     titre: "Des infirmières du Nunavik à bout de souffle"
-    garder: ""
+    garder: "O"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/videos/1-10833836/ottawa-choisit-soutenir-industrie-automobile-et-sauve-usine-stellantis"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-12"
+    titre: "Ottawa choisit de soutenir l'industrie automobile et sauve l'usine Stellantis"
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/videos/1-10834231/recoltes-bois-au-ralenti-pour-prochaines-annees-en-outaouais"
@@ -102,24 +70,6 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-12"
     titre: "Les récoltes de bois au ralenti pour les prochaines années en Outaouais"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2306888/eglise-fermeture-vente-lac-bouchette"
-    fiche: "03"
-    media: "Radio-Canada"
-    date: "2026-12-12"
-    titre: "Après le presbytère, l’église de Lac-Bouchette est maintenant à vendre"
-    garder: ""
-    note: ""
-
-
-  # ---------------- PUBLIÉS (O) ----------------
-  - adresse: "https://ici.radio-canada.ca/videos/1-10833836/ottawa-choisit-soutenir-industrie-automobile-et-sauve-usine-stellantis"
-    fiche: "09"
-    media: "Radio-Canada"
-    date: "2026-12-12"
-    titre: "Ottawa choisit de soutenir l'industrie automobile et sauve l'usine Stellantis"
     garder: "O"
     note: ""
 
@@ -4301,6 +4251,54 @@ articles:
 
 
   # ---------------- REFUSÉS (N) ----------------
+  - adresse: "https://www.lapresse.ca/affaires/economie/2026-12-14/canada/les-ventes-du-secteur-manufacturier-ont-atteint-un-niveau-record-en-octobre.php"
+    fiche: "09"
+    media: "La Presse"
+    date: "2026-12-14"
+    titre: "Canada | Les ventes du secteur manufacturier ont atteint un niveau record en octobre"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307351/electricite-centre-donnees-fiabilite"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-14"
+    titre: "Électricité : l’Alberta serre la vis aux centres de données"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/14/des-entrepreneurs-dici-profitent-de-la-manne-des-centres-de-donnees-ia"
+    fiche: "07"
+    media: "Journal de Montréal"
+    date: "2026-12-14"
+    titre: "Des entrepreneurs d’ici profitent de la manne des centres de données IA"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307350/pluie-ontario-toronto"
+    fiche: "04"
+    media: "Radio-Canada"
+    date: "2026-12-14"
+    titre: "Risque d’inondation à Toronto : l’équivalent d’un demi-mois de pluie attendu"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/actualites/grand-montreal/2026-12-14/pistes-cyclables-a-montreal/l-administration-martinez-ferrada-lance-une-consultation.php"
+    fiche: "02"
+    media: "La Presse"
+    date: "2026-12-14"
+    titre: "Pistes cyclables à Montréal | L’administration Martinez Ferrada lance une consultation"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2306888/eglise-fermeture-vente-lac-bouchette"
+    fiche: "03"
+    media: "Radio-Canada"
+    date: "2026-12-12"
+    titre: "Après le presbytère, l’église de Lac-Bouchette est maintenant à vendre"
+    garder: "N"
+    note: ""
+
   - adresse: "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle"
     fiche: "07"
     media: "Radio-Canada"
