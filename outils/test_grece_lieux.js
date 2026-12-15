@@ -33,12 +33,13 @@ function verifier(nom, ok, detail) {
 }
 const racine = document.getElementById("grece-lieux");
 const $ = (cle) => racine.querySelector(`[data-gra="${cle}"]`);
-const scene = $("scene"), avant = $("avant"), apres = $("apres"), fantome = $("fantome");
-const curseur = $("curseur"), dosage = $("dosage");
+const scene = $("scene"), avant = $("avant"), apres = $("apres");
+const curseur = $("curseur");
 const boutons = () => Array.from(racine.querySelectorAll(".gra__vue"));
 const enfonces = () => boutons().filter((b) => b.getAttribute("aria-pressed") === "true");
 const position = () => scene.style.getPropertyValue("--gra-pos");
 const nom = (img) => path.basename(img.getAttribute("src"));
+const creditsVisibles = () => Array.from(racine.querySelectorAll(".gra__credit[data-lieu]")).filter((c) => !c.hidden).map((c) => c.getAttribute("data-lieu"));
 function clic(el) { el.dispatchEvent(new window.MouseEvent("click", { bubbles: true })); }
 function regler(el, v) {
   el.value = String(v);
@@ -51,21 +52,22 @@ function pointeur(type, x, genre) {
   scene.dispatchEvent(e);
 }
 scene.getBoundingClientRect = () => ({ left: 100, top: 0, width: 400, height: 200, right: 500, bottom: 200 });
-const NOMS = "L'Acropole | L'Agora | La Pnyx | Athènes et Le Pirée | Le cap Sounion | Delphes | Olympie | Rhodes | Alexandrie";
+const NOMS = "L'Acropole | Delphes | Olympie";
 
 console.log("MISE EN PLACE");
-verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 9, boutons().length);
-verifier("neuf lieux nommés, dans l'ordre", boutons().map((b) => b.textContent).join(" | ") === NOMS, boutons().map((b) => b.textContent).join(" | "));
-verifier("trois groupes : Athènes, Grèce, Monde grec",
-  Array.from(racine.querySelectorAll(".gra__groupe-nom")).map((n) => n.textContent).join("|") === "Athènes|Grèce|Monde grec");
+verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 3, boutons().length);
+verifier("trois lieux nommés, dans l'ordre", boutons().map((b) => b.textContent).join(" | ") === NOMS, boutons().map((b) => b.textContent).join(" | "));
+verifier("deux groupes : Athènes, Sanctuaires",
+  Array.from(racine.querySelectorAll(".gra__groupe-nom")).map((n) => n.textContent).join("|") === "Athènes|Sanctuaires");
 verifier("le premier lieu est choisi", enfonces().length === 1 && enfonces()[0] === boutons()[0]);
-verifier("images de l'Acropole", nom(avant) === "grece-acropole-antiquite.jpg" && nom(apres) === "grece-acropole-aujourdhui.jpg" && nom(fantome) === "grece-acropole-fantome.svg");
+verifier("images de l'Acropole", nom(avant) === "grece-acropole-antiquite.jpg" && nom(apres) === "grece-acropole-aujourdhui.jpg");
 verifier("séparation au milieu", position() === "50%" && curseur.value === "50", position());
-verifier("Antiquité à gauche, aujourd'hui à droite", $("repere-avant").textContent === "Vers -400" && avant.classList.contains("gra__image--avant"));
+verifier("Antiquité à gauche, aujourd'hui à droite", $("repere-avant").textContent === "Antiquité" && avant.classList.contains("gra__image--avant"));
 verifier("crédit de chaque image tiré du registre",
-  composant.includes("{{credit:grece-acropole-antiquite.jpg}}") && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
+  ["acropole", "delphes", "olympie"].every((c) => composant.includes(`{{credit:grece-${c}-antiquite.jpg}}`)) && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
+verifier("seul le crédit de la maquette affichée est visible", creditsVisibles().join() === "acropole", creditsVisibles().join());
 verifier("légende remplie", /Parthénon/.test($("legende").textContent));
-verifier("images chargées à la demande", [avant, apres, fantome].every((i) => i.getAttribute("loading") === "lazy"));
+verifier("images chargées à la demande", [avant, apres].every((i) => i.getAttribute("loading") === "lazy"));
 const ids = Array.from(document.querySelectorAll("[id]")).map((n) => n.id);
 verifier("aucun identifiant en double", new Set(ids).size === ids.length);
 
@@ -91,43 +93,26 @@ pointeur("pointermove", 380, "touch");
 pointeur("pointerup", 380, "touch");
 verifier("au doigt, glisser déplace la séparation", position() === "70%", position());
 
-console.log("MODE SUPERPOSER");
-clic($("mode-superposer"));
-verifier("le mode Superposer est enfoncé, Comparer relâché",
-  $("mode-superposer").getAttribute("aria-pressed") === "true" && $("mode-glisser").getAttribute("aria-pressed") === "false");
-verifier("la scène passe en superposition", scene.classList.contains("est-superpose") && racine.classList.contains("est-superpose"));
-verifier("le curseur de séparation est désactivé", curseur.disabled === true);
-regler(dosage, 25);
-verifier("le dosage règle la transparence", scene.style.getPropertyValue("--gra-opacite") === "0.25", scene.style.getPropertyValue("--gra-opacite"));
-verifier("la transparence est dite au lecteur d'écran", dosage.getAttribute("aria-valuetext") === "Reconstitution visible à 25 %");
-const avantPos = position();
-pointeur("pointerdown", 150);
-pointeur("pointerup", 150);
-verifier("le pointeur ne déplace rien en superposition", position() === avantPos, position());
-clic(boutons()[2]);
-verifier("changer de lieu garde le mode", scene.classList.contains("est-superpose") && nom(fantome) === "grece-pnyx-fantome.svg");
-clic($("mode-glisser"));
-verifier("retour au mode Comparer", !scene.classList.contains("est-superpose") && curseur.disabled === false);
-
 console.log("LIEUX");
-clic(boutons()[7]);
-verifier("changer de lieu change les trois images", nom(avant) === "grece-rhodes-antiquite.jpg" && nom(apres) === "grece-rhodes-aujourdhui.jpg" && nom(fantome) === "grece-rhodes-fantome.svg");
-verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[7]);
-verifier("l'époque suit le lieu", $("repere-avant").textContent === "Vers -250", $("repere-avant").textContent);
-verifier("la note sur le Colosse est là", /hypothèses/.test($("note").textContent));
+clic(boutons()[2]);
+verifier("changer de lieu change les deux images", nom(avant) === "grece-olympie-antiquite.jpg" && nom(apres) === "grece-olympie-aujourdhui.jpg");
+verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[2]);
+verifier("le cadre prend les proportions du lieu", scene.style.getPropertyValue("--gra-ratio") === "1098 / 549", scene.style.getPropertyValue("--gra-ratio"));
+verifier("le crédit suit la maquette", creditsVisibles().join() === "olympie", creditsVisibles().join());
+verifier("la note nomme le musée", /British Museum/.test($("note").textContent));
 verifier("la séparation revient au milieu", position() === "50%" && curseur.value === "50");
 verifier("textes de remplacement à jour",
-  avant.alt === "Plan reconstitué de la ville de Rhodes dans l'Antiquité, vu du dessus"
-  && apres.alt === "Vue satellite actuelle de la ville de Rhodes, même cadrage", avant.alt + " / " + apres.alt);
+  avant.alt === "Maquette du sanctuaire d'Olympie dans l'Antiquité"
+  && apres.alt === "Vue aérienne actuelle du sanctuaire d'Olympie, sous le même angle", avant.alt + " / " + apres.alt);
 const manquantes = [];
 boutons().forEach((b) => {
   clic(b);
-  [avant, apres, fantome].forEach((img) => {
+  [avant, apres].forEach((img) => {
     if (!fs.existsSync(path.join(RACINE, "medias", "03-premiere-democratie", nom(img)))) manquantes.push(nom(img));
   });
   if (!$("legende").textContent || /undefined/.test(avant.alt + apres.alt)) manquantes.push("texte de " + b.textContent);
 });
-verifier("les 27 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
+verifier("les 6 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
 const registre = fs.readFileSync(path.join(RACINE, "medias", "sources.yml"), "utf8");
 const nonCredites = [];
 boutons().forEach((b) => {
@@ -157,22 +142,19 @@ verifier("les flèches restent au diaporama", vu === true);
 console.log("RÉINITIALISATION");
 const reinit = racine.querySelector(".gra__entete .reinitialiser");
 verifier("bouton Réinitialiser ajouté par page.js", racine.hasAttribute("data-reinitialiser") && !!reinit);
-clic(boutons()[5]);
-clic($("mode-superposer"));
-regler(dosage, 10);
+clic(boutons()[1]);
+regler(curseur, 12);
 if (reinit) clic(reinit);
-verifier("Réinitialiser revient au premier lieu, en mode Comparer, transparence par défaut",
-  enfonces()[0] === boutons()[0] && !scene.classList.contains("est-superpose") && dosage.value === "70" && position() === "50%",
-  nom(avant) + " " + dosage.value);
+verifier("Réinitialiser revient au premier lieu, séparation au milieu",
+  enfonces()[0] === boutons()[0] && position() === "50%" && nom(avant) === "grece-acropole-antiquite.jpg", nom(avant) + " " + position());
 
 console.log("DONNÉES");
 verifier("aucun tiret cadratin ni demi-cadratin", !/[–—]/.test(composant));
 verifier("aucun titre de niveau 2 ou 3", !/<h[23][ >]/.test(composant));
 verifier("aucune liste à puces", !/<[uo]l[ >]/.test(composant));
 verifier("variante pour le thème sombre", composant.includes('html[data-sombre="on"] .gra .gra__entete'));
-const svg = fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).filter((f) => /^grece-.*\.svg$/.test(f));
-verifier("les reconstitutions transparentes sont des SVG autonomes",
-  svg.length === 9 && svg.every((f) => { const t = fs.readFileSync(path.join(RACINE, "medias", "03-premiere-democratie", f), "utf8"); return t.startsWith("<svg") && !/<script|href="http/.test(t); }));
+verifier("plus de mode Superposer ni de fichiers schématiques",
+  !/superpos|fantome/i.test(composant) && fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).filter((f) => /^grece-/.test(f)).length === 6);
 
 console.log(echecs ? `\n${echecs} échec(s)` : "\nTout est vert.");
 process.exit(echecs ? 1 : 0);
