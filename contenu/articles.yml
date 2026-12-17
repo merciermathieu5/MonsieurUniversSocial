@@ -24,53 +24,13 @@
 
 articles:
 
-  # ---------------- À JUGER ----------------
-  - adresse: "https://ici.radio-canada.ca/article/info/2307756/revenus-fiscaux-ville-becancour-ralentissement"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-16"
-    titre: "Des millions de dollars de revenus malgré les déboires de la filière batterie"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.lapresse.ca/actualites/environnement/2026-12-16/incendies-de-foret/hausse-record-du-carbone-atmospherique-en-2024-selon-une-etude.php"
-    fiche: "06"
-    media: "La Presse"
-    date: "2026-12-16"
-    titre: "Incendies de forêt  | Hausse record du carbone atmosphérique en 2024, selon une étude"
-    garder: ""
-    note: ""
-
+  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2304180/citation-patrimoine-municipalite-bati-demolition"
     fiche: "03"
     media: "Radio-Canada"
     date: "2026-12-16"
     titre: "Comment préserver le patrimoine bâti?"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/videos/1-10836311/bassin-riviere-seal-vers-un-statut-parc-national"
-    fiche: "13"
-    media: "Radio-Canada"
-    date: "2026-12-15"
-    titre: "Le bassin de la rivière Seal vers un statut de parc national"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/videos/1-10836560/port-quebec-obtient-300-millions-$-ottawa-pour-refection-ses-quais"
-    fiche: "09"
-    media: "Radio-Canada"
-    date: "2026-12-15"
-    titre: "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-le-rachete-a-moitie-prix.php"
-    fiche: "07"
-    media: "La Presse"
-    date: "2026-12-15"
-    titre: "Ancien terrain de Northvolt | Hydro-Québec le rachète à moitié prix"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.lapresse.ca/affaires/entreprises/2026-12-15/hausse-des-tarifs-pour-l-electricite/hydro-quebec-lance-un-dernier-appel-pour-les-centres-de-donnees.php"
@@ -78,23 +38,7 @@ articles:
     media: "La Presse"
     date: "2026-12-15"
     titre: "Hausse des tarifs pour l’électricité | Hydro-Québec lance un dernier appel pour les centres de données"
-    garder: ""
-    note: ""
-
-  - adresse: "https://ici.radio-canada.ca/article/info/2307229/demandes-centres-donnes-energie-nb"
-    fiche: "07"
-    media: "Radio-Canada"
-    date: "2026-12-15"
-    titre: "12 centres de données proposés au N.-B. : Bathurst, Edmundston et Saint-André ciblées"
-    garder: ""
-    note: ""
-
-  - adresse: "https://www.journaldemontreal.com/2026/12/15/hydro-quebec-mise-sur-lia-pour-reduire-les-delais-de-branchement"
-    fiche: "07"
-    media: "Journal de Montréal"
-    date: "2026-12-15"
-    titre: "Hydro-Québec mise sur l'IA pour réduire les délais de branchement"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://www.lapresse.ca/actualites/grand-montreal/2026-12-15/logement-social/montreal-injecte-des-millions-dans-un-fonds-pour-demarrer-23-projets.php"
@@ -102,7 +46,7 @@ articles:
     media: "La Presse"
     date: "2026-12-15"
     titre: "Logement social | Montréal injecte des millions dans un fonds pour démarrer 23 projets"
-    garder: ""
+    garder: "O"
     note: ""
 
   - adresse: "https://ici.radio-canada.ca/article/info/2307376/logement-social-abordable-intermediaire-quebec"
@@ -110,19 +54,9 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-15"
     titre: "Les logements « abordables intermédiaires » explosent à Québec"
-    garder: ""
+    garder: "O"
     note: ""
 
-  - adresse: "https://ici.radio-canada.ca/article/info/2307393/eglise-saint-patrice-gite-touristique"
-    fiche: "05"
-    media: "Radio-Canada"
-    date: "2026-12-14"
-    titre: "Un projet de gîte touristique à l’église Saint-Patrice"
-    garder: ""
-    note: ""
-
-
-  # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/en-bref/1-10833226/hydro-quebec-manque-eau-dans-ses-reservoirs"
     fiche: "07"
     media: "Radio-Canada"
@@ -4349,6 +4283,62 @@ articles:
 
 
   # ---------------- REFUSÉS (N) ----------------
+  - adresse: "https://ici.radio-canada.ca/article/info/2307756/revenus-fiscaux-ville-becancour-ralentissement"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-16"
+    titre: "Des millions de dollars de revenus malgré les déboires de la filière batterie"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/actualites/environnement/2026-12-16/incendies-de-foret/hausse-record-du-carbone-atmospherique-en-2024-selon-une-etude.php"
+    fiche: "06"
+    media: "La Presse"
+    date: "2026-12-16"
+    titre: "Incendies de forêt  | Hausse record du carbone atmosphérique en 2024, selon une étude"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/videos/1-10836311/bassin-riviere-seal-vers-un-statut-parc-national"
+    fiche: "13"
+    media: "Radio-Canada"
+    date: "2026-12-15"
+    titre: "Le bassin de la rivière Seal vers un statut de parc national"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/videos/1-10836560/port-quebec-obtient-300-millions-$-ottawa-pour-refection-ses-quais"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-15"
+    titre: "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/entreprises/2026-12-15/ancien-terrain-de-northvolt/hydro-quebec-le-rachete-a-moitie-prix.php"
+    fiche: "07"
+    media: "La Presse"
+    date: "2026-12-15"
+    titre: "Ancien terrain de Northvolt | Hydro-Québec le rachète à moitié prix"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307229/demandes-centres-donnes-energie-nb"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-15"
+    titre: "12 centres de données proposés au N.-B. : Bathurst, Edmundston et Saint-André ciblées"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/15/hydro-quebec-mise-sur-lia-pour-reduire-les-delais-de-branchement"
+    fiche: "07"
+    media: "Journal de Montréal"
+    date: "2026-12-15"
+    titre: "Hydro-Québec mise sur l'IA pour réduire les délais de branchement"
+    garder: "N"
+    note: ""
+
   - adresse: "https://www.lapresse.ca/affaires/economie/2026-12-14/canada/les-ventes-du-secteur-manufacturier-ont-atteint-un-niveau-record-en-octobre.php"
     fiche: "09"
     media: "La Presse"
@@ -4370,6 +4360,14 @@ articles:
     media: "Journal de Montréal"
     date: "2026-12-14"
     titre: "Des entrepreneurs d’ici profitent de la manne des centres de données IA"
+    garder: "N"
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307393/eglise-saint-patrice-gite-touristique"
+    fiche: "05"
+    media: "Radio-Canada"
+    date: "2026-12-14"
+    titre: "Un projet de gîte touristique à l’église Saint-Patrice"
     garder: "N"
     note: ""
 
