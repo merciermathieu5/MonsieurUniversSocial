@@ -24,6 +24,72 @@
 
 articles:
 
+  # ---------------- À JUGER ----------------
+  - adresse: "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud"
+    fiche: "11"
+    media: "Radio-Canada"
+    date: "2026-12-17"
+    titre: "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/actualites/environnement/2026-12-17/biomethanisation/treize-fermiers-du-fumier-et-une-premiere-au-quebec.php"
+    fiche: "10"
+    media: "La Presse"
+    date: "2026-12-17"
+    titre: "Biométhanisation | Treize fermiers, du fumier et une première au Québec"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/international/caraibes/2026-12-17/sanctions-americaines-contre-cuba/l-agriculture-s-effondre-alors-que-les-fermes-sont-paralysees.php"
+    fiche: "10"
+    media: "La Presse"
+    date: "2026-12-17"
+    titre: "Sanctions américaines contre Cuba | L’agriculture s’effondre alors que les fermes sont paralysées"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees"
+    fiche: "07"
+    media: "Radio-Canada"
+    date: "2026-12-17"
+    titre: "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/economie/2026-12-17/guerre-commerciale-de-l-administration-trump/l-industrie-forestiere-du-quebec-lorgne-le-marche-mexicain.php"
+    fiche: "06"
+    media: "La Presse"
+    date: "2026-12-17"
+    titre: "Guerre commerciale de l’administration Trump | L’industrie forestière du Québec lorgne le marché mexicain"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/2026-12-17/airbnb-et-vrbo/selon-l-ia-le-tiers-des-logements-sont-non-conformes-a-montreal.php"
+    fiche: "05"
+    media: "La Presse"
+    date: "2026-12-17"
+    titre: "Airbnb et Vrbo | Selon l’IA, le tiers des logements sont non conformes à Montréal"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2307894/rankin-inlet-urgence-electricite-militaire"
+    fiche: "12"
+    media: "Radio-Canada"
+    date: "2026-12-16"
+    titre: "Le Nunavut prolonge l’état d’urgence lié aux pannes électriques à Rankin Inlet"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/2026-12-16/centres-de-donnees/google-demande-a-la-regie-de-l-energie-de-rejeter-la-hausse-des-tarifs-d-electricite.php"
+    fiche: "07"
+    media: "La Presse"
+    date: "2026-12-16"
+    titre: "Centres de données | Google demande à la Régie de l’énergie de rejeter la hausse des tarifs d’électricité"
+    garder: ""
+    note: ""
+
+
   # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2304180/citation-patrimoine-municipalite-bati-demolition"
     fiche: "03"
