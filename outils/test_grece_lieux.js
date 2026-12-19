@@ -53,7 +53,7 @@ function pointeur(type, x, genre) {
   scene.dispatchEvent(e);
 }
 scene.getBoundingClientRect = () => ({ left: 100, top: 0, width: 400, height: 200, right: 500, bottom: 200 });
-const NOMS = "L'Acropole | Le Parthénon et l'Érechthéion | Les Propylées | Le théâtre de Dionysos | L'Agora | La Pnyx | Le Céramique | L'Olympiéion | Les Longs Murs et Le Pirée | Le cap Sounion";
+const NOMS = "L'Acropole | Le Parthénon et l'Érechthéion | Les Propylées | Le théâtre de Dionysos | L'Agora | La Pnyx | Le Céramique (Kerameikos) | L'Olympiéion | Les Longs Murs et Le Pirée | Le cap Sounion";
 
 console.log("MISE EN PLACE");
 verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 10, boutons().length);
