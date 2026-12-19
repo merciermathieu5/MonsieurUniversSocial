@@ -81,8 +81,10 @@
 .gra.est-plein-ecran > .gra__vues { max-height: 32vh; overflow-y: auto; }
 .gra.est-plein-ecran .gra__groupe { flex-wrap: wrap; }
 .gra.est-plein-ecran .gra__figure { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
-.gra.est-plein-ecran .gra__scene { flex: 1 1 auto; min-height: 0; width: 100%; aspect-ratio: auto; max-height: none; background: #10171F; }
-.gra.est-plein-ecran .gra__image { object-fit: contain; }
+/* Le cadre prend la place libre; la scène y garde exactement les proportions
+   des images (pas de bandes), et les étiquettes restent posées sur l'image. */
+.gra.est-plein-ecran .gra__cadre { flex: 1 1 auto; min-height: 0; container-type: size; display: grid; place-items: center; background: var(--surface-2); }
+.gra.est-plein-ecran .gra__scene { width: min(100cqw, 200cqh); height: auto; aspect-ratio: 2 / 1; max-height: none; box-shadow: 0 2px 14px rgba(0,0,0,.18); }
 .gra.est-plein-ecran .gra__pied { flex: none; max-height: 26vh; overflow-y: auto; padding: .8rem 1.6rem; }
 .gra.est-plein-ecran .gra__legende { font-size: 1.02rem; }
 .gra.est-plein-ecran .gra__point { width: 2.3rem; height: 2.3rem; margin: -1.15rem 0 0 -1.15rem; font-size: .95rem; }
@@ -113,6 +115,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <span class="gra__nav"><button type="button" data-gra="prec" aria-label="Lieu précédent">&lsaquo;</button><button type="button" data-gra="suiv" aria-label="Lieu suivant">&rsaquo;</button></span>
 </div>
 <figure class="gra__figure">
+<div class="gra__cadre">
 <div class="gra__scene" data-gra="scene">
 <img class="gra__image gra__image--apres" data-gra="apres" src="../medias/03-premiere-democratie/grece-acropole-aujourdhui.jpg" alt="Vue aérienne actuelle de l'Acropole d'Athènes" loading="lazy" decoding="async" draggable="false">
 <img class="gra__image gra__image--avant" data-gra="avant" src="../medias/03-premiere-democratie/grece-acropole-antiquite.jpg" alt="Reconstitution de l'Acropole d'Athènes dans l'Antiquité" loading="lazy" decoding="async" draggable="false">
@@ -121,6 +124,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <input class="gra__curseur" data-gra="curseur" type="range" min="0" max="100" step="1" value="50" aria-label="Comparer l'Antiquité et aujourd'hui">
 <span class="gra__trait" aria-hidden="true"><span class="gra__poignee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <p class="gra__absent">Images à récupérer <code>medias/03-premiere-democratie</code></p>
+</div>
 </div>
 <figcaption class="gra__pied">
 <p class="gra__legende" data-gra="legende"></p>
