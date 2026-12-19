@@ -9,13 +9,13 @@
 acropole:      {source: classical_acropolis-1.jpg, earth: "@37.97175,23.72585,140a,315d,35y,143h,53t"}
 parthenon:     {source: classical_acropolis2.jpg, earth: "@37.971837,23.726550,160a,132d,31.9y,226.9h,77.0t"}
 propylees:     {source: classical_acropolis4.jpg, earth: "@37.971720,23.725060,150a,97d,23.4y,92h,84.9t"}
-pente-sud:     {source: classicalsouthslope.jpg, earth: "@37.97085,23.72755,100a,250d,45y,335h,61t"}
+pente-sud:     {source: classicalsouthslope.jpg, earth: "@37.970562,23.727854,100a,304d,30y,321.4h,75t"}
 agora:         {source: classical_agora.jpg, earth: "@37.97505,23.72300,65a,365d,35y,243h,43t"}
-pnyx:          {source: "vidéo ulAxMLJ7O7M, 8 min 19 s", earth: "@37.971806,23.719322,95a,336d,30y,326.7h,71.1t"}
+pnyx:          {source: "vidéo ulAxMLJ7O7M, 8 min 19 s", earth: "@37.97185,23.71960,100a,260d,30y,345h,57t"}
 ceramique:     {source: athenscl.jpg, earth: "@37.974037,23.721606,50a,706d,32.1y,145.7h,87.9t"}
 olympieion:    {source: "vidéo ulAxMLJ7O7M, 10 min 40 s", earth: "@37.969942,23.731789,65a,343d,33.7y,291.6h,75.3t"}
-athenes-piree: {source: "vidéo ulAxMLJ7O7M, 1 min 7 s", earth: "@37.977868,23.726859,60a,4600d,30y,243.3h,78.5t"}
-sounion:       {source: sounion3d2.jpg, earth: "@37.650677,24.024206,55a,221d,30y,295.9h,76.7t"}
+athenes-piree: {source: "vidéo ulAxMLJ7O7M, 1 min 7 s", earth: "@37.9735,23.723,60a,3600d,45y,244.5h,70t"}
+sounion:       {source: sounion3d2.jpg, earth: "@37.650740,24.023408,44a,172d,37.1y,291.2h,81.5t"}
 carte:         {source: "vidéo ulAxMLJ7O7M, 1 min 4,5 s"}
 # Caméras calculées : points de repère géographiques (temples, collines, ports)
 # repérés sur la reconstitution, puis position de caméra Google Earth ajustée
