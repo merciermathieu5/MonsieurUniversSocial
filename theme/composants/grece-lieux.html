@@ -4,13 +4,26 @@
 .gra .gra__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
 .gra .gra__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .gra .gra__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 10rem; text-align: right; line-height: 1.35; }
-.gra__carte { position: relative; margin: 0; border-bottom: 1px solid var(--trait); background: #1A2530; line-height: 0; }
+.gra__carte { position: relative; margin: 0; border-bottom: 1px solid var(--trait); background: #1A2530; line-height: 0; overflow: hidden; touch-action: pan-y; }
+.gra__carte.est-zoomee { touch-action: none; cursor: grab; }
+.gra__carte.est-tiree { cursor: grabbing; }
+.gra__carte-plan { --z: 1; position: relative; transform-origin: 0 0; will-change: transform; }
+.gra__carte.est-anime .gra__carte-plan { transition: transform .25s ease; }
+.gra__zoom { position: absolute; right: .6rem; bottom: .6rem; z-index: 3; display: flex; flex-direction: column; gap: .3rem; line-height: 1; }
+.gra__zoom button { width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: var(--rayon); background: rgba(18,26,34,.82); color: #fff; font-family: var(--titre); font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.gra__zoom button:hover { background: var(--matiere-fonce); }
+.gra__zoom button:focus-visible { outline: 3px solid var(--signal); outline-offset: 1px; }
+.gra__zoom button:disabled { opacity: .4; cursor: default; }
+.gra .gra__zoom-aide { position: absolute; left: 50%; bottom: .7rem; z-index: 3; margin: 0; padding: .35rem .7rem; transform: translateX(-50%); border-radius: var(--rayon); background: rgba(18,26,34,.88); color: #fff; font-family: var(--titre); font-size: .76rem; line-height: 1.3; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.gra .gra__zoom-aide.est-visible { opacity: 1; }
 .gra__carte-image { display: block; width: 100%; height: auto; }
-.gra__point { position: absolute; z-index: 1; width: 1.9rem; height: 1.9rem; margin: -.95rem 0 0 -.95rem; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--matiere-fonce); color: #fff; font-family: var(--titre); font-weight: 700; font-size: .8rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,.5); transition: transform .15s, background .15s; }
-.gra__point:hover, .gra__point:focus-visible { transform: scale(1.15); z-index: 2; }
+.gra__point { position: absolute; z-index: 1; transform: scale(calc(1 / var(--z))); width: 1.9rem; height: 1.9rem; margin: -.95rem 0 0 -.95rem; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--matiere-fonce); color: #fff; font-family: var(--titre); font-weight: 700; font-size: .8rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,.5); transition: transform .15s, background .15s; }
+.gra__point:hover, .gra__point:focus-visible { transform: scale(calc(1.15 / var(--z))); z-index: 2; }
 .gra__point:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
-.gra__point[aria-pressed="true"] { background: #fff; color: var(--matiere-fonce); border-color: var(--matiere-fonce); transform: scale(1.2); z-index: 2; }
+.gra__point[aria-pressed="true"] { background: #fff; color: var(--matiere-fonce); border-color: var(--matiere-fonce); transform: scale(calc(1.2 / var(--z))); z-index: 2; }
 .gra__point-nom { position: absolute; left: 50%; bottom: calc(100% + .35rem); transform: translateX(-50%); white-space: nowrap; padding: .25rem .5rem; border-radius: var(--rayon); background: rgba(18,26,34,.88); color: #fff; font-family: var(--titre); font-weight: 600; font-size: .72rem; line-height: 1.2; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.gra__point--bord::before { content: "\2190"; position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: .15rem; color: #fff; font-size: 1rem; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+.gra__point--bord .gra__point-nom { left: 0; transform: none; }
 .gra__point:hover .gra__point-nom, .gra__point:focus-visible .gra__point-nom { opacity: 1; }
 .gra .gra__carte-titre { position: absolute; top: .55rem; left: .7rem; margin: 0; padding: .3rem .6rem; border-radius: var(--rayon); background: rgba(18,26,34,.78); color: #fff; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; }
 .gra__vue-no { display: inline-block; min-width: 1.15rem; margin-right: .35rem; padding: .05rem .25rem; border-radius: 100px; background: var(--matiere-voile); color: var(--matiere-fonce); font-size: .72rem; text-align: center; }
@@ -77,7 +90,11 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <p class="gra__consigne">Choisis un lieu sur la carte, puis fais glisser le curseur</p>
 </header>
 <div class="gra__carte" data-gra="carte">
-<img class="gra__carte-image" src="../medias/03-premiere-democratie/grece-carte-athenes.jpg" alt="Reconstitution d'Athènes au 5e siècle av. J.-C., vue du ciel, avec ses remparts et les Longs Murs vers Le Pirée" width="1600" height="694" loading="lazy" decoding="async">
+<div class="gra__carte-plan" data-gra="plan">
+<img class="gra__carte-image" src="../medias/03-premiere-democratie/grece-carte-athenes.jpg" alt="Reconstitution d'Athènes au 5e siècle av. J.-C., vue du ciel, avec ses remparts; les Longs Murs partent vers Le Pirée à gauche" width="2400" height="1045" loading="lazy" decoding="async" draggable="false">
+</div>
+<div class="gra__zoom"><button type="button" data-gra="zoom-plus" aria-label="Agrandir la carte">+</button><button type="button" data-gra="zoom-moins" aria-label="Réduire la carte" disabled>&minus;</button></div>
+<p class="gra__zoom-aide" data-gra="zoom-aide" aria-hidden="true">Ctrl + molette pour zoomer</p>
 <p class="gra__carte-titre" aria-hidden="true">Athènes vers -400 : clique sur un lieu</p>
 </div>
 <div class="gra__vues" data-gra="vues" role="group" aria-label="Lieux"></div>
@@ -127,31 +144,31 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   // x et y : position du lieu sur la carte, en % de sa largeur et de sa hauteur.
   var GROUPES = [
     { nom: "Athènes", lieux: [
-      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784", x: 36.9, y: 56,
+      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784", x: 56.2, y: 39,
         legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent des temples de marbre pour Athéna, la protectrice de la cité. Au pied de la colline, sur la pente sud, se trouvent des sanctuaires et des théâtres.",
         note: "La reconstitution montre l'Acropole vers -400. Repère le Parthénon : ses colonnes sont encore debout aujourd'hui." },
-      { cle: "parthenon", nom: "Le Parthénon et l'Érechthéion", de: "du Parthénon et de l'Érechthéion", ratio: "1568 / 784", x: 37.8, y: 47.6,
+      { cle: "parthenon", nom: "Le Parthénon et l'Érechthéion", de: "du Parthénon et de l'Érechthéion", ratio: "1568 / 784", x: 60.5, y: 34.1,
         legende: "<strong>Le Parthénon</strong> est le temple d'Athéna, bâti de -447 à -432. Il abritait une statue géante de la déesse, couverte d'or et d'ivoire. À côté, l'<strong>Érechthéion</strong> honore Athéna et Poséidon; une de ses façades est soutenue par des statues de jeunes femmes, les caryatides.",
         note: "Les temples grecs étaient peints de couleurs vives. Le blanc des ruines vient du temps, qui a effacé la peinture." },
-      { cle: "propylees", nom: "Les Propylées", de: "des Propylées", ratio: "1568 / 784", x: 41.6, y: 45.8,
+      { cle: "propylees", nom: "Les Propylées", de: "des Propylées", ratio: "1568 / 784", x: 53.7, y: 32.7,
         legende: "<strong>Les Propylées</strong> forment l'entrée monumentale de l'Acropole. Les processions religieuses y passaient pour monter vers les temples. Sur le bastion de droite se dresse le petit temple d'<strong>Athéna Nikè</strong>, la Victoire.",
         note: "Repère le temple d'Athéna Nikè, au bord du rocher : il est encore debout aujourd'hui." },
-      { cle: "pente-sud", nom: "Le théâtre de Dionysos", de: "du théâtre de Dionysos", ratio: "1568 / 784", x: 30, y: 58.8,
+      { cle: "pente-sud", nom: "Le théâtre de Dionysos", de: "du théâtre de Dionysos", ratio: "1568 / 784", x: 64.1, y: 48.7,
         legende: "Sur la pente sud de l'Acropole, le <strong>théâtre de Dionysos</strong> accueille les concours de tragédies et de comédies, devant des milliers de citoyens. Juste à côté, l'<strong>Odéon de Périclès</strong>, au grand toit, sert aux concours de musique.",
         note: "Vers -400, les gradins du théâtre étaient encore en bois. Les gradins de pierre visibles aujourd'hui sont plus récents." },
-      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784", x: 56.3, y: 51.9,
+      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784", x: 49.4, y: 19.7,
         legende: "<strong>L'Agora</strong> est la place publique d'Athènes. On y fait du commerce, mais c'est aussi le cœur politique de la cité : la Boulè siège au Bouleutérion, les prytanes logent à la Tholos et les citoyens jugent les procès à l'Héliée.",
         note: "Le long bâtiment au toit de tuiles sur la vue actuelle est le portique d'Attale, reconstruit au 20e siècle. Il date du 2e siècle av. J.-C. : il n'existait pas encore vers -400." },
-      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", x: 46.3, y: 41.5,
+      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", x: 30.3, y: 31.1,
         legende: "<strong>La Pnyx</strong> est la colline où se réunit l'ecclésia, l'assemblée des citoyens. Environ 6 000 hommes s'assoient sur la pente pour écouter les orateurs, qui parlent depuis une tribune taillée dans le roc, puis votent à main levée.",
         note: "Repère le grand mur courbe : il retenait la terrasse où s'assoyaient les citoyens. Les femmes, les métèques et les esclaves n'y avaient pas leur place." },
-      { cle: "ceramique", nom: "Le Céramique (Kerameikos)", de: "du Céramique", ratio: "1568 / 784", x: 75.9, y: 47.6,
+      { cle: "ceramique", nom: "Le Céramique (Kerameikos)", de: "du Céramique", ratio: "1568 / 784", x: 39.5, y: 7.8,
         legende: "<strong>Le Céramique</strong> (en grec, <em>Kerameikos</em>) est le quartier des potiers, au nord-ouest de la ville. Les grandes portes du <strong>Dipylon</strong> s'ouvrent dans le rempart. Juste à l'extérieur s'étend le cimetière public, où Athènes enterre les soldats morts à la guerre.",
         note: "C'est là que Périclès prononce son célèbre discours en l'honneur des soldats morts, en -431." },
-      { cle: "olympieion", nom: "L'Olympiéion", de: "de l'Olympiéion", ratio: "1568 / 784", x: 22.5, y: 67.7,
+      { cle: "olympieion", nom: "L'Olympiéion", de: "de l'Olympiéion", ratio: "1568 / 784", x: 91.8, y: 66.4,
         legende: "<strong>L'Olympiéion</strong> devait être un immense temple dédié à Zeus, au sud-est de l'Acropole. Les tyrans le commencent au 6e siècle av. J.-C., mais la démocratie abandonne le chantier. Vers -400, on ne voit que sa plateforme et quelques tambours de colonnes.",
         note: "L'empereur romain Hadrien a terminé le temple vers 130 apr. J.-C. Il en reste aujourd'hui 15 colonnes debout." },
-      { cle: "athenes-piree", nom: "Les Longs Murs et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", x: 12.8, y: 18,
+      { cle: "athenes-piree", nom: "Les Longs Murs et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", x: 2.2, y: 38,
         legende: "<strong>Les Longs Murs</strong> relient Athènes à son port, Le Pirée, sur environ 6 km. En cas de guerre, la ville reste ravitaillée par la mer grâce à sa flotte de trières.",
         note: "La ville moderne recouvre aujourd'hui tout l'espace entre Athènes et la mer." }
     ] },
@@ -225,6 +242,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   }
 
   var carte = racine.querySelector('[data-gra="carte"]');
+  var plan = racine.querySelector('[data-gra="plan"]');
   var points = [];
   GROUPES.forEach(function (g) {
     var groupe = document.createElement("div");
@@ -266,14 +284,113 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       p.setAttribute("aria-pressed", i === 0 ? "true" : "false");
       p.dataset.lieu = String(i);
       p.addEventListener("click", function () {
+        if (vueCarte.aGlisse) return;
         montrer(i);
         if (scene.scrollIntoView && scene.getBoundingClientRect().top > window.innerHeight * .6) scene.scrollIntoView({ behavior: "smooth", block: "center" });
       });
-      carte.appendChild(p);
+      if (l.x < 4) p.classList.add("gra__point--bord");
+      plan.appendChild(p);
       points.push(p);
     });
     zoneVues.appendChild(groupe);
   });
+
+
+  // Zoom et déplacement de la carte : molette (avec Ctrl hors du plein écran),
+  // pincement à deux doigts, boutons + et −, puis glisser pour se déplacer.
+  // Les points restent collés à leur lieu et gardent leur taille.
+  var vueCarte = { z: 1, x: 0, y: 0, aGlisse: false };
+  var ZMAX = 4;
+  var aide = racine.querySelector('[data-gra="zoom-aide"]');
+  var plus = racine.querySelector('[data-gra="zoom-plus"]');
+  var moins = racine.querySelector('[data-gra="zoom-moins"]');
+  var minuterieAide = null;
+  function borner() {
+    var l = carte.clientWidth, h = carte.clientHeight;
+    vueCarte.x = Math.min(0, Math.max(l - l * vueCarte.z, vueCarte.x));
+    vueCarte.y = Math.min(0, Math.max(h - h * vueCarte.z, vueCarte.y));
+  }
+  function appliquer(anime) {
+    borner();
+    carte.classList.toggle("est-anime", !!anime);
+    plan.style.transform = "translate(" + vueCarte.x + "px," + vueCarte.y + "px) scale(" + vueCarte.z + ")";
+    plan.style.setProperty("--z", vueCarte.z);
+    carte.classList.toggle("est-zoomee", vueCarte.z > 1.001);
+    plus.disabled = vueCarte.z >= ZMAX - .001;
+    moins.disabled = vueCarte.z <= 1.001;
+  }
+  function zoomer(facteur, cx, cy, anime) {
+    var z = Math.max(1, Math.min(ZMAX, vueCarte.z * facteur));
+    var k = z / vueCarte.z;
+    vueCarte.x = cx - (cx - vueCarte.x) * k;
+    vueCarte.y = cy - (cy - vueCarte.y) * k;
+    vueCarte.z = z;
+    appliquer(anime);
+  }
+  function remettreCarte() { vueCarte.z = 1; vueCarte.x = 0; vueCarte.y = 0; appliquer(true); }
+  plus.addEventListener("click", function () { zoomer(1.6, carte.clientWidth / 2, carte.clientHeight / 2, true); });
+  moins.addEventListener("click", function () { zoomer(1 / 1.6, carte.clientWidth / 2, carte.clientHeight / 2, true); });
+  carte.addEventListener("wheel", function (e) {
+    var plein = racine.classList.contains("est-plein-ecran");
+    if (!plein && !e.ctrlKey) {
+      aide.classList.add("est-visible");
+      clearTimeout(minuterieAide);
+      minuterieAide = setTimeout(function () { aide.classList.remove("est-visible"); }, 1400);
+      return;
+    }
+    e.preventDefault();
+    var b = carte.getBoundingClientRect();
+    zoomer(Math.exp(-e.deltaY * .0015), e.clientX - b.left, e.clientY - b.top, false);
+  }, { passive: false });
+  var doigts = {};
+  var depart = null;
+  function nbDoigts() { return Object.keys(doigts).length; }
+  function etat() {
+    var ids = Object.keys(doigts), b = carte.getBoundingClientRect();
+    var a = doigts[ids[0]], c = ids[1] ? doigts[ids[1]] : a;
+    return { cx: (a.x + c.x) / 2 - b.left, cy: (a.y + c.y) / 2 - b.top, d: Math.hypot(a.x - c.x, a.y - c.y) };
+  }
+  carte.addEventListener("pointerdown", function (e) {
+    if (e.target.closest(".gra__zoom")) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    doigts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (nbDoigts() === 1) vueCarte.aGlisse = false;
+    depart = { e: etat(), x: vueCarte.x, y: vueCarte.y, z: vueCarte.z };
+  });
+  carte.addEventListener("pointermove", function (e) {
+    if (!doigts[e.pointerId]) return;
+    doigts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var s = etat(), n = nbDoigts();
+    if (n === 1 && vueCarte.z <= 1.001) return;  // au doigt, on laisse la page défiler
+    var dx = s.cx - depart.e.cx, dy = s.cy - depart.e.cy;
+    if (!vueCarte.aGlisse && Math.hypot(dx, dy) < 5 && n === 1) return;
+    if (!vueCarte.aGlisse) {
+      vueCarte.aGlisse = true;
+      carte.classList.add("est-tiree");
+      try { carte.setPointerCapture(e.pointerId); } catch (erreur) { /* facultatif */ }
+    }
+    if (n >= 2 && depart.e.d > 0) {
+      var z = Math.max(1, Math.min(ZMAX, depart.z * s.d / depart.e.d)), k = z / depart.z;
+      vueCarte.z = z;
+      vueCarte.x = s.cx - (depart.e.cx - depart.x) * k;
+      vueCarte.y = s.cy - (depart.e.cy - depart.y) * k;
+    } else {
+      vueCarte.x = depart.x + dx;
+      vueCarte.y = depart.y + dy;
+    }
+    appliquer(false);
+  });
+  function lacher(e) {
+    if (!doigts[e.pointerId]) return;
+    delete doigts[e.pointerId];
+    carte.classList.remove("est-tiree");
+    if (nbDoigts()) depart = { e: etat(), x: vueCarte.x, y: vueCarte.y, z: vueCarte.z };
+    setTimeout(function () { if (!nbDoigts()) vueCarte.aGlisse = false; }, 0);
+  }
+  carte.addEventListener("pointerup", lacher);
+  carte.addEventListener("pointercancel", lacher);
+  window.addEventListener("resize", function () { appliquer(false); });
+  appliquer(false);
 
   [avant, apres].forEach(function (img) {
     img.addEventListener("error", function () { scene.classList.add("est-absent"); });
@@ -308,7 +425,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   });
 
   // Réinitialiser (bouton ajouté par page.js grâce à data-reinitialiser).
-  racine.addEventListener("reinitialiser", function () { montrer(0); });
+  racine.addEventListener("reinitialiser", function () { montrer(0); remettreCarte(); });
 
   montrer(0);
 })();
