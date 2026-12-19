@@ -1,23 +1,25 @@
 # Vues du comparateur grece-lieux (Athènes) : d'où vient chaque image.
+# Reconstitutions : Dimitris Tsalkanis, Ancient Athens 3D, reproduites avec
+# son autorisation (courriel du 19 décembre 2026). Filigrane répété retiré;
+# logo et titres exclus par le recadrage. Aucune image n'est déformée : les
+# deux images d'une paire sont recadrées au même rapport (2:1), puis mises à
+# l'échelle (1568 x 784).
 # Format Google Earth : latitude, longitude, altitude du point visé (m),
-# distance de la caméra (m), champ de vision (degrés), cap (degrés depuis le
-# nord), inclinaison (0 = verticale). Style de carte « Épuré », interface
-# masquée. Fenêtre Earth de 1536 x 639 px CSS, échelle 1,25.
-# Les deux images d'une paire sont recadrées au même rapport puis mises à
-# l'échelle, sans déformation (outils/paire_grece.py).
+# distance (m), champ de vision (degrés), cap, inclinaison. Style « Épuré »,
+# interface masquée, fenêtre de 1536 x 639 px CSS, échelle 1,25.
 acropole:
   reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/11/classical_acropolis-1.jpg
+  recadrage: x 160-1760, y 0-800 (sur 1920 x 1080)
   earth: https://earth.google.com/web/@37.97175,23.72585,140a,315d,35y,143h,53t,0r
-  rapport: 16/9
 agora:
   reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/10/classical_agora.jpg
+  recadrage: x 170-1750, y 0-790
   earth: https://earth.google.com/web/@37.97505,23.72300,65a,365d,35y,243h,43t,0r
-  rapport: 16/9
 pnyx:
-  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 8 min 30 s, bandes noires retirées)
-  earth: https://earth.google.com/web/@37.97225,23.72200,90a,450d,40y,71h,75t,0r
-  rapport: 2/1
+  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 8 min 19 s)
+  recadrage: x 300-1920, y 170-980
+  earth: https://earth.google.com/web/@37.97180,23.71925,100a,330d,35y,290h,48t,0r
 athenes-piree:
-  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 1 min 7 s, bandes noires retirées)
-  earth: https://earth.google.com/web/@37.96950,23.71600,60a,4800d,35y,219h,72t,0r
-  rapport: 2/1
+  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 1 min 7 s)
+  recadrage: x 300-1920, y 170-980
+  earth: https://earth.google.com/web/@37.97447,23.72026,90a,2600d,50y,244h,74t,0r

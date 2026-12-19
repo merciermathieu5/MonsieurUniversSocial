@@ -188,11 +188,10 @@ Visite d'Athènes dans Assassin's Creed Odyssey
 
 ### Les lieux du monde grec, hier et aujourd'hui
 
-Les grands lieux de la Grèce antique n'ont pas disparu : leurs vestiges se
-voient encore aujourd'hui. Des reconstitutions 3D et des maquettes de musée
-montrent ces lieux tels qu'ils étaient dans l'Antiquité, d'après les fouilles
-archéologiques. Compare chacune avec une vue aérienne actuelle prise à peu
-près sous le même angle.
+Les grands lieux d'Athènes n'ont pas disparu : leurs vestiges se voient
+encore aujourd'hui. Des reconstitutions 3D montrent ces lieux tels qu'ils
+étaient au 5e siècle av. J.-C., d'après les fouilles archéologiques. Compare
+chacune avec une vue aérienne actuelle prise à peu près sous le même angle.
 
 ::: composant grece-lieux
 

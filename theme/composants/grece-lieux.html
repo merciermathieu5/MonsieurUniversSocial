@@ -67,8 +67,6 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <div class="gra__credit" data-lieu="agora" hidden><span>Reconstitution</span>{{credit:grece-agora-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="pnyx" hidden><span>Reconstitution</span>{{credit:grece-pnyx-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="athenes-piree" hidden><span>Reconstitution</span>{{credit:grece-athenes-piree-antiquite.jpg}}</div>
-<div class="gra__credit" data-lieu="delphes" hidden><span>Maquette</span>{{credit:grece-delphes-antiquite.jpg}}</div>
-<div class="gra__credit" data-lieu="olympie" hidden><span>Maquette</span>{{credit:grece-olympie-antiquite.jpg}}</div>
 <div class="gra__credit"><span>Vue actuelle</span>{{credit:grece-acropole-aujourdhui.jpg}}</div>
 </div>
 </figcaption>
@@ -81,36 +79,26 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 
   // Chaque lieu a deux images de même cadrage, recadrées et mises à l'échelle
   // sans déformation :
-  //   grece-CLE-antiquite.jpg  la reconstitution (Ancient Athens 3D, de
-  //                            Dimitris Tsalkanis, reproduite avec son
-  //                            autorisation) ou la photo d'une maquette de musée;
+  //   grece-CLE-antiquite.jpg  la reconstitution d'Ancient Athens 3D (Dimitris
+  //                            Tsalkanis, reproduite avec son autorisation);
   //   grece-CLE-aujourdhui.jpg la vue 3D actuelle de Google Earth, prise
   //                            sous le même angle (outils/vues_grece.yml).
   // Les crédits vivent dans medias/sources.yml, comme pour toute image.
   var DOSSIER = "../medias/03-premiere-democratie/grece-";
-  // source : "aa3d" (reconstitution) ou "maquette" (photo de maquette).
   var GROUPES = [
     { nom: "Athènes", lieux: [
-      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 882", source: "aa3d",
+      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784",
         legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent le Parthénon, un temple dédié à Athéna, la protectrice de la cité. Au pied de la colline, sur la pente sud, se trouvent des sanctuaires et des théâtres.",
         note: "La reconstitution montre l'Acropole vers -400. Repère le Parthénon : ses colonnes sont encore debout aujourd'hui." },
-      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 882", source: "aa3d",
+      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784",
         legende: "<strong>L'Agora</strong> est la place publique d'Athènes. On y fait du commerce, mais c'est aussi le cœur politique de la cité : la Boulè siège au Bouleutérion, les prytanes logent à la Tholos et les citoyens jugent les procès à l'Héliée.",
         note: "Le long bâtiment au toit de tuiles sur la vue actuelle est le portique d'Attale, reconstruit au 20e siècle. Il date du 2e siècle av. J.-C. : il n'existait pas encore vers -400." },
-      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", source: "aa3d",
+      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784",
         legende: "<strong>La Pnyx</strong> est la colline où se réunit l'ecclésia, l'assemblée des citoyens. Environ 6 000 hommes s'assoient sur la pente pour écouter les orateurs, qui parlent depuis une tribune taillée dans le roc, puis votent à main levée.",
         note: "Repère le grand mur courbe : il retenait la terrasse où s'assoyaient les citoyens. Les femmes, les métèques et les esclaves n'y avaient pas leur place." },
-      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", source: "aa3d",
+      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784",
         legende: "<strong>Les Longs Murs</strong> relient Athènes à son port, Le Pirée, sur environ 6 km. En cas de guerre, la ville reste ravitaillée par la mer grâce à sa flotte de trières.",
         note: "La ville moderne recouvre aujourd'hui tout l'espace entre Athènes et la mer." }
-    ] },
-    { nom: "Sanctuaires", lieux: [
-      { cle: "delphes", nom: "Delphes", de: "du sanctuaire de Delphes", ratio: "708 / 700", source: "maquette",
-        legende: "<strong>Delphes</strong> est le sanctuaire d'Apollon, au flanc du mont Parnasse. Les Grecs de toutes les cités viennent y consulter l'oracle. Le long de la Voie sacrée, qui monte en lacets jusqu'au temple, les cités élèvent des trésors pour exposer leurs offrandes au dieu.",
-        note: "Maquette exposée au musée archéologique de Delphes. Du temple d'Apollon, il ne reste aujourd'hui que la grande plateforme de pierre." },
-      { cle: "olympie", nom: "Olympie", de: "du sanctuaire d'Olympie", ratio: "1098 / 549", source: "maquette",
-        legende: "<strong>Olympie</strong> est le sanctuaire de Zeus, dans le Péloponnèse. Tous les quatre ans, les Grecs y célèbrent les Jeux olympiques en l'honneur du dieu. Les athlètes entrent dans le stade par un tunnel voûté, encore visible aujourd'hui.",
-        note: "Maquette du British Museum, qui montre le site vers -100. Repère le stade, au premier plan : sa piste de terre est toujours là." }
     ] }
   ];
   var LIEUX = [];
@@ -166,7 +154,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     var l = LIEUX[i];
     scene.classList.remove("est-absent");
     scene.style.setProperty("--gra-ratio", l.ratio);
-    changer(avant, DOSSIER + l.cle + "-antiquite.jpg", (l.source === "aa3d" ? "Reconstitution " : "Maquette ") + l.de + " dans l'Antiquité");
+    changer(avant, DOSSIER + l.cle + "-antiquite.jpg", "Reconstitution " + l.de + " dans l'Antiquité");
     changer(apres, DOSSIER + l.cle + "-aujourdhui.jpg", "Vue aérienne actuelle " + l.de + ", sous le même angle");
     legende.innerHTML = l.legende;
     note.textContent = l.note;
