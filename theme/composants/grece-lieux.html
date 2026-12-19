@@ -29,8 +29,9 @@
 .gra__vue-no { display: inline-block; min-width: 1.15rem; margin-right: .35rem; padding: .05rem .25rem; border-radius: 100px; background: var(--matiere-voile); color: var(--matiere-fonce); font-size: .72rem; text-align: center; }
 .gra__vue[aria-pressed="true"] .gra__vue-no { background: #fff; }
 .gra__vues { display: grid; gap: .55rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.gra__groupe { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
-.gra .gra__groupe-nom { display: block; flex: 0 0 7.2rem; margin: 0; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.gra__groupe { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr); align-items: start; gap: .4rem; }
+.gra__groupe-lieux { display: flex; flex-wrap: wrap; gap: .4rem; }
+.gra .gra__groupe-nom { display: block; margin: 0; padding-top: .62rem; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .gra__vue { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .gra__vue:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .gra__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
@@ -79,7 +80,6 @@
 .gra.est-plein-ecran > .gra__carte { flex: 1 1 auto; min-height: 0; background: #10171F; }
 .gra.est-plein-ecran > .gra__carte .gra__carte-plan { position: absolute; top: 0; left: 0; }
 .gra.est-plein-ecran > .gra__vues { max-height: 32vh; overflow-y: auto; }
-.gra.est-plein-ecran .gra__groupe { flex-wrap: wrap; }
 .gra.est-plein-ecran .gra__figure { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 /* Le cadre prend la place libre; la scène y garde exactement les proportions
    des images (pas de bandes), et les étiquettes restent posées sur l'image. */
@@ -93,7 +93,7 @@ html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
 html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .gra__vue[aria-pressed="true"] { color: #10171F; }
 body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { display: none; }
-@media (max-width: 40rem) { .gra__point { width: 1.45rem; height: 1.45rem; margin: -.72rem 0 0 -.72rem; font-size: .66rem; } .gra .gra__carte-titre { font-size: .58rem; } .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra .gra__groupe-nom { flex-basis: 100%; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .62rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
+@media (max-width: 40rem) { .gra__point { width: 1.45rem; height: 1.45rem; margin: -.72rem 0 0 -.72rem; font-size: .66rem; } .gra .gra__carte-titre { font-size: .58rem; } .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra__groupe { grid-template-columns: minmax(0, 1fr); gap: .3rem; } .gra .gra__groupe-nom { padding-top: 0; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .62rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
 @media print { .gra__vues, .gra__point { display: none; } .gra__scene { cursor: auto; } }
 </style>
 <header class="gra__entete">
@@ -286,6 +286,9 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     titre.className = "gra__groupe-nom";
     titre.textContent = g.nom;
     groupe.appendChild(titre);
+    var liste = document.createElement("div");
+    liste.className = "gra__groupe-lieux";
+    groupe.appendChild(liste);
     g.lieux.forEach(function (l) {
       var i = LIEUX.indexOf(l);
       var b = document.createElement("button");
@@ -299,7 +302,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       b.appendChild(document.createTextNode(l.nom));
       b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
       b.addEventListener("click", function () { ouvrir(i); });
-      groupe.appendChild(b);
+      liste.appendChild(b);
       boutons.push(b);
       if (l.x === undefined) return;
       // Le point de la carte double le bouton : on le cache aux lecteurs
