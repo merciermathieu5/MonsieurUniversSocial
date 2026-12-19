@@ -3469,13 +3469,13 @@ porte-prescott-2016.jpg:
 grece-acropole-antiquite.jpg:
   cadrage: large
   fiche: 03-premiere-democratie
-  commons: "Ancient Greece Model of Parthenon & Acropolis (28661400751).jpg"
+  commons: ''
   recherche: ''
-  depot: Wikimedia Commons
-  auteur: Gary Todd
-  titre: "Maquette de l'Acropole, Altes Museum, Berlin (photo recadrée et ajustée)"
-  licence: Creative Commons CC0
-  lien: https://commons.wikimedia.org/wiki/File:Ancient_Greece_Model_of_Parthenon_%26_Acropolis_(28661400751).jpg
+  depot: Ancient Athens 3D
+  auteur: Dimitris Tsalkanis
+  titre: "L'Acropole vers -400, reconstitution 3D (recadrée)"
+  licence: reproduite avec l'autorisation de l'auteur
+  lien: https://ancientathens3d.com/classical-athens/classical-acropolis/
 grece-acropole-aujourdhui.jpg:
   cadrage: large
   fiche: 03-premiere-democratie
@@ -3544,5 +3544,45 @@ grece-pnyx-aujourdhui.jpg:
   depot: Google Earth
   auteur: Google
   titre: "La Pnyx, vue 3D"
+  licence: usage éducatif non commercial permis par Google
+  lien: https://earth.google.com/web/
+grece-agora-antiquite.jpg:
+  cadrage: large
+  fiche: 03-premiere-democratie
+  commons: ''
+  recherche: ''
+  depot: Ancient Athens 3D
+  auteur: Dimitris Tsalkanis
+  titre: "L'Agora en -404, reconstitution 3D (recadrée)"
+  licence: reproduite avec l'autorisation de l'auteur
+  lien: https://ancientathens3d.com/classical-athens/classical-agora/
+grece-pnyx-antiquite.jpg:
+  cadrage: large
+  fiche: 03-premiere-democratie
+  commons: ''
+  recherche: ''
+  depot: Ancient Athens 3D
+  auteur: Dimitris Tsalkanis
+  titre: "La Pnyx au 5e siècle av. J.-C., image tirée de la visite virtuelle d'Athènes (recadrée)"
+  licence: reproduite avec l'autorisation de l'auteur
+  lien: https://www.youtube.com/watch?v=ulAxMLJ7O7M
+grece-athenes-piree-antiquite.jpg:
+  cadrage: large
+  fiche: 03-premiere-democratie
+  commons: ''
+  recherche: ''
+  depot: Ancient Athens 3D
+  auteur: Dimitris Tsalkanis
+  titre: "Athènes et les Longs Murs au 5e siècle av. J.-C., image tirée de la visite virtuelle d'Athènes (recadrée)"
+  licence: reproduite avec l'autorisation de l'auteur
+  lien: https://www.youtube.com/watch?v=ulAxMLJ7O7M
+grece-athenes-piree-aujourdhui.jpg:
+  cadrage: large
+  fiche: 03-premiere-democratie
+  commons: ''
+  recherche: ''
+  depot: Google Earth
+  auteur: Google
+  titre: "Athènes et Le Pirée, vue 3D"
   licence: usage éducatif non commercial permis par Google
   lien: https://earth.google.com/web/

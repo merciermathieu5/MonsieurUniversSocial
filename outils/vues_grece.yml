@@ -1,34 +1,23 @@
-# Positions de caméra Google Earth des vues actuelles du comparateur grece-lieux.
+# Vues du comparateur grece-lieux (Athènes) : d'où vient chaque image.
 # Format Google Earth : latitude, longitude, altitude du point visé (m),
 # distance de la caméra (m), champ de vision (degrés), cap (degrés depuis le
-# nord), inclinaison (0 = verticale). Cadre de capture : 1568 x 784 pixels
-# (fenêtre Earth de 1536 x 639 px CSS, échelle 1,25, bande centrale 2:1).
-# Ces valeurs peuvent être transmises à Ancient Athens 3D pour un rendu sous
-# le même angle.
+# nord), inclinaison (0 = verticale). Style de carte « Épuré », interface
+# masquée. Fenêtre Earth de 1536 x 639 px CSS, échelle 1,25.
+# Les deux images d'une paire sont recadrées au même rapport puis mises à
+# l'échelle, sans déformation (outils/paire_grece.py).
 acropole:
-  url: https://earth.google.com/web/@37.97135,23.72663,120a,300d,35y,-8h,43t,0r
-  lat: 37.97135
-  lon: 23.72663
-  altitude: 120
-  distance: 300
-  champ: 35
-  cap: -8
-  inclinaison: 43
+  reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/11/classical_acropolis-1.jpg
+  earth: https://earth.google.com/web/@37.97175,23.72585,140a,315d,35y,143h,53t,0r
+  rapport: 16/9
 agora:
-  url: https://earth.google.com/web/@37.97470,23.72330,80a,850d,35y,100h,60t,0r
-  lat: 37.97470
-  lon: 23.72330
-  altitude: 80
-  distance: 850
-  champ: 35
-  cap: 100
-  inclinaison: 60
+  reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/10/classical_agora.jpg
+  earth: https://earth.google.com/web/@37.97505,23.72300,65a,365d,35y,243h,43t,0r
+  rapport: 16/9
 pnyx:
-  url: https://earth.google.com/web/@37.97150,23.71970,100a,560d,35y,165h,57t,0r
-  lat: 37.97150
-  lon: 23.71970
-  altitude: 100
-  distance: 560
-  champ: 35
-  cap: 165
-  inclinaison: 57
+  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 8 min 30 s, bandes noires retirées)
+  earth: https://earth.google.com/web/@37.97225,23.72200,90a,450d,40y,71h,75t,0r
+  rapport: 2/1
+athenes-piree:
+  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 1 min 7 s, bandes noires retirées)
+  earth: https://earth.google.com/web/@37.96950,23.71600,60a,4800d,35y,219h,72t,0r
+  rapport: 2/1

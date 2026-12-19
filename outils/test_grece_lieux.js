@@ -16,7 +16,7 @@ const html = `<!DOCTYPE html><html lang="fr-CA" data-couleur="histoire"><head><m
 ${composant}
 <h2>La démocratie athénienne</h2><p>Suite.</p>
 </section></article></main></body></html>`;
-const ADRESSE = process.argv[2] === "apercu" ? "https://muniverssocial.ca/histoire/03-premiere-democratie.html?apercu=grece" : "https://muniverssocial.ca/histoire/03-premiere-democratie.html";
+const ADRESSE = "https://muniverssocial.ca/histoire/03-premiere-democratie.html";
 const dom = new JSDOM(html, { runScripts: "outside-only", pretendToBeVisual: true, url: ADRESSE });
 const { window } = dom;
 const { document } = window;
@@ -53,11 +53,11 @@ function pointeur(type, x, genre) {
   scene.dispatchEvent(e);
 }
 scene.getBoundingClientRect = () => ({ left: 100, top: 0, width: 400, height: 200, right: 500, bottom: 200 });
-const NOMS = "L'Acropole | Delphes | Olympie";
+const NOMS = "L'Acropole | L'Agora | La Pnyx | Athènes et Le Pirée | Delphes | Olympie";
 
 console.log("MISE EN PLACE");
-verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 3, boutons().length);
-verifier("trois lieux nommés, dans l'ordre", boutons().map((b) => b.textContent).join(" | ") === NOMS, boutons().map((b) => b.textContent).join(" | "));
+verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 6, boutons().length);
+verifier("six lieux nommés, dans l'ordre", boutons().map((b) => b.textContent).join(" | ") === NOMS, boutons().map((b) => b.textContent).join(" | "));
 verifier("deux groupes : Athènes, Sanctuaires",
   Array.from(racine.querySelectorAll(".gra__groupe-nom")).map((n) => n.textContent).join("|") === "Athènes|Sanctuaires");
 verifier("le premier lieu est choisi", enfonces().length === 1 && enfonces()[0] === boutons()[0]);
@@ -65,8 +65,8 @@ verifier("images de l'Acropole", nom(avant) === "grece-acropole-antiquite.jpg" &
 verifier("séparation au milieu", position() === "50%" && curseur.value === "50", position());
 verifier("Antiquité à gauche, aujourd'hui à droite", $("repere-avant").textContent === "Antiquité" && avant.classList.contains("gra__image--avant"));
 verifier("crédit de chaque image tiré du registre",
-  ["acropole", "delphes", "olympie"].every((c) => composant.includes(`{{credit:grece-${c}-antiquite.jpg}}`)) && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
-verifier("seul le crédit de la maquette affichée est visible", creditsVisibles().join() === "acropole", creditsVisibles().join());
+  ["acropole", "agora", "pnyx", "athenes-piree", "delphes", "olympie"].every((c) => composant.includes(`{{credit:grece-${c}-antiquite.jpg}}`)) && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
+verifier("seul le crédit de la reconstitution affichée est visible", creditsVisibles().join() === "acropole", creditsVisibles().join());
 verifier("légende remplie", /Parthénon/.test($("legende").textContent));
 verifier("images chargées à la demande", [avant, apres].every((i) => i.getAttribute("loading") === "lazy"));
 const ids = Array.from(document.querySelectorAll("[id]")).map((n) => n.id);
@@ -95,12 +95,17 @@ pointeur("pointerup", 380, "touch");
 verifier("au doigt, glisser déplace la séparation", position() === "70%", position());
 
 console.log("LIEUX");
-clic(boutons()[2]);
+clic(boutons()[5]);
 verifier("changer de lieu change les deux images", nom(avant) === "grece-olympie-antiquite.jpg" && nom(apres) === "grece-olympie-aujourdhui.jpg");
-verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[2]);
+verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[5]);
 verifier("le cadre prend les proportions du lieu", scene.style.getPropertyValue("--gra-ratio") === "1098 / 549", scene.style.getPropertyValue("--gra-ratio"));
 verifier("le crédit suit la maquette", creditsVisibles().join() === "olympie", creditsVisibles().join());
 verifier("la note nomme le musée", /British Museum/.test($("note").textContent));
+clic(boutons()[2]);
+verifier("la Pnyx : reconstitution d'Ancient Athens 3D", nom(avant) === "grece-pnyx-antiquite.jpg" && avant.alt === "Reconstitution de la Pnyx dans l'Antiquité", avant.alt);
+verifier("la Pnyx : son crédit seul", creditsVisibles().join() === "pnyx", creditsVisibles().join());
+verifier("la Pnyx : cadre 2:1", scene.style.getPropertyValue("--gra-ratio") === "1568 / 784");
+clic(boutons()[5]);
 verifier("la séparation revient au milieu", position() === "50%" && curseur.value === "50");
 verifier("textes de remplacement à jour",
   avant.alt === "Maquette du sanctuaire d'Olympie dans l'Antiquité"
@@ -113,7 +118,7 @@ boutons().forEach((b) => {
   });
   if (!$("legende").textContent || /undefined/.test(avant.alt + apres.alt)) manquantes.push("texte de " + b.textContent);
 });
-verifier("les 6 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
+verifier("les 12 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
 const registre = fs.readFileSync(path.join(RACINE, "medias", "sources.yml"), "utf8");
 const nonCredites = [];
 boutons().forEach((b) => {
@@ -154,6 +159,7 @@ verifier("aucun tiret cadratin ni demi-cadratin", !/[–—]/.test(composant));
 verifier("aucun titre de niveau 2 ou 3", !/<h[23][ >]/.test(composant));
 verifier("aucune liste à puces", !/<[uo]l[ >]/.test(composant));
 verifier("variante pour le thème sombre", composant.includes('html[data-sombre="on"] .gra .gra__entete'));
+verifier("plus de lieu en attente ni d'aperçu", !/attente|apercu/i.test(composant));
 verifier("plus de mode Superposer ni de fichiers schématiques",
   !/superpos|fantome/i.test(composant) && !fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).some((f) => /^grece-.*(fantome|\.svg)/.test(f)));
 

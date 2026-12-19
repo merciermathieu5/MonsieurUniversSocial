@@ -25,13 +25,6 @@
 .gra__poignee svg { display: block; width: 1.4rem; height: 1.4rem; }
 .gra__curseur:focus-visible ~ .gra__trait .gra__poignee { outline: 3px solid var(--signal); outline-offset: 2px; }
 .gra .gra__absent { display: none; position: absolute; inset: 0; z-index: 3; margin: 0; padding: 1.5rem; place-items: center; align-content: center; gap: .5rem; text-align: center; background: var(--surface-2); font-family: var(--titre); font-size: .92rem; color: var(--encre-doux); }
-.gra .gra__attente { display: none; position: absolute; inset: 0 auto 0 0; z-index: 1; width: var(--gra-pos); margin: 0; place-items: center; align-content: center; gap: .35rem; padding: 1rem; text-align: center; background: repeating-linear-gradient(135deg, rgba(18,26,34,.82) 0 14px, rgba(18,26,34,.74) 14px 28px); color: #fff; font-family: var(--titre); font-size: .9rem; overflow: hidden; pointer-events: none; }
-.gra .gra__attente strong { display: block; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.75); }
-.gra__scene.est-en-attente .gra__attente { display: grid; }
-.gra__scene.est-en-attente .gra__image--avant { visibility: hidden; }
-.gra .gra__apercu { margin: 0; padding: .45rem 1.2rem; background: #f6e7b4; color: #3d3210; font-family: var(--titre); font-size: .8rem; border-bottom: 1px solid var(--trait); }
-.gra .gra__apercu[hidden] { display: none; }
-.gra__vue.est-en-attente { border-style: dashed; }
 .gra .gra__absent code { font-family: var(--donnee); font-size: .7rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: var(--rayon); }
 .gra__scene.est-absent { cursor: auto; }
 .gra__scene.est-absent .gra__absent { display: grid; }
@@ -55,27 +48,27 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <p class="gra__titre" role="heading" aria-level="3">Les lieux du monde grec, hier et aujourd'hui</p>
 <p class="gra__consigne">Choisis un lieu, puis fais glisser le curseur</p>
 </header>
-<p class="gra__apercu" data-gra="apercu" hidden>Aperçu de l'enseignant : les lieux en pointillé attendent l'autorisation d'Ancient Athens 3D et restent invisibles pour les élèves.</p>
 <div class="gra__vues" data-gra="vues" role="group" aria-label="Lieux"></div>
 <figure class="gra__figure">
 <div class="gra__scene" data-gra="scene">
 <img class="gra__image gra__image--apres" data-gra="apres" src="../medias/03-premiere-democratie/grece-acropole-aujourdhui.jpg" alt="Vue aérienne actuelle de l'Acropole d'Athènes" loading="lazy" decoding="async" draggable="false">
-<img class="gra__image gra__image--avant" data-gra="avant" src="../medias/03-premiere-democratie/grece-acropole-antiquite.jpg" alt="Maquette de l'Acropole d'Athènes dans l'Antiquité" loading="lazy" decoding="async" draggable="false">
+<img class="gra__image gra__image--avant" data-gra="avant" src="../medias/03-premiere-democratie/grece-acropole-antiquite.jpg" alt="Reconstitution de l'Acropole d'Athènes dans l'Antiquité" loading="lazy" decoding="async" draggable="false">
 <span class="gra__repere gra__repere--avant" data-gra="repere-avant" aria-hidden="true">Antiquité</span>
 <span class="gra__repere gra__repere--apres" aria-hidden="true">Aujourd'hui</span>
 <input class="gra__curseur" data-gra="curseur" type="range" min="0" max="100" step="1" value="50" aria-label="Comparer l'Antiquité et aujourd'hui">
 <span class="gra__trait" aria-hidden="true"><span class="gra__poignee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
-<p class="gra__attente" aria-hidden="true"><strong>En attente</strong>Reconstitution d'Ancient Athens 3D</p>
 <p class="gra__absent">Images à récupérer <code>medias/03-premiere-democratie</code></p>
 </div>
 <figcaption class="gra__pied">
 <p class="gra__legende" data-gra="legende"></p>
 <p class="gra__note" data-gra="note"></p>
 <div class="gra__credits">
-<div class="gra__credit" data-lieu="acropole"><span>Maquette</span>{{credit:grece-acropole-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="acropole"><span>Reconstitution</span>{{credit:grece-acropole-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="agora" hidden><span>Reconstitution</span>{{credit:grece-agora-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="pnyx" hidden><span>Reconstitution</span>{{credit:grece-pnyx-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="athenes-piree" hidden><span>Reconstitution</span>{{credit:grece-athenes-piree-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="delphes" hidden><span>Maquette</span>{{credit:grece-delphes-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="olympie" hidden><span>Maquette</span>{{credit:grece-olympie-antiquite.jpg}}</div>
-<div class="gra__credit" data-source="aa3d" hidden><span>Reconstitution</span><span>Dimitris Tsalkanis, <a href="https://ancientathens3d.com/" rel="noopener">Ancient Athens 3D</a>, reproduite avec autorisation</span></div>
 <div class="gra__credit"><span>Vue actuelle</span>{{credit:grece-acropole-aujourdhui.jpg}}</div>
 </div>
 </figcaption>
@@ -86,31 +79,28 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   if (!racine || racine.dataset.pret) return;
   racine.dataset.pret = "1";
 
-  // Chaque lieu a deux images de même cadrage :
-  //   grece-CLE-antiquite.jpg  photo d'une maquette de musée, recadrée et
-  //                            déformée pour coïncider avec la vue actuelle;
+  // Chaque lieu a deux images de même cadrage, recadrées et mises à l'échelle
+  // sans déformation :
+  //   grece-CLE-antiquite.jpg  la reconstitution (Ancient Athens 3D, de
+  //                            Dimitris Tsalkanis, reproduite avec son
+  //                            autorisation) ou la photo d'une maquette de musée;
   //   grece-CLE-aujourdhui.jpg la vue 3D actuelle de Google Earth, prise
-  //                            sous le même angle que la photo de la maquette.
+  //                            sous le même angle (outils/vues_grece.yml).
   // Les crédits vivent dans medias/sources.yml, comme pour toute image.
   var DOSSIER = "../medias/03-premiere-democratie/grece-";
-  // source : "maquette" (photo de maquette de musée, crédit propre au lieu)
-  //          ou "aa3d" (image d'Ancient Athens 3D, Dimitris Tsalkanis).
-  // attente : true tant que l'autorisation d'Ancient Athens 3D n'est pas
-  //           reçue. Le lieu n'apparaît alors qu'en aperçu, avec ?apercu=grece
-  //           dans l'adresse de la page. Pour publier un lieu : déposer ses
-  //           deux images (outils/caler_reconstitution.py), puis retirer attente.
+  // source : "aa3d" (reconstitution) ou "maquette" (photo de maquette).
   var GROUPES = [
     { nom: "Athènes", lieux: [
-      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784", source: "maquette",
+      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 882", source: "aa3d",
         legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent le Parthénon, un temple dédié à Athéna, la protectrice de la cité. Au pied de la colline, sur la pente sud, se trouvent des sanctuaires et des théâtres.",
-        note: "Maquette exposée à l'Altes Museum de Berlin. Repère le Parthénon : ses colonnes sont encore debout aujourd'hui." },
-      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784", source: "aa3d", attente: true,
+        note: "La reconstitution montre l'Acropole vers -400. Repère le Parthénon : ses colonnes sont encore debout aujourd'hui." },
+      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 882", source: "aa3d",
         legende: "<strong>L'Agora</strong> est la place publique d'Athènes. On y fait du commerce, mais c'est aussi le cœur politique de la cité : la Boulè siège au Bouleutérion, les prytanes logent à la Tholos et les citoyens jugent les procès à l'Héliée.",
         note: "Le long bâtiment au toit de tuiles sur la vue actuelle est le portique d'Attale, reconstruit au 20e siècle. Il date du 2e siècle av. J.-C. : il n'existait pas encore vers -400." },
-      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", source: "aa3d", attente: true,
+      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", source: "aa3d",
         legende: "<strong>La Pnyx</strong> est la colline où se réunit l'ecclésia, l'assemblée des citoyens. Environ 6 000 hommes s'assoient sur la pente pour écouter les orateurs, qui parlent depuis une tribune taillée dans le roc, puis votent à main levée.",
         note: "Repère le grand mur courbe : il retenait la terrasse où s'assoyaient les citoyens. Les femmes, les métèques et les esclaves n'y avaient pas leur place." },
-      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", source: "aa3d", attente: true,
+      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", source: "aa3d",
         legende: "<strong>Les Longs Murs</strong> relient Athènes à son port, Le Pirée, sur environ 6 km. En cas de guerre, la ville reste ravitaillée par la mer grâce à sa flotte de trières.",
         note: "La ville moderne recouvre aujourd'hui tout l'espace entre Athènes et la mer." }
     ] },
@@ -123,10 +113,6 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
         note: "Maquette du British Museum, qui montre le site vers -100. Repère le stade, au premier plan : sa piste de terre est toujours là." }
     ] }
   ];
-  // Aperçu de l'enseignant : ?apercu=grece dans l'adresse montre les lieux en attente.
-  var APERCU = /[?&]apercu=grece\b/.test(window.location.search);
-  GROUPES.forEach(function (g) { g.lieux = g.lieux.filter(function (l) { return APERCU || !l.attente; }); });
-  GROUPES = GROUPES.filter(function (g) { return g.lieux.length; });
   var LIEUX = [];
   GROUPES.forEach(function (g) { g.lieux.forEach(function (l) { LIEUX.push(l); }); });
 
@@ -140,8 +126,6 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   var repereAvant = racine.querySelector('[data-gra="repere-avant"]');
   var repereApres = racine.querySelector(".gra__repere--apres");
   var credits = Array.prototype.slice.call(racine.querySelectorAll(".gra__credit[data-lieu]"));
-  var creditAa3d = racine.querySelector('.gra__credit[data-source="aa3d"]');
-  racine.querySelector('[data-gra="apercu"]').hidden = !APERCU;
   var boutons = [];
   var glisse = false;
 
@@ -182,14 +166,11 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     var l = LIEUX[i];
     scene.classList.remove("est-absent");
     scene.style.setProperty("--gra-ratio", l.ratio);
-    scene.classList.toggle("est-en-attente", !!l.attente);
-    if (l.attente) avant.removeAttribute("src");
-    else changer(avant, DOSSIER + l.cle + "-antiquite.jpg", (l.source === "aa3d" ? "Reconstitution " : "Maquette ") + l.de + " dans l'Antiquité");
+    changer(avant, DOSSIER + l.cle + "-antiquite.jpg", (l.source === "aa3d" ? "Reconstitution " : "Maquette ") + l.de + " dans l'Antiquité");
     changer(apres, DOSSIER + l.cle + "-aujourdhui.jpg", "Vue aérienne actuelle " + l.de + ", sous le même angle");
     legende.innerHTML = l.legende;
     note.textContent = l.note;
     credits.forEach(function (c) { c.hidden = c.getAttribute("data-lieu") !== l.cle; });
-    creditAa3d.hidden = l.source !== "aa3d" || !!l.attente;
     boutons.forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
     poser(50);
   }
@@ -208,7 +189,6 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       b.className = "gra__vue";
       b.textContent = l.nom;
       b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
-      if (l.attente) { b.classList.add("est-en-attente"); b.title = "En attente d'autorisation"; }
       b.addEventListener("click", function () { montrer(i); });
       groupe.appendChild(b);
       boutons.push(b);
@@ -217,7 +197,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   });
 
   [avant, apres].forEach(function (img) {
-    img.addEventListener("error", function () { if (img.getAttribute("src")) scene.classList.add("est-absent"); });
+    img.addEventListener("error", function () { scene.classList.add("est-absent"); });
   });
 
   // À la souris, un clic place la séparation et le glissement la suit. Au
