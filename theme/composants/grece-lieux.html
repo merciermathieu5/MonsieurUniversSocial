@@ -4,6 +4,17 @@
 .gra .gra__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
 .gra .gra__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .gra .gra__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 10rem; text-align: right; line-height: 1.35; }
+.gra__carte { position: relative; margin: 0; border-bottom: 1px solid var(--trait); background: #1A2530; line-height: 0; }
+.gra__carte-image { display: block; width: 100%; height: auto; }
+.gra__point { position: absolute; z-index: 1; width: 1.9rem; height: 1.9rem; margin: -.95rem 0 0 -.95rem; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--matiere-fonce); color: #fff; font-family: var(--titre); font-weight: 700; font-size: .8rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,.5); transition: transform .15s, background .15s; }
+.gra__point:hover, .gra__point:focus-visible { transform: scale(1.15); z-index: 2; }
+.gra__point:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.gra__point[aria-pressed="true"] { background: #fff; color: var(--matiere-fonce); border-color: var(--matiere-fonce); transform: scale(1.2); z-index: 2; }
+.gra__point-nom { position: absolute; left: 50%; bottom: calc(100% + .35rem); transform: translateX(-50%); white-space: nowrap; padding: .25rem .5rem; border-radius: var(--rayon); background: rgba(18,26,34,.88); color: #fff; font-family: var(--titre); font-weight: 600; font-size: .72rem; line-height: 1.2; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.gra__point:hover .gra__point-nom, .gra__point:focus-visible .gra__point-nom { opacity: 1; }
+.gra .gra__carte-titre { position: absolute; top: .55rem; left: .7rem; margin: 0; padding: .3rem .6rem; border-radius: var(--rayon); background: rgba(18,26,34,.78); color: #fff; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; }
+.gra__vue-no { display: inline-block; min-width: 1.15rem; margin-right: .35rem; padding: .05rem .25rem; border-radius: 100px; background: var(--matiere-voile); color: var(--matiere-fonce); font-size: .72rem; text-align: center; }
+.gra__vue[aria-pressed="true"] .gra__vue-no { background: #fff; }
 .gra__vues { display: grid; gap: .55rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .gra__groupe { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .gra .gra__groupe-nom { display: block; flex: 0 0 7.2rem; margin: 0; font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
@@ -41,13 +52,17 @@ html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
 html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .gra__vue[aria-pressed="true"] { color: #10171F; }
 body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { display: none; }
-@media (max-width: 40rem) { .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra .gra__groupe-nom { flex-basis: 100%; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .62rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
-@media print { .gra__vues { display: none; } .gra__scene { cursor: auto; } }
+@media (max-width: 40rem) { .gra__point { width: 1.45rem; height: 1.45rem; margin: -.72rem 0 0 -.72rem; font-size: .66rem; } .gra .gra__carte-titre { font-size: .58rem; } .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra .gra__groupe-nom { flex-basis: 100%; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .62rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
+@media print { .gra__vues, .gra__point { display: none; } .gra__scene { cursor: auto; } }
 </style>
 <header class="gra__entete">
 <p class="gra__titre" role="heading" aria-level="3">Les lieux du monde grec, hier et aujourd'hui</p>
-<p class="gra__consigne">Choisis un lieu, puis fais glisser le curseur</p>
+<p class="gra__consigne">Choisis un lieu sur la carte, puis fais glisser le curseur</p>
 </header>
+<div class="gra__carte" data-gra="carte">
+<img class="gra__carte-image" src="../medias/03-premiere-democratie/grece-carte-athenes.jpg" alt="Reconstitution d'Athènes au 5e siècle av. J.-C., vue du ciel, avec ses remparts et les Longs Murs vers Le Pirée" width="1600" height="694" loading="lazy" decoding="async">
+<p class="gra__carte-titre" aria-hidden="true">Athènes vers -400 : clique sur un lieu</p>
+</div>
 <div class="gra__vues" data-gra="vues" role="group" aria-label="Lieux"></div>
 <figure class="gra__figure">
 <div class="gra__scene" data-gra="scene">
@@ -64,9 +79,16 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <p class="gra__note" data-gra="note"></p>
 <div class="gra__credits">
 <div class="gra__credit" data-lieu="acropole"><span>Reconstitution</span>{{credit:grece-acropole-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="parthenon" hidden><span>Reconstitution</span>{{credit:grece-parthenon-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="propylees" hidden><span>Reconstitution</span>{{credit:grece-propylees-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="pente-sud" hidden><span>Reconstitution</span>{{credit:grece-pente-sud-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="agora" hidden><span>Reconstitution</span>{{credit:grece-agora-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="pnyx" hidden><span>Reconstitution</span>{{credit:grece-pnyx-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="ceramique" hidden><span>Reconstitution</span>{{credit:grece-ceramique-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="olympieion" hidden><span>Reconstitution</span>{{credit:grece-olympieion-antiquite.jpg}}</div>
 <div class="gra__credit" data-lieu="athenes-piree" hidden><span>Reconstitution</span>{{credit:grece-athenes-piree-antiquite.jpg}}</div>
+<div class="gra__credit" data-lieu="sounion" hidden><span>Reconstitution</span>{{credit:grece-sounion-antiquite.jpg}}</div>
+<div class="gra__credit"><span>Carte</span>{{credit:grece-carte-athenes.jpg}}</div>
 <div class="gra__credit"><span>Vue actuelle</span>{{credit:grece-acropole-aujourdhui.jpg}}</div>
 </div>
 </figcaption>
@@ -85,20 +107,41 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   //                            sous le même angle (outils/vues_grece.yml).
   // Les crédits vivent dans medias/sources.yml, comme pour toute image.
   var DOSSIER = "../medias/03-premiere-democratie/grece-";
+  // x et y : position du lieu sur la carte, en % de sa largeur et de sa hauteur.
   var GROUPES = [
     { nom: "Athènes", lieux: [
-      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784",
-        legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent le Parthénon, un temple dédié à Athéna, la protectrice de la cité. Au pied de la colline, sur la pente sud, se trouvent des sanctuaires et des théâtres.",
+      { cle: "acropole", nom: "L'Acropole", de: "de l'Acropole d'Athènes", ratio: "1568 / 784", x: 36.9, y: 56,
+        legende: "<strong>L'Acropole</strong> est la colline sacrée d'Athènes. Sous Périclès, les Athéniens y bâtissent des temples de marbre pour Athéna, la protectrice de la cité. Au pied de la colline, sur la pente sud, se trouvent des sanctuaires et des théâtres.",
         note: "La reconstitution montre l'Acropole vers -400. Repère le Parthénon : ses colonnes sont encore debout aujourd'hui." },
-      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784",
+      { cle: "parthenon", nom: "Le Parthénon et l'Érechthéion", de: "du Parthénon et de l'Érechthéion", ratio: "1568 / 784", x: 37.8, y: 47.6,
+        legende: "<strong>Le Parthénon</strong> est le temple d'Athéna, bâti de -447 à -432. Il abritait une statue géante de la déesse, couverte d'or et d'ivoire. À côté, l'<strong>Érechthéion</strong> honore Athéna et Poséidon; une de ses façades est soutenue par des statues de jeunes femmes, les caryatides.",
+        note: "Les temples grecs étaient peints de couleurs vives. Le blanc des ruines vient du temps, qui a effacé la peinture." },
+      { cle: "propylees", nom: "Les Propylées", de: "des Propylées", ratio: "1568 / 784", x: 41.6, y: 45.8,
+        legende: "<strong>Les Propylées</strong> forment l'entrée monumentale de l'Acropole. Les processions religieuses y passaient pour monter vers les temples. Sur le bastion de droite se dresse le petit temple d'<strong>Athéna Nikè</strong>, la Victoire.",
+        note: "Repère le temple d'Athéna Nikè, au bord du rocher : il est encore debout aujourd'hui." },
+      { cle: "pente-sud", nom: "Le théâtre de Dionysos", de: "du théâtre de Dionysos", ratio: "1568 / 784", x: 30, y: 58.8,
+        legende: "Sur la pente sud de l'Acropole, le <strong>théâtre de Dionysos</strong> accueille les concours de tragédies et de comédies, devant des milliers de citoyens. Juste à côté, l'<strong>Odéon de Périclès</strong>, au grand toit, sert aux concours de musique.",
+        note: "Vers -400, les gradins du théâtre étaient encore en bois. Les gradins de pierre visibles aujourd'hui sont plus récents." },
+      { cle: "agora", nom: "L'Agora", de: "de l'Agora d'Athènes", ratio: "1568 / 784", x: 56.3, y: 51.9,
         legende: "<strong>L'Agora</strong> est la place publique d'Athènes. On y fait du commerce, mais c'est aussi le cœur politique de la cité : la Boulè siège au Bouleutérion, les prytanes logent à la Tholos et les citoyens jugent les procès à l'Héliée.",
         note: "Le long bâtiment au toit de tuiles sur la vue actuelle est le portique d'Attale, reconstruit au 20e siècle. Il date du 2e siècle av. J.-C. : il n'existait pas encore vers -400." },
-      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784",
+      { cle: "pnyx", nom: "La Pnyx", de: "de la Pnyx", ratio: "1568 / 784", x: 46.3, y: 41.5,
         legende: "<strong>La Pnyx</strong> est la colline où se réunit l'ecclésia, l'assemblée des citoyens. Environ 6 000 hommes s'assoient sur la pente pour écouter les orateurs, qui parlent depuis une tribune taillée dans le roc, puis votent à main levée.",
         note: "Repère le grand mur courbe : il retenait la terrasse où s'assoyaient les citoyens. Les femmes, les métèques et les esclaves n'y avaient pas leur place." },
-      { cle: "athenes-piree", nom: "Athènes et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784",
+      { cle: "ceramique", nom: "Le Céramique", de: "du Céramique", ratio: "1568 / 784", x: 75.9, y: 47.6,
+        legende: "<strong>Le Céramique</strong> est le quartier des potiers, au nord-ouest de la ville. Les grandes portes du <strong>Dipylon</strong> s'ouvrent dans le rempart. Juste à l'extérieur s'étend le cimetière public, où Athènes enterre les soldats morts à la guerre.",
+        note: "C'est là que Périclès prononce son célèbre discours en l'honneur des soldats morts, en -431." },
+      { cle: "olympieion", nom: "L'Olympiéion", de: "de l'Olympiéion", ratio: "1568 / 784", x: 22.5, y: 67.7,
+        legende: "<strong>L'Olympiéion</strong> est un immense temple dédié à Zeus, au sud-est de l'Acropole. Commencé par les tyrans au 6e siècle av. J.-C., il est abandonné sous la démocratie. L'empereur romain Hadrien le termine seulement vers 130 apr. J.-C.",
+        note: "La reconstitution montre le temple terminé, à l'époque romaine. Vers -400, ce n'était qu'un chantier abandonné." },
+      { cle: "athenes-piree", nom: "Les Longs Murs et Le Pirée", de: "d'Athènes et du Pirée", ratio: "1568 / 784", x: 12.8, y: 18,
         legende: "<strong>Les Longs Murs</strong> relient Athènes à son port, Le Pirée, sur environ 6 km. En cas de guerre, la ville reste ravitaillée par la mer grâce à sa flotte de trières.",
         note: "La ville moderne recouvre aujourd'hui tout l'espace entre Athènes et la mer." }
+    ] },
+    { nom: "Attique", lieux: [
+      { cle: "sounion", nom: "Le cap Sounion", de: "du cap Sounion", ratio: "1568 / 784",
+        legende: "À environ 45 km au sud-est d'Athènes, le <strong>temple de Poséidon</strong> domine la mer du haut du cap Sounion. Les marins le voyaient de loin et priaient le dieu de la mer de les protéger. Une forteresse surveillait les navires qui passaient.",
+        note: "Le temple date d'environ -440. Une partie de ses colonnes est encore debout." }
     ] }
   ];
   var LIEUX = [];
@@ -160,9 +203,12 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     note.textContent = l.note;
     credits.forEach(function (c) { c.hidden = c.getAttribute("data-lieu") !== l.cle; });
     boutons.forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+    points.forEach(function (p) { p.setAttribute("aria-pressed", Number(p.dataset.lieu) === i ? "true" : "false"); });
     poser(50);
   }
 
+  var carte = racine.querySelector('[data-gra="carte"]');
+  var points = [];
   GROUPES.forEach(function (g) {
     var groupe = document.createElement("div");
     groupe.className = "gra__groupe";
@@ -175,11 +221,39 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       var b = document.createElement("button");
       b.type = "button";
       b.className = "gra__vue";
-      b.textContent = l.nom;
+      var no = document.createElement("span");
+      no.className = "gra__vue-no";
+      no.setAttribute("aria-hidden", "true");
+      no.textContent = String(i + 1);
+      b.appendChild(no);
+      b.appendChild(document.createTextNode(l.nom));
       b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
       b.addEventListener("click", function () { montrer(i); });
       groupe.appendChild(b);
       boutons.push(b);
+      if (l.x === undefined) return;
+      // Le point de la carte double le bouton : on le cache aux lecteurs
+      // d'écran, qui ont déjà la liste nommée juste en dessous.
+      var p = document.createElement("button");
+      p.type = "button";
+      p.className = "gra__point";
+      p.tabIndex = -1;
+      p.setAttribute("aria-hidden", "true");
+      p.style.left = l.x + "%";
+      p.style.top = l.y + "%";
+      p.textContent = String(i + 1);
+      var nom = document.createElement("span");
+      nom.className = "gra__point-nom";
+      nom.textContent = l.nom;
+      p.appendChild(nom);
+      p.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+      p.dataset.lieu = String(i);
+      p.addEventListener("click", function () {
+        montrer(i);
+        if (scene.scrollIntoView && scene.getBoundingClientRect().top > window.innerHeight * .6) scene.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+      carte.appendChild(p);
+      points.push(p);
     });
     zoneVues.appendChild(groupe);
   });

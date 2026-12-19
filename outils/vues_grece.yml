@@ -1,25 +1,19 @@
-# Vues du comparateur grece-lieux (Athènes) : d'où vient chaque image.
+# Vues du comparateur grece-lieux : d'où vient chaque image.
 # Reconstitutions : Dimitris Tsalkanis, Ancient Athens 3D, reproduites avec
 # son autorisation (courriel du 19 décembre 2026). Filigrane répété retiré;
-# logo et titres exclus par le recadrage. Aucune image n'est déformée : les
-# deux images d'une paire sont recadrées au même rapport (2:1), puis mises à
-# l'échelle (1568 x 784).
-# Format Google Earth : latitude, longitude, altitude du point visé (m),
-# distance (m), champ de vision (degrés), cap, inclinaison. Style « Épuré »,
-# interface masquée, fenêtre de 1536 x 639 px CSS, échelle 1,25.
-acropole:
-  reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/11/classical_acropolis-1.jpg
-  recadrage: x 160-1760, y 0-800 (sur 1920 x 1080)
-  earth: https://earth.google.com/web/@37.97175,23.72585,140a,315d,35y,143h,53t,0r
-agora:
-  reconstitution: https://ancientathens3d.com/wp-content/uploads/2026/10/classical_agora.jpg
-  recadrage: x 170-1750, y 0-790
-  earth: https://earth.google.com/web/@37.97505,23.72300,65a,365d,35y,243h,43t,0r
-pnyx:
-  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 8 min 19 s)
-  recadrage: x 300-1920, y 170-980
-  earth: https://earth.google.com/web/@37.97180,23.71925,100a,330d,35y,290h,48t,0r
-athenes-piree:
-  reconstitution: https://www.youtube.com/watch?v=ulAxMLJ7O7M (image à 1 min 7 s)
-  recadrage: x 300-1920, y 170-980
-  earth: https://earth.google.com/web/@37.97447,23.72026,90a,2600d,50y,244h,74t,0r
+# le logo d'Ancient Athens 3D est replacé en bas à gauche. Aucune image n'est
+# déformée : recadrage au même rapport (2:1), puis mise à l'échelle.
+# Vues actuelles : Google Earth, style « Épuré », interface masquée.
+# Format : latitude, longitude, altitude visée (m), distance (m), champ (degrés),
+# cap, inclinaison.
+acropole:      {source: classical_acropolis-1.jpg, earth: "@37.97175,23.72585,140a,315d,35y,143h,53t"}
+parthenon:     {source: classical_acropolis2.jpg, earth: "@37.97163,23.72600,150a,200d,45y,244h,73t"}
+propylees:     {source: classical_acropolis4.jpg, earth: "@37.97157,23.72550,150a,105d,50y,96h,82t"}
+pente-sud:     {source: classicalsouthslope.jpg, earth: "@37.97075,23.72740,90a,300d,45y,2h,56t"}
+agora:         {source: classical_agora.jpg, earth: "@37.97505,23.72300,65a,365d,35y,243h,43t"}
+pnyx:          {source: "vidéo ulAxMLJ7O7M, 8 min 19 s", earth: "@37.97150,23.71945,100a,300d,35y,8h,55t"}
+ceramique:     {source: athenscl.jpg, earth: "@37.97810,23.71880,60a,300d,50y,163h,81t"}
+olympieion:    {source: olyacrop.jpg, earth: "@37.96915,23.73280,75a,165d,45y,297h,79t"}
+athenes-piree: {source: "vidéo ulAxMLJ7O7M, 1 min 7 s", earth: "@37.96900,23.71700,60a,4600d,30y,242h,78.5t"}
+sounion:       {source: sounion3d2.jpg, earth: "@37.65045,24.02480,60a,165d,55y,298h,73t"}
+carte:         {source: "vidéo ulAxMLJ7O7M, 1 min 4,5 s"}

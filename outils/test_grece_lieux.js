@@ -53,21 +53,21 @@ function pointeur(type, x, genre) {
   scene.dispatchEvent(e);
 }
 scene.getBoundingClientRect = () => ({ left: 100, top: 0, width: 400, height: 200, right: 500, bottom: 200 });
-const NOMS = "L'Acropole | L'Agora | La Pnyx | Athènes et Le Pirée";
+const NOMS = "L'Acropole | Le Parthénon et l'Érechthéion | Les Propylées | Le théâtre de Dionysos | L'Agora | La Pnyx | Le Céramique | L'Olympiéion | Les Longs Murs et Le Pirée | Le cap Sounion";
 
 console.log("MISE EN PLACE");
-verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 4, boutons().length);
-verifier("quatre lieux nommés, dans l'ordre", boutons().map((b) => b.textContent).join(" | ") === NOMS, boutons().map((b) => b.textContent).join(" | "));
-verifier("un seul groupe : Athènes",
-  Array.from(racine.querySelectorAll(".gra__groupe-nom")).map((n) => n.textContent).join("|") === "Athènes");
+verifier("composant initialisé une seule fois", racine.dataset.pret === "1" && boutons().length === 10, boutons().length);
+verifier("dix lieux nommés, dans l'ordre", boutons().map((b) => b.textContent.replace(/^\d+/, "")).join(" | ") === NOMS, boutons().map((b) => b.textContent.replace(/^\d+/, "")).join(" | "));
+verifier("deux groupes : Athènes, Attique",
+  Array.from(racine.querySelectorAll(".gra__groupe-nom")).map((n) => n.textContent).join("|") === "Athènes|Attique");
 verifier("le premier lieu est choisi", enfonces().length === 1 && enfonces()[0] === boutons()[0]);
 verifier("images de l'Acropole", nom(avant) === "grece-acropole-antiquite.jpg" && nom(apres) === "grece-acropole-aujourdhui.jpg");
 verifier("séparation au milieu", position() === "50%" && curseur.value === "50", position());
 verifier("Antiquité à gauche, aujourd'hui à droite", $("repere-avant").textContent === "Antiquité" && avant.classList.contains("gra__image--avant"));
 verifier("crédit de chaque image tiré du registre",
-  ["acropole", "agora", "pnyx", "athenes-piree"].every((c) => composant.includes(`{{credit:grece-${c}-antiquite.jpg}}`)) && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
+  ["acropole", "parthenon", "propylees", "pente-sud", "agora", "pnyx", "ceramique", "olympieion", "athenes-piree", "sounion"].every((c) => composant.includes(`{{credit:grece-${c}-antiquite.jpg}}`)) && composant.includes("{{credit:grece-acropole-aujourdhui.jpg}}"));
 verifier("seul le crédit de la reconstitution affichée est visible", creditsVisibles().join() === "acropole", creditsVisibles().join());
-verifier("légende remplie", /Parthénon/.test($("legende").textContent));
+verifier("légende remplie", /Athéna/.test($("legende").textContent));
 verifier("images chargées à la demande", [avant, apres].every((i) => i.getAttribute("loading") === "lazy"));
 const ids = Array.from(document.querySelectorAll("[id]")).map((n) => n.id);
 verifier("aucun identifiant en double", new Set(ids).size === ids.length);
@@ -95,17 +95,17 @@ pointeur("pointerup", 380, "touch");
 verifier("au doigt, glisser déplace la séparation", position() === "70%", position());
 
 console.log("LIEUX");
-clic(boutons()[3]);
+clic(boutons()[8]);
 verifier("changer de lieu change les deux images", nom(avant) === "grece-athenes-piree-antiquite.jpg" && nom(apres) === "grece-athenes-piree-aujourdhui.jpg");
-verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[3]);
+verifier("un seul bouton enfoncé", enfonces().length === 1 && enfonces()[0] === boutons()[8]);
 verifier("le cadre prend les proportions du lieu", scene.style.getPropertyValue("--gra-ratio") === "1568 / 784", scene.style.getPropertyValue("--gra-ratio"));
 verifier("le crédit suit le lieu", creditsVisibles().join() === "athenes-piree", creditsVisibles().join());
 verifier("la note parle de la ville moderne", /ville moderne/.test($("note").textContent));
-clic(boutons()[2]);
+clic(boutons()[5]);
 verifier("la Pnyx : reconstitution d'Ancient Athens 3D", nom(avant) === "grece-pnyx-antiquite.jpg" && avant.alt === "Reconstitution de la Pnyx dans l'Antiquité", avant.alt);
 verifier("la Pnyx : son crédit seul", creditsVisibles().join() === "pnyx", creditsVisibles().join());
 verifier("la Pnyx : cadre 2:1", scene.style.getPropertyValue("--gra-ratio") === "1568 / 784");
-clic(boutons()[3]);
+clic(boutons()[8]);
 verifier("la séparation revient au milieu", position() === "50%" && curseur.value === "50");
 verifier("textes de remplacement à jour",
   avant.alt === "Reconstitution d'Athènes et du Pirée dans l'Antiquité"
@@ -118,7 +118,7 @@ boutons().forEach((b) => {
   });
   if (!$("legende").textContent || /undefined/.test(avant.alt + apres.alt)) manquantes.push("texte de " + b.textContent);
 });
-verifier("les 8 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
+verifier("les 20 images sont dans medias/03-premiere-democratie", manquantes.length === 0, manquantes.join(", "));
 const registre = fs.readFileSync(path.join(RACINE, "medias", "sources.yml"), "utf8");
 const nonCredites = [];
 boutons().forEach((b) => {
@@ -126,6 +126,19 @@ boutons().forEach((b) => {
   [avant, apres].forEach((img) => { if (!registre.includes(nom(img) + ":")) nonCredites.push(nom(img)); });
 });
 verifier("chaque image est au registre des crédits", nonCredites.length === 0, nonCredites.join(", "));
+
+console.log("CARTE");
+const points = () => Array.from(racine.querySelectorAll(".gra__point"));
+verifier("neuf points sur la carte (Sounion est hors carte)", points().length === 9, points().length);
+verifier("chaque point est numéroté comme son bouton", points().every((p, i) => p.firstChild.textContent === String(i + 1)));
+verifier("les points sont cachés aux lecteurs d'écran et hors de la tabulation", points().every((p) => p.getAttribute("aria-hidden") === "true" && p.tabIndex === -1));
+verifier("chaque point est placé sur la carte", points().every((p) => /%$/.test(p.style.left) && /%$/.test(p.style.top)));
+clic(points()[4]);
+verifier("cliquer un point montre le lieu", nom(avant) === "grece-agora-antiquite.jpg" && enfonces()[0] === boutons()[4]);
+verifier("le point choisi est mis en évidence", points()[4].getAttribute("aria-pressed") === "true" && points().filter((p) => p.getAttribute("aria-pressed") === "true").length === 1);
+verifier("la carte existe dans les médias", fs.existsSync(path.join(RACINE, "medias", "03-premiere-democratie", "grece-carte-athenes.jpg")));
+verifier("la carte est créditée", composant.includes("{{credit:grece-carte-athenes.jpg}}") && registre.includes("grece-carte-athenes.jpg:"));
+clic(boutons()[0]);
 
 console.log("IMAGE ABSENTE");
 clic(boutons()[1]);
@@ -160,7 +173,7 @@ verifier("aucun titre de niveau 2 ou 3", !/<h[23][ >]/.test(composant));
 verifier("aucune liste à puces", !/<[uo]l[ >]/.test(composant));
 verifier("variante pour le thème sombre", composant.includes('html[data-sombre="on"] .gra .gra__entete'));
 verifier("plus de lieu en attente ni d'aperçu", !/attente|apercu/i.test(composant));
-verifier("plus de maquette de musée", !/maquette|delphes|olympie/i.test(composant));
+verifier("plus de maquette de musée", !/maquette|delphes|olympie(?!i)/i.test(composant));
 verifier("plus de mode Superposer ni de fichiers schématiques",
   !/superpos|fantome/i.test(composant) && !fs.readdirSync(path.join(RACINE, "medias", "03-premiere-democratie")).some((f) => /^grece-.*(fantome|\.svg)/.test(f)));
 
