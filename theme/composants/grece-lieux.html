@@ -47,6 +47,23 @@
 .gra__credits { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.4rem; padding-left: calc(.8rem + 3px); }
 .gra__credit { display: flex; align-items: baseline; gap: .45rem; font-family: var(--donnee); font-size: .68rem; line-height: 1.5; color: var(--encre-pale); }
 .gra__credit[hidden] { display: none; }
+/* Plein écran : la carte, les lieux et les textes à gauche, le curseur à droite sur toute la hauteur. */
+.gra.est-plein-ecran { display: grid; grid-template-columns: minmax(19rem, 30vw) minmax(0, 1fr); grid-template-rows: auto auto auto minmax(0, 1fr); grid-template-areas: "tete tete" "carte scene" "vues scene" "pied scene"; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; overflow: hidden; }
+.gra.est-plein-ecran > .gra__entete { grid-area: tete; }
+.gra.est-plein-ecran > .gra__carte { grid-area: carte; border-right: 1px solid var(--trait); }
+.gra.est-plein-ecran > .gra__vues { grid-area: vues; border-right: 1px solid var(--trait); }
+.gra.est-plein-ecran .gra__figure { display: contents; }
+.gra.est-plein-ecran .gra__scene { grid-area: scene; aspect-ratio: auto; width: 100%; height: 100%; max-height: none; background: #10171F; }
+.gra.est-plein-ecran .gra__image { object-fit: contain; }
+.gra.est-plein-ecran .gra__pied { grid-area: pied; overflow-y: auto; border-top: 0; border-right: 1px solid var(--trait); align-content: start; }
+.gra.est-plein-ecran .gra__vue { font-size: .78rem; padding: .34rem .7rem; }
+.gra.est-plein-ecran .gra .gra__groupe-nom, .gra.est-plein-ecran .gra__groupe-nom { flex-basis: 100%; }
+@media (max-width: 50rem), (orientation: portrait) {
+  .gra.est-plein-ecran { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto; grid-template-areas: "tete" "scene" "vues" "pied"; overflow-y: auto; }
+  .gra.est-plein-ecran > .gra__carte { display: none; }
+  .gra.est-plein-ecran .gra__scene { min-height: 55vh; }
+  .gra.est-plein-ecran .gra__pied { overflow: visible; }
+}
 html[data-sombre="on"] .gra .gra__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
 html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
