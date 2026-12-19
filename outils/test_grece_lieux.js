@@ -140,6 +140,19 @@ verifier("la carte existe dans les médias", fs.existsSync(path.join(RACINE, "me
 verifier("la carte est créditée", composant.includes("{{credit:grece-carte-athenes.jpg}}") && registre.includes("grece-carte-athenes.jpg:"));
 clic(boutons()[0]);
 
+console.log("DEUX VUES");
+racine.dispatchEvent(new window.CustomEvent("reinitialiser"));
+verifier("au départ, la carte est affichée", racine.dataset.vue === "carte");
+clic(boutons()[5]);
+verifier("choisir un lieu ouvre sa comparaison", racine.dataset.vue === "lieu" && nom(avant) === "grece-pnyx-antiquite.jpg");
+verifier("la barre nomme le lieu", /La Pnyx/.test($("titre-lieu").textContent));
+clic($("suiv"));
+verifier("Suivant passe au lieu suivant", nom(avant) === "grece-ceramique-antiquite.jpg" && /Céramique/.test($("titre-lieu").textContent));
+clic($("prec")); clic($("prec"));
+verifier("Précédent recule", nom(avant) === "grece-agora-antiquite.jpg");
+clic($("retour"));
+verifier("le bouton de retour ramène à la carte", racine.dataset.vue === "carte");
+
 console.log("IMAGE ABSENTE");
 clic(boutons()[1]);
 avant.dispatchEvent(new window.Event("error"));

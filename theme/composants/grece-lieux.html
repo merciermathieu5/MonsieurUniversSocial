@@ -1,4 +1,4 @@
-<section class="gra" id="grece-lieux" data-reinitialiser aria-label="Les lieux emblématiques du monde grec, hier et aujourd'hui">
+<section class="gra" id="grece-lieux" data-vue="carte" data-reinitialiser aria-label="Les lieux emblématiques du monde grec, hier et aujourd'hui">
 <style>
 .gra { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .gra .gra__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
@@ -60,29 +60,32 @@
 .gra__credits { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.4rem; padding-left: calc(.8rem + 3px); }
 .gra__credit { display: flex; align-items: baseline; gap: .45rem; font-family: var(--donnee); font-size: .68rem; line-height: 1.5; color: var(--encre-pale); }
 .gra__credit[hidden] { display: none; }
-/* Plein écran : la carte et le curseur côte à côte, à la même hauteur; sous la
-   carte, la liste des lieux; sous le curseur, la légende et les crédits.
-   La carte remplit sa case (elle se recadre, et on la déplace au curseur). */
-.gra.est-plein-ecran { display: grid; grid-template-columns: minmax(20rem, 31%) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); grid-template-areas: "tete tete" "carte scene" "vues pied"; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; overflow: hidden; }
-.gra.est-plein-ecran > .gra__entete { grid-area: tete; }
-.gra.est-plein-ecran > .gra__carte { grid-area: carte; min-height: 0; border-right: 1px solid var(--trait); border-bottom: 1px solid var(--trait); }
+/* Deux vues : la carte (on choisit un lieu), puis le lieu (on compare). La
+   barre du lieu ramène à la carte et passe au lieu précédent ou suivant. */
+.gra[data-vue="carte"] .gra__barre, .gra[data-vue="carte"] .gra__figure { display: none !important; }
+.gra[data-vue="lieu"] .gra__carte, .gra[data-vue="lieu"] .gra__vues { display: none !important; }
+.gra__barre { display: flex; align-items: center; gap: .6rem; padding: .5rem .8rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
+.gra__barre button { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .85rem; cursor: pointer; line-height: 1.2; }
+.gra__barre button:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
+.gra__barre button:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.gra .gra__titre-lieu { flex: 1 1 auto; margin: 0; text-align: center; font-family: var(--titre); font-weight: 700; font-size: 1rem; color: var(--encre); }
+.gra__titre-lieu .gra__vue-no { font-size: .78rem; }
+.gra__nav { display: flex; gap: .35rem; }
+.gra__nav button { padding: .4rem .7rem; }
+@media (max-width: 40rem) { .gra__retour-texte { display: none; } .gra .gra__titre-lieu { font-size: .88rem; } }
+/* Plein écran : la vue choisie occupe tout l'écran. */
+.gra.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; border: 0; border-radius: 0; overflow: hidden; }
+.gra.est-plein-ecran > * { flex: none; }
+.gra.est-plein-ecran > .gra__carte { flex: 1 1 auto; min-height: 0; background: #10171F; }
 .gra.est-plein-ecran > .gra__carte .gra__carte-plan { position: absolute; top: 0; left: 0; }
-.gra.est-plein-ecran > .gra__vues { grid-area: vues; align-content: start; overflow-y: auto; border-right: 1px solid var(--trait); border-bottom: 0; }
-.gra.est-plein-ecran .gra__figure { display: contents; }
-.gra.est-plein-ecran .gra__scene { grid-area: scene; width: 100%; max-height: 72vh; max-height: 72dvh; background: #10171F; }
+.gra.est-plein-ecran > .gra__vues { max-height: 32vh; overflow-y: auto; }
+.gra.est-plein-ecran .gra__groupe { flex-wrap: wrap; }
+.gra.est-plein-ecran .gra__figure { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.gra.est-plein-ecran .gra__scene { flex: 1 1 auto; min-height: 0; width: 100%; aspect-ratio: auto; max-height: none; background: #10171F; }
 .gra.est-plein-ecran .gra__image { object-fit: contain; }
-.gra.est-plein-ecran .gra__pied { grid-area: pied; overflow-y: auto; border-top: 1px solid var(--trait); align-content: start; padding: 1rem 1.6rem; }
-.gra.est-plein-ecran .gra .gra__legende, .gra.est-plein-ecran .gra__legende { font-size: 1.02rem; max-width: 62rem; }
-.gra.est-plein-ecran .gra__note { font-size: .88rem; max-width: 62rem; }
-.gra.est-plein-ecran .gra__groupe-nom { flex-basis: 100%; }
-.gra.est-plein-ecran .gra__vues { gap: .4rem; padding-top: .7rem; padding-bottom: .7rem; }
-.gra.est-plein-ecran .gra__vue { font-size: .8rem; padding: .32rem .72rem; }
-@media (max-width: 50rem), (orientation: portrait) {
-  .gra.est-plein-ecran { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; grid-template-areas: "tete" "scene" "vues" "pied"; overflow-y: auto; }
-  .gra.est-plein-ecran > .gra__carte { display: none; }
-  .gra.est-plein-ecran .gra__scene { max-height: none; }
-  .gra.est-plein-ecran > .gra__vues, .gra.est-plein-ecran .gra__pied { overflow: visible; }
-}
+.gra.est-plein-ecran .gra__pied { flex: none; max-height: 26vh; overflow-y: auto; padding: .8rem 1.6rem; }
+.gra.est-plein-ecran .gra__legende { font-size: 1.02rem; }
+.gra.est-plein-ecran .gra__point { width: 2.3rem; height: 2.3rem; margin: -1.15rem 0 0 -1.15rem; font-size: .95rem; }
 html[data-sombre="on"] .gra .gra__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
 html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
@@ -93,7 +96,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 </style>
 <header class="gra__entete">
 <p class="gra__titre" role="heading" aria-level="3">Les lieux du monde grec, hier et aujourd'hui</p>
-<p class="gra__consigne">Choisis un lieu sur la carte, puis fais glisser le curseur</p>
+<p class="gra__consigne">Choisis un lieu, puis fais glisser le curseur</p>
 </header>
 <div class="gra__carte" data-gra="carte">
 <div class="gra__carte-plan" data-gra="plan">
@@ -104,6 +107,11 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
 <p class="gra__carte-titre" aria-hidden="true">Athènes vers -400 : clique sur un lieu</p>
 </div>
 <div class="gra__vues" data-gra="vues" role="group" aria-label="Lieux"></div>
+<div class="gra__barre" data-gra="barre">
+<button type="button" class="gra__retour" data-gra="retour"><span aria-hidden="true">&larr;</span> <span class="gra__retour-texte">Carte d'Athènes</span></button>
+<p class="gra__titre-lieu" data-gra="titre-lieu" aria-live="polite"></p>
+<span class="gra__nav"><button type="button" data-gra="prec" aria-label="Lieu précédent">&lsaquo;</button><button type="button" data-gra="suiv" aria-label="Lieu suivant">&rsaquo;</button></span>
+</div>
 <figure class="gra__figure">
 <div class="gra__scene" data-gra="scene">
 <img class="gra__image gra__image--apres" data-gra="apres" src="../medias/03-premiere-democratie/grece-acropole-aujourdhui.jpg" alt="Vue aérienne actuelle de l'Acropole d'Athènes" loading="lazy" decoding="async" draggable="false">
@@ -233,8 +241,10 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     img.alt = alt;
   }
 
+  var courant = 0;
   function montrer(i) {
     var l = LIEUX[i];
+    courant = i;
     scene.classList.remove("est-absent");
     scene.style.setProperty("--gra-ratio", l.ratio);
     changer(avant, DOSSIER + l.cle + "-antiquite.jpg", "Reconstitution " + l.de + " dans l'Antiquité");
@@ -245,7 +255,22 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
     boutons.forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
     points.forEach(function (p) { p.setAttribute("aria-pressed", Number(p.dataset.lieu) === i ? "true" : "false"); });
     poser(50);
+    if (titreLieu) titreLieu.innerHTML = '<span class="gra__vue-no" aria-hidden="true">' + (i + 1) + '</span> ' + l.nom;
   }
+  var titreLieu = racine.querySelector('[data-gra="titre-lieu"]');
+  function afficher(vue) {
+    racine.dataset.vue = vue;
+    if (vue === "carte") { dimensionner(true); appliquer(false); }
+    var haut = racine.getBoundingClientRect().top;
+    if (!racine.classList.contains("est-plein-ecran") && (haut < 0 || haut > window.innerHeight * .5) && racine.scrollIntoView) racine.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function ouvrir(i) { montrer(i); afficher("lieu"); racine.querySelector('[data-gra="retour"]').focus({ preventScroll: true }); }
+  racine.querySelector('[data-gra="retour"]').addEventListener("click", function () {
+    afficher("carte");
+    var b = boutons[courant]; if (b) b.focus({ preventScroll: true });
+  });
+  racine.querySelector('[data-gra="prec"]').addEventListener("click", function () { montrer((courant + LIEUX.length - 1) % LIEUX.length); });
+  racine.querySelector('[data-gra="suiv"]').addEventListener("click", function () { montrer((courant + 1) % LIEUX.length); });
 
   var carte = racine.querySelector('[data-gra="carte"]');
   var plan = racine.querySelector('[data-gra="plan"]');
@@ -269,7 +294,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       b.appendChild(no);
       b.appendChild(document.createTextNode(l.nom));
       b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
-      b.addEventListener("click", function () { montrer(i); });
+      b.addEventListener("click", function () { ouvrir(i); });
       groupe.appendChild(b);
       boutons.push(b);
       if (l.x === undefined) return;
@@ -291,8 +316,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
       p.dataset.lieu = String(i);
       p.addEventListener("click", function () {
         if (vueCarte.aGlisse) return;
-        montrer(i);
-        if (scene.scrollIntoView && scene.getBoundingClientRect().top > window.innerHeight * .6) scene.scrollIntoView({ behavior: "smooth", block: "center" });
+        ouvrir(i);
       });
       if (l.x < 4) p.classList.add("gra__point--bord");
       plan.appendChild(p);
@@ -313,14 +337,13 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   var minuterieAide = null;
   var RATIO_CARTE = 2400 / 1045;
   function pleinEcran() { return racine.classList.contains("est-plein-ecran") && getComputedStyle(carte).display !== "none"; }
-  // En plein écran, la carte couvre toute sa case : elle est plus large (ou plus
-  // haute) que la case, et on la recadre sur l'Acropole.
+  // En plein écran, la carte entière tient dans sa case, centrée.
   function dimensionner(recentrer) {
     var l = carte.clientWidth, h = carte.clientHeight;
     if (pleinEcran() && l && h) {
-      var pl = Math.max(l, h * RATIO_CARTE);
+      var pl = Math.min(l, h * RATIO_CARTE);
       plan.style.width = pl + "px";
-      if (recentrer) { vueCarte.z = 1; vueCarte.x = l / 2 - pl * .52; vueCarte.y = h / 2 - pl / RATIO_CARTE * .4; }
+      if (recentrer) { vueCarte.z = 1; vueCarte.x = 0; vueCarte.y = 0; }
     } else {
       plan.style.width = "";
       if (recentrer) { vueCarte.z = 1; vueCarte.x = 0; vueCarte.y = 0; }
@@ -331,8 +354,8 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   }
   function borner() {
     var l = carte.clientWidth, h = carte.clientHeight, pl = plan.offsetWidth * vueCarte.z, ph = plan.offsetHeight * vueCarte.z;
-    vueCarte.x = Math.min(0, Math.max(l - pl, vueCarte.x));
-    vueCarte.y = Math.min(0, Math.max(h - ph, vueCarte.y));
+    vueCarte.x = pl <= l ? (l - pl) / 2 : Math.min(0, Math.max(l - pl, vueCarte.x));
+    vueCarte.y = ph <= h ? (h - ph) / 2 : Math.min(0, Math.max(h - ph, vueCarte.y));
   }
   function appliquer(anime) {
     borner();
@@ -458,7 +481,7 @@ body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { d
   });
 
   // Réinitialiser (bouton ajouté par page.js grâce à data-reinitialiser).
-  racine.addEventListener("reinitialiser", function () { montrer(0); remettreCarte(); });
+  racine.addEventListener("reinitialiser", function () { montrer(0); afficher("carte"); });
 
   montrer(0);
 })();
