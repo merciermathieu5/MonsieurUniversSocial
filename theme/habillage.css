@@ -333,4 +333,4 @@ body[data-diapo="on"] .texte { padding-top: 0; }
 /* Encadrés : un filet franc au-dessus, aucun contour. */
 .encadre { border: 0; border-top: 4px solid var(--matiere); } .encadre--note { border-top-color: #C08A1E; } .encadre--activite { border-left: 0; }
 /* Téléphone : le chiffre de la première section a la couleur de l'entête; un espace les sépare. */
-@media (max-width: 62rem) { .fiche .colonnes { padding-top: .8rem; } .fiche .texte { padding-top: 0; } .fiche .texte > h2:first-child { margin-top: 0; } body[data-classe="on"] .fiche .texte > h2:first-child { margin-top: -2.5rem; } }
+@media (max-width: 62rem) { .fiche .colonnes { padding-top: .8rem; background: var(--surface); } body[data-classe="on"] .fiche .colonnes, body[data-diapo="on"] .fiche .colonnes { background: none; } .fiche .texte { padding-top: 0; } .fiche .texte > h2:first-child { margin-top: 0; } body[data-classe="on"] .fiche .texte > h2:first-child { margin-top: -2.5rem; } }
