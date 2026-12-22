@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/geographie/09-territoire-industriel">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--fiche">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie est-actif"
 aria-current="page">Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel" aria-current="page"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -60,6 +128,8 @@ aria-current="page">Géographie</a>
 <li>La région des Grands Lacs américains et canadiens</li><li>L&#39;aluminium québécois</li>          </ul>
         </div>
       <div class="actions">
+        <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
+                aria-controls="parcours">Territoires <span aria-hidden="true">&#9662;</span></button>
         <button type="button" class="declencheur" data-bascule="classe"
                 aria-pressed="false"><span aria-hidden="true">&#8599;</span> Mode classe</button>
         <button type="button" class="declencheur" data-bascule="diapo"
@@ -72,13 +142,7 @@ aria-current="page">Géographie</a>
     <img class="mascotte" src="/medias/mascotte/longue-vue.png" alt="" aria-hidden="true">
   </header>
 
-  <nav class="frise" aria-label="Territoires">
-    <button type="button" class="frise__bascule" aria-expanded="false"
-            aria-controls="frise-piste">
-      <span class="frise__etiquette">Territoires</span>
-      <span class="frise__compteur donnee">7 / 11</span>
-      <span class="frise__chevron" aria-hidden="true">&#9662;</span>
-    </button>
+  <nav class="frise" id="parcours" hidden aria-label="Territoires">
     <div class="frise__contenu" id="frise-piste" style="--crans: 7">
     <p class="frise__cycle">Territoire urbain et territoire région</p>
     <ol class="frise__piste">
@@ -338,7 +402,7 @@ même enjeu à une autre échelle.</p>
 autre en fonction de ce qu'on appelle les facteurs de localisation. Il y en a
 six, et une région devient un territoire industriel quand plusieurs d'entre eux
 se rencontrent au même endroit.</p>
-<div class="galerie"><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Une usine de bouletage du minerai de fer, au Minnesota" src="../medias/09-territoire-industriel/mine-taconite.jpg" /><figcaption><span class="figure-legende">Une usine de bouletage du minerai de fer, au Minnesota</span><details class="credit"><summary>Source</summary><span>Tony Webster from Minneapolis, Minnesota, United States, Cliffs Northshore Mining Taconite Plant Viewpoint, Silver Bay, Minnesota (39057179320), <a href="https://commons.wikimedia.org/wiki/File:Cliffs_Northshore_Mining_Taconite_Plant_Viewpoint,_Silver_Bay,_Minnesota_(39057179320).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Un laquier chargé de minerai au quai de Duluth" src="../medias/09-territoire-industriel/laquier-duluth.jpg" /><figcaption><span class="figure-legende">Un laquier chargé de minerai au quai de Duluth</span><details class="credit"><summary>Source</summary><span>Unknown author Unknown author, USEPA GL collection 136 LakerAtDuluthOreDock, <a href="https://commons.wikimedia.org/wiki/File:USEPA_GL_collection_136_LakerAtDuluthOreDock.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--flottant" style="--r:1.498"><img loading="lazy" decoding="async" alt="Une usine de bouletage du minerai de fer, au Minnesota" src="../medias/09-territoire-industriel/mine-taconite.jpg" /><figcaption><span class="figure-legende">Une usine de bouletage du minerai de fer, au Minnesota</span><details class="credit"><summary>Source</summary><span>Tony Webster from Minneapolis, Minnesota, United States, Cliffs Northshore Mining Taconite Plant Viewpoint, Silver Bay, Minnesota (39057179320), <a href="https://commons.wikimedia.org/wiki/File:Cliffs_Northshore_Mining_Taconite_Plant_Viewpoint,_Silver_Bay,_Minnesota_(39057179320).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.527"><img loading="lazy" decoding="async" alt="Un laquier chargé de minerai au quai de Duluth" src="../medias/09-territoire-industriel/laquier-duluth.jpg" /><figcaption><span class="figure-legende">Un laquier chargé de minerai au quai de Duluth</span><details class="credit"><summary>Source</summary><span>Unknown author Unknown author, USEPA GL collection 136 LakerAtDuluthOreDock, <a href="https://commons.wikimedia.org/wiki/File:USEPA_GL_collection_136_LakerAtDuluthOreDock.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
@@ -1591,7 +1655,7 @@ n'apparaît sur aucune étiquette.</p>
 </svg>
 </figure>
 
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Les Grands Lacs et la voie maritime du Saint-Laurent" src="../medias/09-territoire-industriel/carte-grands-lacs.png" /><figcaption><span class="figure-legende">Les Grands Lacs et la voie maritime du Saint-Laurent</span><details class="credit"><summary>Source</summary><span>Cobatfor, Great Lakes and St. Lawrence Seaway map 1959, <a href="https://commons.wikimedia.org/wiki/File:Great_Lakes_and_St._Lawrence_Seaway_map_1959.png" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:1.659"><img loading="lazy" decoding="async" alt="Les Grands Lacs et la voie maritime du Saint-Laurent" src="../medias/09-territoire-industriel/carte-grands-lacs.png" /><figcaption><span class="figure-legende">Les Grands Lacs et la voie maritime du Saint-Laurent</span><details class="credit"><summary>Source</summary><span>Cobatfor, Great Lakes and St. Lawrence Seaway map 1959, <a href="https://commons.wikimedia.org/wiki/File:Great_Lakes_and_St._Lawrence_Seaway_map_1959.png" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure>
 <p>Les Grands Lacs forment le plus important réseau de lacs du Canada. Situés au
 sud-est du pays, ils s'étendent aussi aux États-Unis et sont traversés par la
 frontière internationale. Avec un volume total de 22 810 kilomètres cubes, ils
@@ -2215,7 +2279,7 @@ installations qui profitent de la voie.</p>
 <figcaption>Naviguer sur la voie maritime</figcaption>
 </figure></div>
 
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Un laquier s'approche des écluses de Sault-Sainte-Marie" src="../medias/09-territoire-industriel/ecluses-soo.jpg" /><figcaption><span class="figure-legende">Un laquier s'approche des écluses de Sault-Sainte-Marie</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Freighter approaching the Soo Locks (14659035049), <a href="https://commons.wikimedia.org/wiki/File:Freighter_approaching_the_Soo_Locks_(14659035049).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Un cargo franchit les écluses de Sault-Sainte-Marie" src="../medias/09-territoire-industriel/cargo-ecluses.jpg" /><figcaption><span class="figure-legende">Un cargo franchit les écluses de Sault-Sainte-Marie</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Freighter travelling through the Soo Locks (14658981350), <a href="https://commons.wikimedia.org/wiki/File:Freighter_travelling_through_the_Soo_Locks_(14658981350).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Les écluses de Sault-Sainte-Marie au 19e siècle" src="../medias/09-territoire-industriel/ecluses-soo-19e.jpg" /><figcaption><span class="figure-legende">Les écluses de Sault-Sainte-Marie au 19e siècle</span><details class="credit"><summary>Source</summary><span>U.S. Army Corps of Engineers, photographer not specified or unknown, Soo Locks 19th Century, <a href="https://commons.wikimedia.org/wiki/File:Soo_Locks_19th_Century.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Une écluse du canal Welland, à Port Weller" src="../medias/09-territoire-industriel/ecluse-welland.jpg" /><figcaption><span class="figure-legende">Une écluse du canal Welland, à Port Weller</span><details class="credit"><summary>Source</summary><span>Balcer, Welland Canal Lock 1 Port Weller, <a href="https://commons.wikimedia.org/wiki/File:Welland_Canal_Lock_1_Port_Weller.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.333"><img loading="lazy" decoding="async" alt="Un laquier s'approche des écluses de Sault-Sainte-Marie" src="../medias/09-territoire-industriel/ecluses-soo.jpg" /><figcaption><span class="figure-legende">Un laquier s'approche des écluses de Sault-Sainte-Marie</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Freighter approaching the Soo Locks (14659035049), <a href="https://commons.wikimedia.org/wiki/File:Freighter_approaching_the_Soo_Locks_(14659035049).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche" style="--r:1.333"><img loading="lazy" decoding="async" alt="Un cargo franchit les écluses de Sault-Sainte-Marie" src="../medias/09-territoire-industriel/cargo-ecluses.jpg" /><figcaption><span class="figure-legende">Un cargo franchit les écluses de Sault-Sainte-Marie</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Freighter travelling through the Soo Locks (14658981350), <a href="https://commons.wikimedia.org/wiki/File:Freighter_travelling_through_the_Soo_Locks_(14658981350).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.353"><img loading="lazy" decoding="async" alt="Les écluses de Sault-Sainte-Marie au 19e siècle" src="../medias/09-territoire-industriel/ecluses-soo-19e.jpg" /><figcaption><span class="figure-legende">Les écluses de Sault-Sainte-Marie au 19e siècle</span><details class="credit"><summary>Source</summary><span>U.S. Army Corps of Engineers, photographer not specified or unknown, Soo Locks 19th Century, <a href="https://commons.wikimedia.org/wiki/File:Soo_Locks_19th_Century.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.513"><img loading="lazy" decoding="async" alt="Une écluse du canal Welland, à Port Weller" src="../medias/09-territoire-industriel/ecluse-welland.jpg" /><figcaption><span class="figure-legende">Une écluse du canal Welland, à Port Weller</span><details class="credit"><summary>Source</summary><span>Balcer, Welland Canal Lock 1 Port Weller, <a href="https://commons.wikimedia.org/wiki/File:Welland_Canal_Lock_1_Port_Weller.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure></div>
 <h3 id="la-main-doeuvre">La main-d'oeuvre</h3>
 <p>Quarante millions d'habitants, cela fournit aux industries une main-d'oeuvre
 nombreuse. Les nombreuses universités de la région, des deux côtés de la
@@ -2237,7 +2301,7 @@ qu'on lui prête parfois. C'est Hamilton, à une soixantaine de kilomètres de l
 qui abrite la sidérurgie canadienne des Grands Lacs. Quand on parle du port
 industriel de la région du côté canadien, c'est de Hamilton qu'il s'agit.</p>
 </aside>
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Un déchargeur Hulett vide un navire de son minerai" src="../medias/09-territoire-industriel/dechargeur-minerai.jpg" /><figcaption><span class="figure-legende">Un déchargeur Hulett vide un navire de son minerai</span><details class="credit"><summary>Source</summary><span>Miami U. Libraries - Digital Collections, Hulett Ore Unloader at Work (14090804785), <a href="https://commons.wikimedia.org/wiki/File:Hulett_Ore_Unloader_at_Work_(14090804785).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: No restrictions.</span></details></figcaption></figure><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Le port de Sault-Sainte-Marie en 1884" src="../medias/09-territoire-industriel/port-sault-1884.jpg" /><figcaption><span class="figure-legende">Le port de Sault-Sainte-Marie en 1884</span><details class="credit"><summary>Source</summary><span>Musée McCord Museum, Harbour, Sault St. Marie, ON, 1884 (2918688901), <a href="https://commons.wikimedia.org/wiki/File:Harbour,_Sault_St._Marie,_ON,_1884_(2918688901).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: No restrictions.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.589"><img loading="lazy" decoding="async" alt="Un déchargeur Hulett vide un navire de son minerai" src="../medias/09-territoire-industriel/dechargeur-minerai.jpg" /><figcaption><span class="figure-legende">Un déchargeur Hulett vide un navire de son minerai</span><details class="credit"><summary>Source</summary><span>Miami U. Libraries - Digital Collections, Hulett Ore Unloader at Work (14090804785), <a href="https://commons.wikimedia.org/wiki/File:Hulett_Ore_Unloader_at_Work_(14090804785).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: No restrictions.</span></details></figcaption></figure><figure class="illustration illustration--gauche" style="--r:1.223"><img loading="lazy" decoding="async" alt="Le port de Sault-Sainte-Marie en 1884" src="../medias/09-territoire-industriel/port-sault-1884.jpg" /><figcaption><span class="figure-legende">Le port de Sault-Sainte-Marie en 1884</span><details class="credit"><summary>Source</summary><span>Musée McCord Museum, Harbour, Sault St. Marie, ON, 1884 (2918688901), <a href="https://commons.wikimedia.org/wiki/File:Harbour,_Sault_St._Marie,_ON,_1884_(2918688901).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: No restrictions.</span></details></figcaption></figure></div>
 <h3 id="laide-gouvernementale">L'aide gouvernementale</h3>
 <p>Les trois paliers de gouvernement aident les entreprises à s'installer :
 subventions, allègements fiscaux, accords de libre-échange qui facilitent
@@ -2256,7 +2320,7 @@ d'eau douce.</p>
 </ol>
 </aside>
 <h2 id="lautomobile-moteur-et-fragilite">L'automobile, moteur et fragilité</h2>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'usine Packard de Détroit vers 1904" src="../medias/09-territoire-industriel/usine-packard-1904.jpg" /><figcaption><span class="figure-legende">L'usine Packard de Détroit vers 1904</span><details class="credit"><summary>Source</summary><span>The Outing Publishing Company, Packard factory plant circa 1904, <a href="https://commons.wikimedia.org/wiki/File:Packard_factory_plant_circa_1904.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:2.085"><img loading="lazy" decoding="async" alt="L'usine Packard de Détroit vers 1904" src="../medias/09-territoire-industriel/usine-packard-1904.jpg" /><figcaption><span class="figure-legende">L'usine Packard de Détroit vers 1904</span><details class="credit"><summary>Source</summary><span>The Outing Publishing Company, Packard factory plant circa 1904, <a href="https://commons.wikimedia.org/wiki/File:Packard_factory_plant_circa_1904.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure>
 <p>L'industrie qui a le plus profité du développement de la région est
 l'automobile. C'est autour du lac Michigan et du détroit de Détroit que les
 grands constructeurs américains se sont installés : Ford, General Motors et
@@ -2307,7 +2371,7 @@ les constructeurs réclament la fin de ces tarifs sectoriels; d'autres voix y
 voient un moyen de ramener des usines en Amérique du Nord. Le débat n'est pas
 tranché.</p>
 </aside>
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="L'usine Packard abandonnée, un siècle plus tard" src="../medias/09-territoire-industriel/usine-packard-ruines.jpg" /><figcaption><span class="figure-legende">L'usine Packard abandonnée, un siècle plus tard</span><details class="credit"><summary>Source</summary><span>Alecothegecko, Abandoned Packard Plant in Detroit, Michigan, <a href="https://commons.wikimedia.org/wiki/File:Abandoned_Packard_Plant_in_Detroit,_Michigan.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'usine Packard vue de l'extérieur, un siècle après" src="../medias/09-territoire-industriel/usine-packard-interieur.jpg" /><figcaption><span class="figure-legende">L'usine Packard vue de l'extérieur, un siècle après</span><details class="credit"><summary>Source</summary><span>Ken Lund from Reno, Nevada, USA, Dilapidated Packard Plant, Detroit, Michigan (21559267280), <a href="https://commons.wikimedia.org/wiki/File:Dilapidated_Packard_Plant,_Detroit,_Michigan_(21559267280).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.5"><img loading="lazy" decoding="async" alt="L'usine Packard abandonnée, un siècle plus tard" src="../medias/09-territoire-industriel/usine-packard-ruines.jpg" /><figcaption><span class="figure-legende">L'usine Packard abandonnée, un siècle plus tard</span><details class="credit"><summary>Source</summary><span>Alecothegecko, Abandoned Packard Plant in Detroit, Michigan, <a href="https://commons.wikimedia.org/wiki/File:Abandoned_Packard_Plant_in_Detroit,_Michigan.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.333"><img loading="lazy" decoding="async" alt="L'usine Packard vue de l'extérieur, un siècle après" src="../medias/09-territoire-industriel/usine-packard-interieur.jpg" /><figcaption><span class="figure-legende">L'usine Packard vue de l'extérieur, un siècle après</span><details class="credit"><summary>Source</summary><span>Ken Lund from Reno, Nevada, USA, Dilapidated Packard Plant, Detroit, Michigan (21559267280), <a href="https://commons.wikimedia.org/wiki/File:Dilapidated_Packard_Plant,_Detroit,_Michigan_(21559267280).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
@@ -2562,7 +2626,7 @@ la protection des réserves d'eau potable dans un territoire industriel.</p>
 <li><strong><a href="https://journalmetro.com/actualites/national/1155690/les-maires-des-grands-lacs-sinquietent-pour-leur-eau-potable/">Les maires des Grands Lacs s'inquiètent pour leur eau potable</a></strong></li>
 </ul>
 </aside>
-<div class="galerie"><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Des algues bleues envahissent le lac Érié" src="../medias/09-territoire-industriel/algues-erie.jpg" /><figcaption><span class="figure-legende">Des algues bleues envahissent le lac Érié</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Algal bloom in Lake Erie (8740853887), <a href="https://commons.wikimedia.org/wiki/File:Algal_bloom_in_Lake_Erie_(8740853887).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Une moule indigène des Grands Lacs recouverte de moules zébrées" src="../medias/09-territoire-industriel/moule-zebree.jpg" /><figcaption><span class="figure-legende">Une moule indigène des Grands Lacs recouverte de moules zébrées</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Native Great Lakes unionid mussel encrusted with zebra mussels (8741976384), <a href="https://commons.wikimedia.org/wiki/File:Native_Great_Lakes_unionid_mussel_encrusted_with_zebra_mussels_(8741976384).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Des microbilles de plastique tenues dans une main" src="../medias/09-territoire-industriel/microplastique.jpg" /><figcaption><span class="figure-legende">Des microbilles de plastique tenues dans une main</span><details class="credit"><summary>Source</summary><span>Oregon State University, Microplastic, <a href="https://commons.wikimedia.org/wiki/File:Microplastic.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--flottant" style="--r:1.339"><img loading="lazy" decoding="async" alt="Des algues bleues envahissent le lac Érié" src="../medias/09-territoire-industriel/algues-erie.jpg" /><figcaption><span class="figure-legende">Des algues bleues envahissent le lac Érié</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Algal bloom in Lake Erie (8740853887), <a href="https://commons.wikimedia.org/wiki/File:Algal_bloom_in_Lake_Erie_(8740853887).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche" style="--r:1.424"><img loading="lazy" decoding="async" alt="Une moule indigène des Grands Lacs recouverte de moules zébrées" src="../medias/09-territoire-industriel/moule-zebree.jpg" /><figcaption><span class="figure-legende">Une moule indigène des Grands Lacs recouverte de moules zébrées</span><details class="credit"><summary>Source</summary><span>NOAA Great Lakes Environmental Research Laboratory, Native Great Lakes unionid mussel encrusted with zebra mussels (8741976384), <a href="https://commons.wikimedia.org/wiki/File:Native_Great_Lakes_unionid_mussel_encrusted_with_zebra_mussels_(8741976384).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.521"><img loading="lazy" decoding="async" alt="Des microbilles de plastique tenues dans une main" src="../medias/09-territoire-industriel/microplastique.jpg" /><figcaption><span class="figure-legende">Des microbilles de plastique tenues dans une main</span><details class="credit"><summary>Source</summary><span>Oregon State University, Microplastic, <a href="https://commons.wikimedia.org/wiki/File:Microplastic.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>

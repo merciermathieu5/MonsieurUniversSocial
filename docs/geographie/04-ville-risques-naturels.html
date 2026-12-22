@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/geographie/04-ville-risques-naturels">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--fiche">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie est-actif"
 aria-current="page">Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels" aria-current="page"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -60,6 +128,8 @@ aria-current="page">Géographie</a>
 <li>San Francisco</li>          </ul>
         </div>
       <div class="actions">
+        <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
+                aria-controls="parcours">Territoires <span aria-hidden="true">&#9662;</span></button>
         <button type="button" class="declencheur" data-bascule="classe"
                 aria-pressed="false"><span aria-hidden="true">&#8599;</span> Mode classe</button>
         <button type="button" class="declencheur" data-bascule="diapo"
@@ -72,13 +142,7 @@ aria-current="page">Géographie</a>
     <img class="mascotte" src="/medias/mascotte/longue-vue.png" alt="" aria-hidden="true">
   </header>
 
-  <nav class="frise" aria-label="Territoires">
-    <button type="button" class="frise__bascule" aria-expanded="false"
-            aria-controls="frise-piste">
-      <span class="frise__etiquette">Territoires</span>
-      <span class="frise__compteur donnee">3 / 11</span>
-      <span class="frise__chevron" aria-hidden="true">&#9662;</span>
-    </button>
+  <nav class="frise" id="parcours" hidden aria-label="Territoires">
     <div class="frise__contenu" id="frise-piste" style="--crans: 7">
     <p class="frise__cycle">Territoire urbain et territoire région</p>
     <ol class="frise__piste">
@@ -201,7 +265,7 @@ naturel, et tenir compte du niveau de développement économique pour pallier
 les conséquences d'une catastrophe. Sur cette page, il sera question de la
 ville de San Francisco, en Californie.</p>
 <h2 id="concepts-a-letude">Concepts à l'étude</h2>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Les concepts liés à la ville soumise à des risques naturels" src="../medias/04-ville-risques-naturels/concepts-risques.png" /><figcaption><span class="figure-legende">Les concepts liés à la ville soumise à des risques naturels</span></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:2.0"><img loading="lazy" decoding="async" alt="Les concepts liés à la ville soumise à des risques naturels" src="../medias/04-ville-risques-naturels/concepts-risques.png" /><figcaption><span class="figure-legende">Les concepts liés à la ville soumise à des risques naturels</span></figcaption></figure>
 <ul>
 <li><strong>Aménagement</strong> : l'ensemble des interventions par lesquelles on organise un
   territoire. Dans une ville à risque, il s'agit des normes de construction, des
@@ -1147,7 +1211,7 @@ html[data-sombre="on"] .sff { --sff-mmi6: #8C7A2E; --sff-mmi7: #9B6022; --sff-mm
 </script>
 </section>
 
-<div class="galerie"><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Les États-Unis et la Californie" src="../medias/04-ville-risques-naturels/carte-etats-unis.png" /><figcaption><span class="figure-legende">Les États-Unis et la Californie</span></figcaption></figure><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="La ceinture de feu du Pacifique" src="../medias/04-ville-risques-naturels/ceinture-feu-pacifique.png" /><figcaption><span class="figure-legende">La ceinture de feu du Pacifique</span></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--carte" style="--r:1.414"><img loading="lazy" decoding="async" alt="Les États-Unis et la Californie" src="../medias/04-ville-risques-naturels/carte-etats-unis.png" /><figcaption><span class="figure-legende">Les États-Unis et la Californie</span></figcaption></figure><figure class="illustration illustration--carte" style="--r:1.237"><img loading="lazy" decoding="async" alt="La ceinture de feu du Pacifique" src="../medias/04-ville-risques-naturels/ceinture-feu-pacifique.png" /><figcaption><span class="figure-legende">La ceinture de feu du Pacifique</span></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
@@ -1404,7 +1468,7 @@ Cruz comprises. C'est d'ailleurs à Oakland, sous une autoroute effondrée, que
 sont mortes 42 des 63 victimes. Compare donc les ordres de grandeur, pas les
 chiffres à l'unité près.</p>
 </aside>
-<div class="galerie"><figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="San Francisco en ruines, six semaines après le séisme du 18 avril 1906" src="../medias/04-ville-risques-naturels/sf-ruines-1906.jpg" /><figcaption><span class="figure-legende">San Francisco en ruines, six semaines après le séisme du 18 avril 1906</span><details class="credit"><summary>Source</summary><span>George R. Lawrence, San Francisco en ruines, panorama pris d'un cerf-volant le 28 mai 1906, <a href="https://www.usgs.gov/media/images/san-francisco-ruins-1906" rel="noopener" target="_blank">U.S. Geological Survey</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Un immeuble effondré dans le quartier Marina, en 1989" src="../medias/04-ville-risques-naturels/marina-1989.jpg" /><figcaption><span class="figure-legende">Un immeuble effondré dans le quartier Marina, en 1989</span><details class="credit"><summary>Source</summary><span>C. E. Meyer, Immeuble effondre et zone incendiee, quartier Marina, apres le seisme du 17 octobre 1989, <a href="https://www.usgs.gov/media/images/marina-district-san-francisco-after-1989-loma-prieta-earthquake" rel="noopener" target="_blank">U.S. Geological Survey</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Les dégâts du séisme de 1989" src="../medias/04-ville-risques-naturels/seisme-1989-degats.png" /><figcaption><span class="figure-legende">Les dégâts du séisme de 1989</span></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--large" style="--r:2.547"><img loading="lazy" decoding="async" alt="San Francisco en ruines, six semaines après le séisme du 18 avril 1906" src="../medias/04-ville-risques-naturels/sf-ruines-1906.jpg" /><figcaption><span class="figure-legende">San Francisco en ruines, six semaines après le séisme du 18 avril 1906</span><details class="credit"><summary>Source</summary><span>George R. Lawrence, San Francisco en ruines, panorama pris d'un cerf-volant le 28 mai 1906, <a href="https://www.usgs.gov/media/images/san-francisco-ruins-1906" rel="noopener" target="_blank">U.S. Geological Survey</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.495"><img loading="lazy" decoding="async" alt="Un immeuble effondré dans le quartier Marina, en 1989" src="../medias/04-ville-risques-naturels/marina-1989.jpg" /><figcaption><span class="figure-legende">Un immeuble effondré dans le quartier Marina, en 1989</span><details class="credit"><summary>Source</summary><span>C. E. Meyer, Immeuble effondre et zone incendiee, quartier Marina, apres le seisme du 17 octobre 1989, <a href="https://www.usgs.gov/media/images/marina-district-san-francisco-after-1989-loma-prieta-earthquake" rel="noopener" target="_blank">U.S. Geological Survey</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.778"><img loading="lazy" decoding="async" alt="Les dégâts du séisme de 1989" src="../medias/04-ville-risques-naturels/seisme-1989-degats.png" /><figcaption><span class="figure-legende">Les dégâts du séisme de 1989</span></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
