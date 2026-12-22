@@ -1,11 +1,11 @@
 <section class="epq" id="energie-portrait" data-reinitialiser aria-label="Portrait énergétique du Québec : production d'électricité, énergie consommée et secteurs qui la consomment">
 <style>
-.epq { clear: both; --epq-eau: #2D6A9F; --epq-vent: #5FA3C9; --epq-bio: #6E9A54; --epq-autre: #A8B3BC; --epq-petrole: #6B4E3D; --epq-gaz: #A97C5B; --epq-fossile-autre: #C9AE97; --epq-secteur: var(--matiere); --epq-choix: var(--signal); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.epq { clear: both; --epq-eau: #2D6A9F; --epq-vent: #5FA3C9; --epq-bio: #6E9A54; --epq-autre: #A8B3BC; --epq-petrole: #6B4E3D; --epq-gaz: #8D6344; --epq-fossile-autre: #C9AE97; --epq-secteur: var(--matiere); --epq-choix: var(--signal); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 html[data-sombre="on"] .epq { --epq-eau: #5B9BD5; --epq-vent: #8EC3E0; --epq-bio: #8DBA73; --epq-autre: #6F7D89; --epq-petrole: #A07A63; --epq-gaz: #C79C79; --epq-fossile-autre: #E0C7B1; }
 .epq [hidden] { display: none !important; }
 .epq .epq__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .epq .epq__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.epq .epq__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.epq .epq__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .epq .epq__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .epq .epq__titre { color: var(--encre); }
 html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
@@ -16,7 +16,7 @@ html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
 .epq__chiffre { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.55rem; line-height: 1.1; color: var(--encre); font-variant-numeric: tabular-nums; }
 .epq__chiffre small { font-size: .9rem; font-weight: 600; }
 .epq__libelle { display: block; margin-top: .3rem; font-family: var(--titre); font-size: .8rem; line-height: 1.3; color: var(--encre-doux); }
-.epq__annee { font-family: var(--donnee); font-size: .68rem; color: var(--encre-pale); }
+.epq__annee { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
 .epq__bloc { margin: 0 0 1.4rem; }
 .epq__bloc:last-of-type { margin-bottom: .6rem; }
 .epq .epq__question { margin: 0 0 .15rem; font-family: var(--titre); font-weight: 700; font-size: .98rem; color: var(--encre); }
@@ -46,12 +46,12 @@ html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
 .epq__detail { min-height: 2.6rem; margin: .7rem 0 0; padding: .6rem .8rem; border-left: 4px solid var(--epq-choix); border-radius: 0; background: var(--surface-2, var(--matiere-voile)); font-family: var(--corps); font-size: .98rem; line-height: 1.45; color: var(--encre); }
 .epq__detail strong { font-family: var(--titre); }
 .epq__detail.est-vide { color: var(--encre-pale); font-style: italic; border-left-color: var(--trait); }
-.epq .epq__source { margin: .4rem 0 0; font-family: var(--donnee); font-size: .68rem; line-height: 1.4; color: var(--encre-pale); }
+.epq .epq__source { margin: .4rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1.4; color: var(--encre-pale); }
 @media (max-width: 40rem) {
   .epq__corps { padding: .9rem .8rem 1rem; }
   .epq__secteur { grid-template-columns: 7.5rem minmax(0, 1fr); font-size: .8rem; }
-  .epq__seg { font-size: .72rem; padding: 0 .25rem; }
-  .epq__groupes { font-size: .7rem; }
+  .epq__seg { font-size: .75rem; padding: 0 .25rem; }
+  .epq__groupes { font-size: .75rem; }
   .epq__seg-texte--court { display: none; }
 }
 @media print { .epq__seg, .epq__trait, .epq__cle { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

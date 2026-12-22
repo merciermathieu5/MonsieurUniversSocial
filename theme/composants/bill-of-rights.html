@@ -6,22 +6,23 @@
 html[data-sombre="on"] .lec .lec__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .lec .lec__titre { color: var(--encre); }
 .lec__reglages { display: flex; align-items: center; gap: .4rem; }
-.lec__reglages span { font-family: var(--donnee); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-right: .3rem; }
+.lec__reglages span { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-right: .3rem; }
 html[data-sombre="on"] .lec__reglages span { color: var(--encre-pale); }
 .lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 100px; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
 .lec__zoom:hover:not(:disabled) { transform: translateY(-1px); background: var(--signal); }
 .lec__zoom:disabled { opacity: .45; cursor: default; }
-.lec__taille { font-family: var(--donnee); font-size: .7rem; color: rgba(255,255,255,.8); min-width: 3.1rem; text-align: center; }
+.lec__taille { font-family: var(--donnee); font-size: .75rem; color: rgba(255,255,255,.8); min-width: 3.1rem; text-align: center; }
 html[data-sombre="on"] .lec__taille { color: var(--encre-doux); }
 .lec__texte { padding: 1.5rem 1.8rem 1.2rem; font-size: 1rem; }
 .lec__texte p { margin: 0 0 1rem; line-height: 1.75; font-size: inherit; }
 .lec__texte p:last-of-type { margin-bottom: 0; }
+.lec__texte p.lec__intro:last-of-type { margin: 0 0 1.2rem; }
 .lec__intro { font-family: var(--titre); font-weight: 600; color: var(--matiere-fonce); border-left: 3px solid var(--matiere); padding-left: .9rem; }
 .lec__article { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 1rem; margin: 0 0 1.15rem; align-items: start; }
 .lec__article p { margin: 0; }
 .lec__numero { font-family: var(--donnee); font-size: .72em; padding-top: .28em; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--matiere); white-space: nowrap; }
 .lec__pied { padding: .85rem 1.8rem 1rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
-.lec__source { margin: 0; font-family: var(--donnee); font-size: .72rem; line-height: 1.6; color: var(--encre-doux); }
+.lec__source { margin: 0; font-family: var(--donnee); font-size: .75rem; line-height: 1.6; color: var(--encre-doux); }
 .lec__source a { color: var(--matiere); }
 @media (max-width: 40rem) { .lec__texte { padding: 1.2rem 1rem 1rem; } .lec__pied { padding: .8rem 1rem; } }
 @media print { .lec__reglages { display: none; } }

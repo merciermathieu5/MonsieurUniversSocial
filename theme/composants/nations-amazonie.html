@@ -4,7 +4,7 @@
 html[data-sombre="on"] .nam { --nam-mer: #1B3550; --nam-terre: #262F38; --nam-pays: #333D47; --nam-trait: #5E6A75; --nam-foret: #2C4535; --nam-ti: #D9874F; --nam-ti-trait: #F0A46B; --nam-fleuve: #3E79A8; --nam-halo: #18222D; --nam-eau-nom: #9CC7EC; --nam-point: #F0A46B; --nam-parc: #6CC08A; --nam-route: #C9BBA8; --nam-uru: #E58A55; --nam-voisine: #6B4F3C; }
 .nam .nam__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .nam .nam__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.nam .nam__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.nam .nam__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .nam .nam__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .nam .nam__titre { color: var(--encre); }
 html[data-sombre="on"] .nam .nam__consigne { color: var(--encre-pale); }
@@ -75,7 +75,7 @@ html[data-sombre="on"] .nam.avec-familles .nam__peuple { fill: var(--fs); }
 .nam .nam__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); }
 .nam .nam__bloc { display: none; }
 .nam[data-volet="peuples"] .nam__bloc[data-pour="peuples"], .nam[data-volet="uru"] .nam__bloc[data-pour="uru"] { display: block; }
-.nam .nam__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.nam .nam__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__couches, .nam .nam__onglets { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .nam .nam__couches > li, .nam .nam__onglets > li { margin: 0; padding: 0; }
 .nam .nam__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
@@ -91,7 +91,7 @@ html[data-sombre="on"] .nam .nam__couche[aria-pressed="true"] .nam__couche-case:
 .nam .nam__onglet:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__onglet[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .nam .nam__onglet[aria-pressed="true"] { color: #10171F; background: var(--matiere); border-color: var(--matiere); }
-.nam .nam__cles { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .5rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .74rem; color: var(--encre-doux); }
+.nam .nam__cles { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .5rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .75rem; color: var(--encre-doux); }
 .nam .nam__cles > li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
 .nam .nam__puce { width: .9rem; height: .9rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.15); }
 .nam .nam__puce--rond { border-radius: 50%; background: var(--f); }
@@ -101,16 +101,16 @@ html[data-sombre="on"] .nam .nam__puce--rond { background: var(--fs); }
 .nam .nam__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .nam .nam__vue { padding: 1rem 1.2rem 1rem; }
 .nam .nam__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.nam .nam__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.nam .nam__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .nam .nam__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); background: var(--f); }
 html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 .nam .nam__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
 .nam .nam__chiffres > div { min-width: 0; }
-.nam .nam__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.nam .nam__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .nam .nam__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
-.nam .nam__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.nam .nam__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .nam .nam__liste > li { margin: 0; padding: 0; }
 .nam .nam__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
@@ -118,7 +118,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 .nam .nam__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .nam .nam__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
-.nam .nam__choisir-val { flex: none; font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); }
+.nam .nam__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
 .nam .nam__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
 .nam .nam__retour:hover { background: var(--matiere-voile); }
 .nam .nam__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
@@ -130,7 +130,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 .nam .nam__chrono > li::after { content: ""; position: absolute; left: -.38rem; top: .38rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--surface); border: 2px solid var(--nam-uru); }
 .nam .nam__annee { display: block; font-family: var(--donnee); font-weight: 700; font-size: .78rem; letter-spacing: .04em; color: var(--nam-ti-trait); }
 .nam .nam__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.nam .nam__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.nam .nam__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container nam (min-width: 46rem) {
   .nam .nam__corps { grid-template-columns: minmax(0, 1.6fr) minmax(17rem, 1fr); }
   .nam .nam__visuel { border-right: 1px solid var(--trait); }
@@ -138,7 +138,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 }
 @container nam (max-width: 30rem) {
   .nam .nam__barre, .nam .nam__vue, .nam .nam__source, .nam .nam__volets { padding-left: .8rem; padding-right: .8rem; }
-  .nam .nam__couche, .nam .nam__onglet, .nam .nam__volet { font-size: .74rem; }
+  .nam .nam__couche, .nam .nam__onglet, .nam .nam__volet { font-size: .75rem; }
 }
 .nam.est-plein-ecran, .texte section.nam.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
 .nam.est-plein-ecran > .nam__entete, .nam.est-plein-ecran > .nam__volets { flex: none; }
@@ -202,6 +202,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 </g>
 <path class="nam__traits" d=""/>
 <path class="nam__ti-choisie" d=""/>
+<defs><linearGradient id="nations-amazonie-fg"><stop offset="0" style="stop-color:var(--nam-mer)"/><stop offset="1" style="stop-color:var(--nam-mer);stop-opacity:0"/></linearGradient><linearGradient id="nations-amazonie-fd"><stop offset="0" style="stop-color:var(--nam-mer);stop-opacity:0"/><stop offset="1" style="stop-color:var(--nam-mer)"/></linearGradient><linearGradient id="nations-amazonie-fb" x2="0" y2="1"><stop offset="0" style="stop-color:var(--nam-mer);stop-opacity:0"/><stop offset="1" style="stop-color:var(--nam-mer)"/></linearGradient></defs><g aria-hidden="true" pointer-events="none"><rect x="-62" y="-61" width="112" height="918" fill="url(#nations-amazonie-fg)"/><rect x="950" y="-61" width="112" height="918" fill="url(#nations-amazonie-fd)"/><rect x="-60" y="747" width="1120" height="112" fill="url(#nations-amazonie-fb)"/></g>
 <g class="nam__villes"></g>
 <g class="nam__peuples"></g>
 <circle class="nam__anneau" cx="0" cy="0" r="0"/>
@@ -298,9 +299,9 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
     { id: "waorani", nom: "Waorani", fam: "isolat", pays: "Équateur", pop: "environ 4 800", src: "AFP, 2019",
       txt: ["Les Waorani vivent dans la forêt de l'Équateur, entre les rivières Napo et Curaray. Leur langue, le wao terero, est une langue isolée.", "En 2019, ils ont gagné un procès historique : un tribunal de la province de Pastaza a suspendu la mise aux enchères de près de 180 000 hectares de leur territoire à des compagnies pétrolières, parce qu'ils n'avaient pas été correctement consultés. La dirigeante Nemonte Nenquimo était la plaignante."] },
     { id: "murui", nom: "Murui-Muina", fam: "witoto", pays: "Colombie, Pérou",
-      txt: ["Les Murui-Muina vivent entre les rivières Caquetá et Putumayo, en Colombie et au Pérou. On les a longtemps appelés Uitoto, un nom venu de l'extérieur que beaucoup rejettent aujourd'hui.", "Au début du 20e siècle, pendant le boom du caoutchouc, la compagnie de Julio César Arana a réduit leurs ancêtres en esclavage et décimé leur population. La Chorrera, ancien poste de cette compagnie, se trouve aujourd'hui au cœur de leur territoire."] },
+      txt: ["Les Murui-Muina vivent entre les rivières Caquetá et Putumayo, en Colombie et au Pérou. On les a longtemps appelés Uitoto, un nom venu de l'extérieur que beaucoup rejettent aujourd'hui.", "Au début du 20e siècle, pendant le boom du caoutchouc, la compagnie de Julio César Arana a réduit leurs ancêtres en esclavage et décimé leur population. La Chorrera, ancien poste de cette compagnie, se trouve aujourd'hui au coeur de leur territoire."] },
     { id: "wayapi", nom: "Wayãpi (Wajãpi)", fam: "tupi", pays: "Brésil, Guyane", pop: "environ 1 300 à 1 500 en Guyane", src: "académie de Guyane", terre: "Waiãpi : 607 017 ha (Brésil)",
-      txt: ["Les Wayãpi vivent de part et d'autre de la frontière entre le Brésil et la Guyane. En Guyane, ils habitent surtout les villages de Camopi et de Trois-Sauts, sur l'Oyapock; au Brésil, leur terre se trouve dans l'État de l'Amapá.", "Leur art graphique, le kusiwa, peint sur le corps et sur les objets, a été proclamé chef-d'œuvre du patrimoine oral et immatériel de l'humanité par l'UNESCO en 2003."] }
+      txt: ["Les Wayãpi vivent de part et d'autre de la frontière entre le Brésil et la Guyane. En Guyane, ils habitent surtout les villages de Camopi et de Trois-Sauts, sur l'Oyapock; au Brésil, leur terre se trouve dans l'État de l'Amapá.", "Leur art graphique, le kusiwa, peint sur le corps et sur les objets, a été proclamé chef-d'oeuvre du patrimoine oral et immatériel de l'humanité par l'UNESCO en 2003."] }
   ];
   var ONGLETS = [["territoire", "Le territoire"], ["peuples", "Les peuples"], ["chrono", "La chronologie"], ["gardiens", "Les gardiens"]];
   var CHRONO = [
@@ -472,7 +473,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
     for (var j = 0; j < places.length; j++) { var p = places[j]; if (r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1]) { return false; } }
     return true;
   }
-  function poser(x, y, texte, classe, px, opt) {
+  function poser(x, y, texte, classe, px, opt) { px = Math.max(px, 12);
     opt = opt || {};
     var u = U, lignes = typo(texte).split("\n"), t = px * u, larg = 0;
     lignes.forEach(function (l) { larg = Math.max(larg, l.length * t * (opt.chasse || .56)); });

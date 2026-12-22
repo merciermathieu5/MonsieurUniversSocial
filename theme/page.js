@@ -290,6 +290,7 @@
     }
     if (actif) { bloc.classList.remove("est-ajuste"); } else { window.setTimeout(ajusterInterfaces, 0); }
     if (actif) { corps.dataset.pleinEcran = "on"; } else { delete corps.dataset.pleinEcran; }
+    window.setTimeout(suivrePanneaux, 60);
   }
   function simulerPlein(bloc) {
     pleinSimule = bloc;
@@ -331,6 +332,31 @@
       // Celles qui n'ont pas de disposition propre au plein écran resteraient
       // coupées : elles reprennent leur hauteur naturelle.
       if (bloc.scrollHeight > bloc.clientHeight + 4) bloc.classList.remove("est-ajuste", "est-plein-ecran");
+    });
+    suivrePanneaux();
+  }
+
+  /* Panneaux qui défilent : la classe a-suivre estompe le bas tant qu'il reste
+     du texte à lire. Les panneaux sont trouvés par leur défilement réel. */
+  function marquerSuite(el) {
+    el.classList.toggle("a-suivre", el.scrollHeight - el.clientHeight - el.scrollTop > 12);
+  }
+  function suivrePanneaux() {
+    Array.prototype.forEach.call(document.querySelectorAll(".texte section.est-plein-ecran div, .texte section.est-plein-ecran aside"), function (el) {
+      if (el.dataset.suivi) { marquerSuite(el); return; }
+      if (el.clientHeight < 120 || !/auto|scroll/.test(window.getComputedStyle(el).overflowY)) return;
+      // Un panneau dont le bas porte des boutons fixes reste net.
+      if (Array.prototype.some.call(el.children, function (e) { return window.getComputedStyle(e).position === "sticky" && window.getComputedStyle(e).bottom !== "auto"; })) return;
+      el.dataset.suivi = "on";
+      el.addEventListener("scroll", function () { marquerSuite(el); }, { passive: true });
+      if (window.MutationObserver) {
+        new MutationObserver(function () { window.requestAnimationFrame(function () { marquerSuite(el); }); })
+          .observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "hidden", "aria-expanded"] });
+      }
+      marquerSuite(el);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".a-suivre"), function (el) {
+      if (!el.closest(".est-plein-ecran")) el.classList.remove("a-suivre");
     });
   }
 

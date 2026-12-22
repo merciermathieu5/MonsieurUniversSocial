@@ -248,12 +248,12 @@ viande ou à fournir de la laine ou du cuir pour se vêtir.
 Cette domestication a de nombreux avantages pour les communautés néolithiques du
 Croissant fertile. Tout d'abord, elle a permis aux humains de contrôler leur accès
 à de la nourriture. En effet, les animaux domestiques fournissaient une source
-régulière de viande, de lait et d'œufs aux habitants des villages. Cela a permis
+régulière de viande, de lait et d'oeufs aux habitants des villages. Cela a permis
 aux communautés de se sédentariser et de se concentrer sur des activités comme
 l'agriculture.
 
 De plus, les animaux domestiques étaient utilisés pour le travail. Par exemple,
-les bœufs étaient utilisés pour labourer les champs, tandis que les ânes étaient
+les boeufs étaient utilisés pour labourer les champs, tandis que les ânes étaient
 utilisés pour le transport de marchandises. Cela a permis d'augmenter la
 productivité agricole et de faciliter le commerce avec d'autres communautés.
 

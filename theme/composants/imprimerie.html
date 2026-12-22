@@ -10,7 +10,7 @@ html[data-sombre="on"] .imp { --imp-mer: #13202D; --imp-terre: #2A3440; --imp-co
 .imp [hidden] { display: none !important; }
 .imp .imp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
 .imp .imp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.imp .imp__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 7rem; text-align: right; line-height: 1.35; }
+.imp .imp__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 7rem; text-align: right; line-height: 1.35; }
 /* Avec Réinitialiser et Plein écran, la consigne se replie sur deux lignes plutôt que de pousser un bouton à la ligne. */
 html[data-sombre="on"] .imp .imp__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .imp .imp__titre { color: var(--encre); }
@@ -26,8 +26,8 @@ html[data-sombre="on"] .imp .imp__consigne { color: var(--encre-pale); }
 .imp__fleuves { fill: none; stroke: var(--imp-fleuve); stroke-width: 1.1; stroke-linejoin: round; stroke-linecap: round; }
 .imp__etiq { pointer-events: none; font-family: var(--titre); paint-order: stroke; stroke-linejoin: round; }
 .imp__etiq--ocean, .imp__etiq--mer { font-style: italic; font-weight: 600; font-size: calc(var(--k) * 12px); letter-spacing: .04em; fill: var(--imp-eau); stroke: var(--imp-mer); stroke-width: calc(var(--k) * 3px); }
-.imp__etiq--ocean { font-style: normal; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; font-size: calc(var(--k) * 11.5px); }
-.imp__etiq--region { font-weight: 700; font-size: calc(var(--k) * 10.5px); letter-spacing: .2em; text-transform: uppercase; fill: var(--imp-region); stroke: var(--imp-terre); stroke-width: calc(var(--k) * 3px); opacity: .7; }
+.imp__etiq--ocean { font-style: normal; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; font-size: calc(var(--k) * 12px); }
+.imp__etiq--region { font-weight: 700; font-size: calc(var(--k) * 12px); letter-spacing: .2em; text-transform: uppercase; fill: var(--imp-region); stroke: var(--imp-terre); stroke-width: calc(var(--k) * 3px); opacity: .7; }
 .imp__ville { display: none; cursor: pointer; }
 .imp__ville.est-visible { display: inline; }
 .imp__ville:focus { outline: none; }
@@ -65,7 +65,7 @@ html[data-sombre="on"] .imp__jouer { color: #10171F; }
 .imp__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .imp__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .imp__axe { position: relative; height: 1.2rem; }
-.imp .imp__grad { position: absolute; top: 0; transform: translateX(-50%); padding-top: .42rem; font-family: var(--donnee); font-size: .64rem; line-height: 1; color: var(--encre-pale); white-space: nowrap; }
+.imp .imp__grad { position: absolute; top: 0; transform: translateX(-50%); padding-top: .42rem; font-family: var(--donnee); font-size: .75rem; line-height: 1; color: var(--encre-pale); white-space: nowrap; }
 .imp .imp__grad::before { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: .3rem; background: var(--encre-pale); }
 .imp .imp__grad--mineure { font-size: 0; }
 .imp .imp__grad--mineure::before { height: .2rem; }
@@ -88,24 +88,24 @@ html[data-sombre="on"] .imp .imp__evenement strong { color: var(--encre); }
 html[data-sombre="on"] .imp__onglet[aria-selected="true"] { color: var(--encre); }
 .imp .imp__vue { padding: 1rem 1.2rem .9rem; }
 .imp .imp__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.imp .imp__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.imp .imp__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp .imp__intertitre { margin: 0 0 .55rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
 html[data-sombre="on"] .imp .imp__intertitre { color: var(--encre); }
 .imp .imp__paragraphe { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
 .imp .imp__paragraphe--note { font-size: .88rem; color: var(--encre-doux); }
-.imp .imp__badge { display: inline-block; margin: 0 0 .6rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .74rem; color: var(--imp-sur); background: var(--c); }
+.imp .imp__badge { display: inline-block; margin: 0 0 .6rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: var(--imp-sur); background: var(--c); }
 .imp .imp__infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .5rem 1.2rem; margin: .2rem 0 .8rem; }
-.imp .imp__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.imp .imp__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp .imp__infos dd { font-family: var(--titre); font-weight: 500; font-size: .9rem; line-height: 1.35; }
 .imp .imp__groupe { margin: .9rem 0 0; }
-.imp .imp__groupe-nom { display: flex; align-items: center; gap: .45rem; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.imp .imp__groupe-nom { display: flex; align-items: center; gap: .45rem; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp__puces { display: flex; flex-wrap: wrap; gap: .35rem; }
 .imp__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-left: 4px solid var(--c); border-radius: 100px; min-height: 2rem; padding: .28rem .75rem .28rem .6rem; cursor: pointer; }
 .imp__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .imp__puce.est-futur { border-style: dashed; border-left-style: solid; color: var(--encre-pale); background: transparent; }
 .imp__puce[aria-pressed="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--signal); border-left-color: var(--c); }
 .imp .imp__atoi { margin-top: 1rem; padding: .8rem 1rem .9rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
-.imp .imp__atoi-titre { display: block; margin-bottom: .45rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.imp .imp__atoi-titre { display: block; margin-bottom: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp .imp__question { margin: .55rem 0 0; font-size: .93rem; line-height: 1.5; }
 .imp .imp__question:first-of-type { margin-top: 0; }
 .imp__voir { margin-top: .3rem; padding: 0; border: 0; background: none; font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
@@ -116,7 +116,7 @@ html[data-sombre="on"] .imp__voir { color: var(--encre); }
 .imp .imp__chiffre dt { font-family: var(--donnee); font-weight: 600; font-size: 1.15rem; line-height: 1.2; color: var(--matiere-fonce); }
 html[data-sombre="on"] .imp .imp__chiffre dt { color: var(--encre); }
 .imp .imp__chiffre dd { margin-top: .2rem; font-family: var(--titre); font-size: .84rem; line-height: 1.35; color: var(--encre-doux); }
-.imp .imp__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .68rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.imp .imp__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container imp (min-width: 46rem) {
   .imp__corps { grid-template-columns: minmax(0, 1.3fr) minmax(17rem, 1fr); }
   .imp__visuel { border-right: 1px solid var(--trait); }
@@ -126,7 +126,7 @@ html[data-sombre="on"] .imp .imp__chiffre dt { color: var(--encre); }
 }
 @container imp (max-width: 34rem) {
   .imp .imp__temps, .imp .imp__evenement, .imp .imp__legende, .imp .imp__vue, .imp .imp__onglets, .imp .imp__source { padding-left: .8rem; padding-right: .8rem; }
-  .imp .imp__compteur { font-size: .72rem; padding: .3rem .55rem; }
+  .imp .imp__compteur { font-size: .75rem; padding: .3rem .55rem; }
   .imp__compteur strong { font-size: 1.1rem; }
 }
 .imp.est-plein-ecran { display: grid; grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
@@ -177,7 +177,7 @@ html[data-sombre="on"] .imp .imp__chiffre dt { color: var(--encre); }
 <text class="imp__etiq imp__etiq--mer" x="847.2" y="213.8" text-anchor="middle">Mer Baltique</text>
 <text class="imp__etiq imp__etiq--mer" x="509.5" y="943.3" text-anchor="middle">Mer Méditerranée</text>
 <text class="imp__etiq imp__etiq--mer" x="721.1" y="930.9" text-anchor="middle">Mer Tyrrhénienne</text>
-<text class="imp__etiq imp__etiq--mer" x="842.7" y="781.2" text-anchor="middle">Mer Adriatique</text>
+<text class="imp__etiq imp__etiq--mer" x="878" y="756" text-anchor="middle">Mer Adriatique</text>
 <text class="imp__etiq imp__etiq--region" x="684.4" y="439.8" text-anchor="middle">Saint-Empire</text>
 <text class="imp__etiq imp__etiq--region" x="419.2" y="607.9" text-anchor="middle">France</text>
 <text class="imp__etiq imp__etiq--region" x="371.3" y="352.3" text-anchor="middle">Angleterre</text>
@@ -185,7 +185,7 @@ html[data-sombre="on"] .imp .imp__chiffre dt { color: var(--encre); }
 <text class="imp__etiq imp__etiq--region" x="79.9" y="856.5" text-anchor="middle">Portugal</text>
 <text class="imp__etiq imp__etiq--region" x="911.3" y="394.6" text-anchor="middle">Pologne</text>
 <text class="imp__etiq imp__etiq--region" x="950.8" y="616.6" text-anchor="middle">Hongrie</text>
-<text class="imp__etiq imp__etiq--region" x="774.5" y="789.5" text-anchor="middle">Italie</text>
+<text class="imp__etiq imp__etiq--region" x="752" y="806" text-anchor="middle">Italie</text>
         </g>
         <g class="imp__villes"></g>
         <g class="imp__noms" aria-hidden="true"></g>

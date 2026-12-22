@@ -5,7 +5,7 @@ html[data-sombre="on"] .ant { --ant-mer: #14273A; --ant-terre: #2A333C; --ant-co
 .ant { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: ant / inline-size; }
 .ant .ant__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .ant .ant__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.ant .ant__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.ant .ant__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .ant .ant__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .ant .ant__titre { color: var(--encre); }
 html[data-sombre="on"] .ant .ant__consigne { color: var(--encre-pale); }
@@ -25,7 +25,7 @@ html[data-sombre="on"] .ant .ant__consigne { color: var(--encre-pale); }
 .ant .ant__replier { position: absolute; top: .55rem; right: .55rem; z-index: 2; }
 .ant:not(.est-plein-ecran) .ant__replier { display: none; }
 .ant .ant__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); }
-.ant .ant__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.ant .ant__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .ant ul > li::before, .ant ol > li::before { content: none; display: none; }
 .ant ul > li::marker, .ant ol > li::marker { content: none; }
 .ant .ant__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
@@ -44,15 +44,15 @@ html[data-sombre="on"] .ant .ant__couche--radio[aria-pressed="true"] .ant__couch
 .ant .ant__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .ant .ant__vue { padding: 1rem 1.2rem 1rem; }
 .ant .ant__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.ant .ant__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.ant .ant__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .ant .ant__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .ant .ant__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
 .ant .ant__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
 .ant .ant__chiffres > div { min-width: 0; }
-.ant .ant__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.ant .ant__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .ant .ant__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .ant .ant__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
-.ant .ant__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.ant .ant__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .ant .ant__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .ant .ant__liste > li { margin: 0; padding: 0; }
 .ant .ant__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
@@ -60,7 +60,7 @@ html[data-sombre="on"] .ant .ant__couche--radio[aria-pressed="true"] .ant__couch
 .ant .ant__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .ant .ant__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .ant .ant__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
-.ant .ant__choisir-val { flex: none; font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
+.ant .ant__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .ant .ant__toutes { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
 .ant .ant__toutes > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
 .ant .ant__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
@@ -75,7 +75,7 @@ html[data-sombre="on"] .ant .ant__couche--radio[aria-pressed="true"] .ant__couch
 .ant .ant__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 .ant .ant__note { margin: 0 0 .85rem; font-size: .86rem; line-height: 1.5; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .ant .ant__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.ant .ant__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.ant .ant__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container ant (min-width: 46rem) {
   .ant .ant__corps { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
   .ant .ant__visuel { border-right: 1px solid var(--trait); }
@@ -83,7 +83,7 @@ html[data-sombre="on"] .ant .ant__couche--radio[aria-pressed="true"] .ant__couch
 }
 @container ant (max-width: 30rem) {
   .ant .ant__barre, .ant .ant__vue, .ant .ant__source { padding-left: .8rem; padding-right: .8rem; }
-  .ant .ant__couche { font-size: .74rem; padding: .26rem .65rem .26rem .4rem; }
+  .ant .ant__couche { font-size: .75rem; padding: .26rem .65rem .26rem .4rem; }
 }
 .ant.est-plein-ecran, .texte section.ant.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
 .ant.est-plein-ecran > .ant__entete { flex: none; }
@@ -134,7 +134,7 @@ html[data-sombre="on"] .ant .ant__couche--radio[aria-pressed="true"] .ant__couch
 .ant__encart-fond { fill: var(--ant-mer); stroke: var(--trait); stroke-width: 1px; }
 .ant__encart-terre { fill: var(--ant-encart-terre); }
 .ant__encart-cadre { fill: none; stroke: var(--signal); stroke-width: 1.4px; }
-.ant__encart text { font-family: var(--titre); font-size: 8px; fill: var(--encre-pale); font-style: italic; }
+.ant__encart text { font-family: var(--titre); font-size: 12px; fill: var(--encre-pale); font-style: italic; }
 .ant__etiquette--lieu { font-weight: 700; fill: var(--encre); }
 .ant__etiquette--choisi { font-weight: 700; fill: var(--encre); }
 .ant__etiquette--riv { font-style: italic; fill: var(--ant-riv); }
@@ -150,7 +150,7 @@ html[data-sombre="on"] .ant__etiquette--eau { fill: #8FB8DA; }
 .ant .ant__theme[aria-pressed="true"] { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .ant .ant__theme[aria-pressed="true"] { background: var(--matiere-voile); color: var(--encre); border-color: var(--matiere); }
 .ant .ant__frise, .ant .ant__densite { display: block; width: 100%; max-width: 30rem; height: auto; margin: .2rem 0 .9rem; }
-.ant__frise text, .ant__densite text { font-family: var(--donnee); font-size: 10px; fill: var(--encre-doux); }
+.ant__frise text, .ant__densite text { font-family: var(--donnee); font-size: 12px; fill: var(--encre-doux); }
 .ant__frise .ant__f-barre { fill: var(--ant-fossile); opacity: .3; }
 .ant__frise .ant__f-ext { fill: var(--signal); }
 .ant__frise .ant__f-axe { stroke: var(--encre-pale); stroke-width: 1px; }
@@ -169,6 +169,7 @@ html[data-sombre="on"] .ant .ant__theme[aria-pressed="true"] { background: var(-
 .ant.est-plein-ecran .ant__vue > .ant__chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ant.est-plein-ecran .ant__vue > .ant__liste { display: flex; }
 .ant.est-plein-ecran .ant__vue { padding: 1rem 1.2rem; }
+@media (max-width: 40rem) { .ant__encart { display: none; } }
 </style>
 <div class="ant__entete">
 <p class="ant__titre" role="heading" aria-level="3">Anticosti&nbsp;: des fossiles et des cerfs</p>
@@ -377,7 +378,7 @@ html[data-sombre="on"] .ant .ant__theme[aria-pressed="true"] { background: var(-
         places.push([a.x, a.y, b2.x, b2.y]);
       });
       function reserver(r) { places.push(r); }
-      function poser(x, y, texte, classe, px, opt) {
+      function poser(x, y, texte, classe, px, opt) { px = Math.max(px, 12);
         opt = opt || {};
         var lignes = typo(texte).split("\n"), t = px * u, larg = 0, ancre = opt.ancre || "middle";
         lignes.forEach(function (l) { larg = Math.max(larg, l.length * t * (opt.chasse || .56)); });
@@ -455,7 +456,7 @@ html[data-sombre="on"] .ant .ant__theme[aria-pressed="true"] { background: var(-
     { id: "baie-tour", n: "Baie de la Tour", theme: "fossiles", txt: "Une plage de galets sur la côte nord de l'île. Le long du littoral, des milliers de surfaces de roche laissent voir les animaux à coquille de l'ancienne mer tropicale.", sur: "Littoral" },
     { id: "jupiter-mer", n: "Embouchure de la rivière Jupiter", theme: "fossiles", txt: "Le bien inscrit à l'UNESCO comprend le lit majeur des deux grandes rivières de l'île, la Jupiter et la Vauréal, en plus du littoral.", sur: "Bien du patrimoine mondial" },
     { id: "kalimazoo", n: "Chute Kalimazoo", theme: "fossiles", txt: "Une chute accessible par un sentier, près de la côte nord. Comme la Vauréal, elle coule sur les couches de roche calcaire de l'île.", sur: "Côte nord" },
-    { id: "port-menier", n: "Port-Menier", theme: "les deux", txt: "Le seul village de l'île, au bord de la baie Ellis. Il porte le nom d'Henri Menier, le chocolatier français qui a acheté l'île en 1895 pour en faire un domaine de chasse privé. Les cerfs y sont faciles à voir, même au cœur du village.", sur: "Municipalité de L'Île-d'Anticosti" },
+    { id: "port-menier", n: "Port-Menier", theme: "les deux", txt: "Le seul village de l'île, au bord de la baie Ellis. Il porte le nom d'Henri Menier, le chocolatier français qui a acheté l'île en 1895 pour en faire un domaine de chasse privé. Les cerfs y sont faciles à voir, même au coeur du village.", sur: "Municipalité de L'Île-d'Anticosti" },
     { id: "lacher", n: "Le lâcher des cerfs", theme: "cerfs", txt: "Vers la fin du 19e siècle, Menier fait lâcher environ 220 cerfs de Virginie dans l'ouest de l'île. L'espèce n'y vivait pas. Sans prédateur, elle se multiplie et finit par occuper toute l'île.", sur: "Ouest de l'île" },
     { id: "pointe-heath", n: "Pointe Heath", theme: "cerfs", txt: "La réserve écologique de la Pointe-Heath protège la pointe est de l'île. Même dans les aires protégées, la forêt porte la trace du broutage des cerfs, qui a modifié l'écosystème de toute l'île.", sur: "Réserve écologique" }
   ];

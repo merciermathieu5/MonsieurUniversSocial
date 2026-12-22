@@ -428,7 +428,7 @@ permettent à Adolf Hitler de diffuser ses idées après la guerre.
 Après avoir tenté de prendre le pouvoir par un coup d'État en 1923, Hitler
 rédige en prison le livre qui servira de base à son programme politique.
 Dix ans plus tard, alors que l'Allemagne subit les contrecoups de la Grande
-Dépression, il est élu après plusieurs tentatives infructueuses.
+Dépression, il est nommé chancelier le 30 janvier 1933.
 
 Source : Grenier, J. et collaborateurs, 2020
 {: .source-texte }

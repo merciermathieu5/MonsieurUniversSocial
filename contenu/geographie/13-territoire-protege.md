@@ -345,7 +345,7 @@ Le déséquilibre ne vient pas seulement des touristes. La colonisation encourag
 par l'Équateur, les bateaux et les activités humaines ont introduit des espèces
 qui n'étaient pas là : des chèvres qui épuisent la végétation dont vivent les
 espèces sauvages, des chiens errants qui ont décimé des groupes d'iguanes, des
-rats qui mangent les œufs. Le braconnage se poursuit, et les navires polluent
+rats qui mangent les oeufs. Le braconnage se poursuit, et les navires polluent
 l'eau.
 
 Source : Alloprof

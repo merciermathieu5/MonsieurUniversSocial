@@ -443,7 +443,7 @@ forme d'un hébergement ou d'une pension mensuelle.
 
 ![Laurent le Magnifique, par Giorgio Vasari](../medias/07-vision-de-lhomme/laurent-magnifique.jpg)
 
-![François 1er, par Jean Clouet](../medias/07-vision-de-lhomme/francois-1er.jpg)
+![François Ier, par Jean Clouet](../medias/07-vision-de-lhomme/francois-1er.jpg)
 
 ![La cour du Cheval Blanc, à Fontainebleau](../medias/07-vision-de-lhomme/fontainebleau.jpg)
 
@@ -458,7 +458,7 @@ Dirigeant de la cité de Florence, où il régnait sans partage, il était poèt
 lui-même et réunissait autour de lui savants et artistes, ce qui a fait de
 Florence le grand foyer de la Renaissance italienne.
 
-**François 1er, en France.** François 1er contribue à la diffusion de la
+**François Ier, en France.** François Ier contribue à la diffusion de la
 Renaissance italienne en France : de nombreux artistes italiens sont au
 service du souverain, dont Benvenuto Cellini et Léonard de Vinci, qui
 demeure au Clos Lucé près d'Amboise de 1516 à 1519. C'est sous son règne que
@@ -473,7 +473,7 @@ française et donne son nom à l'école de Fontainebleau.
 1. Nomme deux techniques nouvelles des artistes de la Renaissance.
 2. Choisis un des quatre chefs-d'oeuvre présentés et explique ce qui le rend remarquable.
 3. Qu'est-ce qu'un mécène et que fait-il pour les artistes?
-4. Nomme deux artistes soutenus par Laurent le Magnifique et deux artistes venus travailler pour François 1er.
+4. Nomme deux artistes soutenus par Laurent le Magnifique et deux artistes venus travailler pour François Ier.
 :::
 
 ## L'architecture à la Renaissance

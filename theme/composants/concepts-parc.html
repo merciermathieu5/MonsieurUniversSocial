@@ -3,7 +3,7 @@
 .cp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .cp .cp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cp .cp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.cp__tout { font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 100px; padding: .35rem .8rem; cursor: pointer; }
+.cp__tout { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 100px; padding: .35rem .8rem; cursor: pointer; }
 .cp__tout:hover { background: rgba(255,255,255,.3); }
 .cp__grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 1rem; padding: 1.2rem; }
 .cp__carte { display: grid; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 900px; font: inherit; color: inherit; text-align: left; }
@@ -13,12 +13,12 @@
 .cp__face { grid-area: 1 / 1; display: flex; flex-direction: column; border-radius: 10px; padding: .95rem 1.1rem 1rem; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .cp__face--avant { background: var(--matiere-voile); border-top: 3px solid var(--matiere); justify-content: space-between; }
 .cp__face--arriere { background: var(--matiere-fonce); color: #fff; transform: rotateY(180deg); justify-content: center; }
-.cp__numero { display: block; font-family: var(--donnee); font-size: .7rem; letter-spacing: .1em; color: var(--encre-pale); }
+.cp__numero { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; color: var(--encre-pale); }
 .cp__concept { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; letter-spacing: -.01em; color: var(--matiere-fonce); margin: .35rem 0 .6rem; }
-.cp__indice { font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.cp__indice { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .cp__indice::after { content: " \21BB"; }
 .cp__definition { display: block; font-size: .98rem; line-height: 1.5; }
-.cp__rappel { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: .45rem; }
+.cp__rappel { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: .45rem; }
 html[data-sombre="on"] .cp .cp__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .cp .cp__titre, html[data-sombre="on"] .cp__tout { color: var(--encre); }
 html[data-sombre="on"] .cp__concept { color: var(--encre); }

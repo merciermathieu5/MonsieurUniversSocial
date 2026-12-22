@@ -4,12 +4,12 @@
 html[data-sombre="on"] .tds { --tds-espagne: #F08A8E; --tds-portugal: #74C98A; --tds-autre: #B9A8F0; --tds-neutre: #8B98A3; --tds-ok: #8FB4DC; --tds-hors: #F2A06B; --tds-mer: #13202D; --tds-terre: #313E4C; --tds-cote: #56708D; --tds-halo: #18222D; --tds-zone-espagne: #35232A; --tds-zone-portugal: #1B3129; --tds-langue-espagnol: #6A3236; --tds-langue-portugais: #2E5A39; --tds-langue-autre: #403A60; --tds-france: #8DB0EE; --tds-angleterre: #E5BC5C; --tds-possession-espagne: #6A3236; --tds-possession-portugal: #2E5A39; --tds-possession-france: #2B4672; --tds-possession-angleterre: #5F4C1C; --tds-possession-autres: #4E5965; }
 .tds .tds__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .tds .tds__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.tds .tds__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.tds .tds__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .tds .tds__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .tds .tds__titre { color: var(--encre); }
 html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 .tds__carte { position: relative; background: var(--tds-mer); border-bottom: 1px solid var(--trait); container: carte / inline-size; }
-.tds__svg { --k: 1; display: block; width: 100%; height: auto; max-height: 80vh; }
+.tds__svg { --k: 1; display: block; width: 100%; height: auto; max-height: 80vh; max-height: min(80vh, calc(var(--cadre, 100vh) - 19rem)); }
 .tds__mer { fill: var(--tds-mer); }
 .tds__zone--espagne { fill: var(--tds-zone-espagne); }
 .tds__zone--portugal { fill: var(--tds-zone-portugal); }
@@ -43,7 +43,7 @@ html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 .tds__ligne { stroke: var(--encre); stroke-width: 2.4px; vector-effect: non-scaling-stroke; }
 .tds__ligne--1493 { stroke: var(--encre-doux); stroke-width: 2px; stroke-dasharray: 8 6; }
 .tds__ligne--abolie { stroke: var(--encre-pale); stroke-width: 2px; stroke-dasharray: 3 6; }
-.tds__libelle { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 10.5px); letter-spacing: .14em; text-transform: uppercase; fill: var(--encre); paint-order: stroke; stroke: var(--tds-halo); stroke-width: calc(var(--k) * 3px); stroke-linejoin: round; }
+.tds__libelle { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 12px); letter-spacing: .14em; text-transform: uppercase; fill: var(--encre); paint-order: stroke; stroke: var(--tds-halo); stroke-width: calc(var(--k) * 3px); stroke-linejoin: round; }
 .tds__libelle--1493 { fill: var(--encre-doux); }
 .tds__zone-nom { font-family: var(--titre); font-weight: 700; font-size: calc(var(--k) * 13px); letter-spacing: .2em; text-transform: uppercase; }
 .tds__zone-nom--espagne { fill: var(--tds-espagne); }
@@ -82,14 +82,14 @@ html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 .tds__mode { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
 .tds__mode:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tds__mode[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
-.tds .tds__union { position: absolute; bottom: .65rem; right: .65rem; z-index: 1; max-width: 15rem; margin: 0; padding: .4rem .75rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-left: 3px solid var(--signal); border-radius: var(--rayon); }
+.tds .tds__union { position: absolute; bottom: .65rem; right: .65rem; z-index: 1; max-width: 15rem; margin: 0; padding: .4rem .75rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-left: 3px solid var(--signal); border-radius: var(--rayon); }
 .tds .tds__union[hidden] { display: none; }
 .tds .tds__vue-entiere { position: absolute; top: .65rem; right: .65rem; z-index: 2; display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .tds .tds__vue-entiere:hover { background: var(--matiere-voile); }
 .tds .tds__vue-entiere:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .tds .tds__vue-entiere[hidden] { display: none; }
 .tds .tds__vue-entiere svg { width: .8rem; height: .8rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.tds .tds__aide-zoom { display: none; position: absolute; bottom: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .25rem .6rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .02em; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); pointer-events: none; }
+.tds .tds__aide-zoom { display: none; position: absolute; bottom: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .25rem .6rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .02em; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); pointer-events: none; }
 .tds.est-plein-ecran .tds__aide-zoom { display: block; }
 .tds.est-plein-ecran.est-zoome .tds__svg { cursor: grab; }
 .tds.est-plein-ecran.est-glisse .tds__svg { cursor: grabbing; }
@@ -119,7 +119,7 @@ html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-press
 .tds__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .tds__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .tds__axe { position: relative; height: 1.2rem; }
-.tds .tds__grad { position: absolute; top: 0; transform: translateX(-50%); padding-top: .42rem; font-family: var(--donnee); font-size: .64rem; line-height: 1; letter-spacing: .02em; color: var(--encre-pale); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tds .tds__grad { position: absolute; top: 0; transform: translateX(-50%); padding-top: .42rem; font-family: var(--donnee); font-size: .75rem; line-height: 1; letter-spacing: .02em; color: var(--encre-pale); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .tds .tds__grad::before { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: .3rem; background: var(--encre-pale); }
 .tds .tds__grad--majeure { font-weight: 500; color: var(--encre-doux); }
 .tds .tds__grad--mineure::before { height: .2rem; }
@@ -142,8 +142,8 @@ html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-press
 .tds .tds__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
 .tds .tds__pilote { display: flex; align-items: center; justify-content: space-between; gap: .4rem; padding: .65rem 1rem .8rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
 .tds .tds__pilote .tds__bouton { flex: none; }
-.tds .tds__pilote-etat { min-width: 0; overflow: hidden; text-overflow: ellipsis; margin: 0; font-family: var(--donnee); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.tds .tds__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.tds .tds__pilote-etat { min-width: 0; overflow: hidden; text-overflow: ellipsis; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tds .tds__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .tds .tds__intertitre { margin: 0 0 .55rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .tds .tds__paragraphe { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
 .tds .tds__paragraphe--note { font-size: .88rem; color: var(--encre-doux); }
@@ -152,7 +152,7 @@ html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-press
 .tds__bouton:disabled { opacity: .45; cursor: default; }
 .tds__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .tds__bouton:hover:not(:disabled), html[data-sombre="on"] .tds__bouton--plein { color: #10171F; }
-.tds .tds__badge { display: inline-block; margin: 0 0 .65rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .74rem; color: #fff; background: var(--tds-neutre); }
+.tds .tds__badge { display: inline-block; margin: 0 0 .65rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; background: var(--tds-neutre); }
 .tds .tds__badge[data-couleur="espagne"] { background: var(--tds-espagne); }
 .tds .tds__badge[data-couleur="portugal"] { background: var(--tds-portugal); }
 .tds .tds__badge[data-couleur="autre"] { background: var(--tds-autre); }
@@ -162,7 +162,7 @@ html[data-sombre="on"] .tds__bouton:hover:not(:disabled), html[data-sombre="on"]
 html[data-sombre="on"] .tds .tds__badge { color: #10171F; }
 html[data-sombre="on"] .tds .tds__badge[data-couleur="autochtones"] { color: var(--encre); }
 .tds .tds__infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem 1.2rem; margin: 0 0 .75rem; }
-.tds .tds__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.tds .tds__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .tds .tds__infos dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .88rem; line-height: 1.35; }
 .tds .tds__verdict { margin: 0 0 .75rem; padding: .55rem .8rem; border-left: 3px solid var(--tds-neutre); border-radius: 0 var(--rayon) var(--rayon) 0; background: var(--surface-2); font-family: var(--titre); font-size: .86rem; line-height: 1.45; }
 .tds .tds__verdict[data-verdict="ok"] { border-left-color: var(--tds-ok); }
@@ -171,13 +171,13 @@ html[data-sombre="on"] .tds .tds__badge[data-couleur="autochtones"] { color: var
 .tds .tds__liste { border-top: 1px solid var(--trait); }
 .tds .tds__liste > summary { padding: .75rem 1.2rem; cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
 .tds .tds__groupes { display: grid; gap: .7rem; padding: 0 1.2rem 1.1rem; }
-.tds .tds__groupe-nom { display: block; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.tds .tds__groupe-nom { display: block; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .tds__puces { display: flex; flex-wrap: wrap; gap: .35rem; }
 .tds__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
 .tds__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tds__puce[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .tds__puce[aria-pressed="true"] { color: #10171F; }
-.tds .tds__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.tds .tds__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 /* « Étape 10 / 10 » ne tient plus à côté de Recommencer : on le retire (le récit l'indique déjà). */
 .tds__voyage-halo { fill: none; stroke: var(--tds-halo); stroke-width: 5px; stroke-linecap: round; stroke-linejoin: round; opacity: .55; vector-effect: non-scaling-stroke; }
 .tds__voyage-trait { fill: none; stroke: var(--tds-neutre); stroke-width: 2px; stroke-dasharray: 7 5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
@@ -214,21 +214,21 @@ html[data-sombre="on"] .tds__puce[aria-pressed="true"] { color: #10171F; }
   .tds__lecture-interieur { position: absolute; inset: 0; }
   .tds .tds__vue { flex: 1; min-height: 0; overflow-y: auto; }
   .tds__svg { max-height: none; }
-  .tds__mode { font-size: .74rem; padding: .25rem .7rem; }
-  .tds .tds__legende, .tds .tds__cles { font-size: .74rem; gap: .3rem .9rem; }
+  .tds__mode { font-size: .75rem; padding: .25rem .7rem; }
+  .tds .tds__legende, .tds .tds__cles { font-size: .75rem; gap: .3rem .9rem; }
 }
 @container carte (max-width: 39rem) {
   .tds .tds__modes { padding: .6rem; }
-  .tds__mode { font-size: .72rem; padding: .25rem .65rem; }
+  .tds__mode { font-size: .75rem; padding: .25rem .65rem; }
 }
 @media (max-width: 40rem) {
   .tds .tds__modes { padding: .6rem; }
-  .tds__mode { font-size: .72rem; padding: .25rem .65rem; }
+  .tds__mode { font-size: .75rem; padding: .25rem .65rem; }
   .tds .tds__union { position: static; max-width: none; margin: 0; border-width: 0 0 1px 3px; border-radius: 0; }
   .tds .tds__temps, .tds .tds__evenement, .tds .tds__legende { padding-left: .8rem; padding-right: .8rem; }
   .tds .tds__vue, .tds .tds__pilote, .tds .tds__onglets { padding-left: .8rem; padding-right: .8rem; }
-  .tds .tds__nom { font-size: calc(var(--k) * 11px); }
-  .tds .tds__zone-nom { font-size: calc(var(--k) * 10px); }
+  .tds .tds__nom { font-size: calc(var(--k) * 12px); }
+  .tds .tds__zone-nom { font-size: calc(var(--k) * 12px); }
   .tds .tds__grad--mineure { display: none; }
 }
 @media print {
@@ -446,7 +446,7 @@ html[data-sombre="on"] .tds__puce[aria-pressed="true"] { color: #10171F; }
       texte: ["Fondée vers 1462 sur l'île de Santiago, c'est la première ville coloniale européenne bâtie sous les tropiques. Elle devient une plaque tournante de la traite des esclaves.", "C'est à partir des îles du Cap-Vert qu'on mesure les 370 lieues du traité."] },
     { id: "mina", nom: "São Jorge da Mina", pays: "Ghana", groupe: "afrique", type: "comptoir", lon: -1.35, lat: 5.08, cote: "g", quand: "1482", periodes: [[1482, "portugal"], [1637, "provinces-unies"]],
       texte: ["Bâti en 1482, ce fort contrôle le commerce de l'or de la Côte de l'Or, puis devient un grand centre de la traite. C'est le plus ancien bâtiment européen encore debout en Afrique subsaharienne.", "Les Néerlandais s'en emparent en 1637."] },
-    { id: "sao-tome", nom: "São Tomé", pays: "Sao Tomé-et-Principe", groupe: "afrique", type: "colonie", lon: 6.73, lat: 0.34, cote: "b", quand: "1493", periodes: [[1493, "portugal"]],
+    { id: "sao-tome", nom: "São Tomé", pays: "São Tomé-et-Príncipe", groupe: "afrique", type: "colonie", lon: 6.73, lat: 0.34, cote: "b", quand: "1493", periodes: [[1493, "portugal"]],
       texte: ["Colonisée à partir de 1493, l'île se couvre de plantations de canne à sucre où travaillent des esclaves. Au milieu du 16e siècle, c'est le premier producteur de sucre d'Afrique et un relais de la traite."] },
     { id: "luanda", nom: "Luanda", pays: "Angola", groupe: "afrique", type: "colonie", lon: 13.23, lat: -8.84, cote: "g", quand: "1576", periodes: [[1576, "portugal"], [1641, "provinces-unies"], [1648, "portugal"]],
       texte: ["Fondée en 1576 par Paulo Dias de Novais, Luanda devient le grand port de la traite vers le Brésil. Les Néerlandais l'occupent de 1641 à 1648, jusqu'à ce qu'une flotte venue du Brésil la reprenne."] },

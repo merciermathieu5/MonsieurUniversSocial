@@ -3,11 +3,11 @@
 .av { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .av .av__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .av .av__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.av .av__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.av .av__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .av .av__corps { padding: 1rem 1.2rem 1.2rem; }
 .av .av__echelle, .av .av__ligne { display: grid; grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr); gap: .4rem 1.2rem; align-items: center; }
 .av .av__echelle { margin-bottom: .3rem; }
-.av .av__poles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); font-family: var(--donnee); font-size: .64rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-doux); line-height: 1.3; }
+.av .av__poles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-doux); line-height: 1.3; }
 .av .av__poles span { text-align: center; }
 .av .av__poles span:first-child { text-align: left; }
 .av .av__poles span:last-child { text-align: right; }
@@ -24,9 +24,9 @@
 .av .av__cran.est-repere::after { content: ""; position: absolute; inset: -7px; border: 2px dashed var(--matiere-fonce); border-radius: 50%; }
 .av .av__lecture { grid-column: 2; margin: .5rem 0 0; padding: .6rem .85rem; border-left: 3px solid var(--matiere); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .9rem; line-height: 1.55; color: var(--encre); }
 .av .av__lecture[hidden] { display: none; }
-.av .av__ecart { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-doux); margin-bottom: .2rem; }
+.av .av__ecart { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-doux); margin-bottom: .2rem; }
 .av .av__barre { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--trait); }
-.av .av__progres { margin: 0; font-family: var(--donnee); font-size: .72rem; color: var(--encre-doux); }
+.av .av__progres { margin: 0; font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
 .av .av__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; line-height: 1.25; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .av .av__bouton:hover:not(:disabled) { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .av .av__bouton--plein { color: #fff; background: var(--matiere); border-color: var(--matiere); }
@@ -93,7 +93,7 @@ html[data-sombre="on"] .av .av__bilan strong { color: var(--encre); }
     { nom: "La certification FSC", repere: 4,
       lecture: "On coupe bel et bien des arbres pour les vendre, mais en suivant des règles de gestion responsable." },
     { nom: "Le moratoire du soja", repere: 4,
-      lecture: "Le soja continue de s'étendre, mais seulement sur des terres déjà déboisées. L'accord limite les dégâts sans freiner la production." },
+      lecture: "De 2006 à 2025, le soja s'étend surtout sur des terres déjà déboisées. L'accord limitait les dégâts sans freiner la production. Au début de 2026, la plupart des entreprises l'ont abandonné." },
     { nom: "La pêche gérée du pirarucu", repere: 3,
       lecture: "On prélève une ressource, mais seulement la part qu'elle peut renouveler, à partir de comptages faits chaque année." },
     { nom: "Le fonds TFFF", repere: 2,

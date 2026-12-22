@@ -175,7 +175,7 @@ enfants et les esclaves, puis vérifie ce que tu retiens avec le quiz.
 
 ::: questions
 1. Nomme les grands groupes de la société romaine, du plus puissant au plus démuni.
-2. Quels sont les deux groupes qui possèdent le statut de citoyen romain?
+2. Quels sont les deux grands groupes de citoyens romains dès la naissance?
 3. Quelle est la différence entre un pérégrin et un affranchi?
 4. Nomme les trois voies qui permettent d'obtenir la citoyenneté romaine.
 :::

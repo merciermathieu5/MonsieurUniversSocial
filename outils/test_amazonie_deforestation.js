@@ -147,9 +147,9 @@ console.log("TIMELAPSE");
   clic(bouton); tic(); tic();
   verifier("rejouer repart de 1988", racine.getAttribute("data-annee") === "1990");
   clic(un(".amz__pas--plus"));
-  verifier("toucher au curseur arrête le timelapse", !tic && /Timelapse/.test(bouton.textContent) && racine.getAttribute("data-annee") === "1991");
+  verifier("toucher au curseur arrête le timelapse", !tic && /Accéléré/.test(bouton.textContent) && racine.getAttribute("data-annee") === "1991");
   clic(bouton); clic(bouton);
-  verifier("le bouton met en pause", !tic && /Timelapse/.test(bouton.textContent));
+  verifier("le bouton met en pause", !tic && /Accéléré/.test(bouton.textContent));
   window.setInterval = vraiIntervalle; window.clearInterval = vraiArret;
 }
 

@@ -1,16 +1,16 @@
-<section class="fnc" id="fonctions-ecriture" aria-roledescription="carrousel" aria-label="Les fonctions de l'écriture dans la société mésopotamienne">
+<section class="fnc" id="fonctions-ecriture" aria-roledescription="carrousel" aria-label="Les fonctions de l'écriture en Mésopotamie et chez ses voisins">
 <style>
 .fnc { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .fnc .fnc__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .fnc .fnc__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
-.fnc__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.fnc__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .fnc__piste { position: relative; }
 .fnc__fiche { display: none; padding: 1.4rem 1.6rem 1.2rem; }
 .fnc__fiche.est-visible { display: block; }
 .fnc__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 3px solid var(--matiere); padding-bottom: .7rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .fnc__objet { margin: 0; font-family: var(--titre); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
-.fnc__wiki { font-family: var(--titre); font-weight: 600; font-size: .74rem; text-decoration: none; color: var(--matiere-fonce); background: var(--matiere-voile); padding: .28rem .75rem; border-radius: 100px; white-space: nowrap; }
+.fnc__wiki { font-family: var(--titre); font-weight: 600; font-size: .75rem; text-decoration: none; color: var(--matiere-fonce); background: var(--matiere-voile); padding: .28rem .75rem; border-radius: 100px; white-space: nowrap; }
 .fnc__wiki:hover { background: var(--matiere); color: #fff; }
 .fnc__contenu { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 1.3rem; align-items: start; }
 .fnc__figure { margin: 0; grid-column: 2; grid-row: 1 / span 4; }
@@ -19,7 +19,7 @@ html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
 .fnc__figure.est-absente { display: none; }
 @media (max-width: 52rem) { .fnc__contenu { grid-template-columns: 1fr; } .fnc__figure { grid-column: 1; grid-row: auto; max-width: 17rem; } }
 .fnc__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: .8rem 1.4rem; margin-bottom: 1.1rem; }
-.fnc__grille dt { font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
+.fnc__grille dt { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
 .fnc__grille dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .92rem; line-height: 1.35; }
 .fnc__description { margin: 0 0 1.1rem; padding: .8rem 1.1rem; background: var(--surface-2); border-left: 3px solid var(--matiere); font-style: italic; font-size: .98rem; line-height: 1.6; border-radius: 0 var(--rayon) var(--rayon) 0; }
 .fnc__reveler { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--titre); font-weight: 600; font-size: .92rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 100px; padding: .6rem 1.25rem; cursor: pointer; transition: transform .15s, box-shadow .15s; }
@@ -27,21 +27,21 @@ html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
 .fnc__reveler[aria-expanded="true"] { display: none; }
 .fnc__reponse { display: none; margin: 0; padding: 1rem 1.2rem; background: var(--matiere-fonce); color: #fff; border-radius: var(--rayon); font-size: .98rem; line-height: 1.65; }
 .fnc__reponse.est-visible { display: block; }
-.fnc__etiquette { display: inline-block; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; background: var(--signal); color: #1A2530; padding: .18rem .6rem; border-radius: 100px; margin-bottom: .55rem; }
+.fnc__etiquette { display: inline-block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; background: var(--signal); color: #1A2530; padding: .18rem .6rem; border-radius: 100px; margin-bottom: .55rem; }
 .fnc__nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.4rem; border-top: 1px solid var(--trait); background: var(--surface-2); flex-wrap: wrap; }
 .fnc__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
 .fnc__bouton:hover { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .fnc__points { display: flex; gap: .55rem; align-items: center; }
 .fnc__point { width: .8rem; height: .8rem; padding: 0; border-radius: 50%; border: 0; background: var(--trait); cursor: pointer; transition: transform .15s, background .15s; }
 .fnc__point.est-actif { background: var(--matiere); transform: scale(1.35); }
-.fnc__compteur { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); min-width: 3.2rem; text-align: right; }
+.fnc__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); min-width: 3.2rem; text-align: right; }
 html[data-sombre="on"] .fnc__reveler, html[data-sombre="on"] .fnc__reponse, html[data-sombre="on"] .fnc__entete { background: var(--matiere-voile); color: var(--encre); }
 html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
 @media (max-width: 40rem) { .fnc__fiche { padding: 1.1rem 1rem 1rem; } .fnc__nav { padding: .75rem 1rem; } }
 @media print { .fnc__fiche { display: block; page-break-inside: avoid; } .fnc__reponse { display: block; background: none; color: inherit; border: 1px solid #999; } .fnc__reveler, .fnc__nav { display: none; } }
 </style>
 <header class="fnc__entete">
-<p class="fnc__titre" role="heading" aria-level="3">Les fonctions de l'écriture dans la société mésopotamienne</p>
+<p class="fnc__titre" role="heading" aria-level="3">Les fonctions de l'écriture en Mésopotamie et chez ses voisins</p>
 <p class="fnc__consigne">Observe chaque document, devine sa fonction, puis vérifie</p>
 </header>
 <div class="fnc__medias" hidden>
@@ -116,7 +116,7 @@ html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
       infos: [["Type", "Stèle de victoire"], ["Datation", "Vers 840 av. J.-C."],
               ["Matériau", "Basalte noir"], ["Dimensions", "Environ 1 mètre de hauteur"],
               ["Lieu de découverte", "Dhiban, Jordanie (1868)"], ["Conservation", "Musée du Louvre, Paris"]],
-      description: "La stèle de Mesha est une source majeure qui corrobore, du point de vue moabite, des événements décrits dans la Bible. Cette inscription mentionne Israël et le roi Omri.",
+      description: "La stèle de Mesha est une source majeure qui vient d'une autre civilisation : le royaume de Moab, dans l'actuelle Jordanie. Elle confirme, du point de vue moabite, des événements décrits dans la Bible. Cette inscription mentionne Israël et le roi Omri.",
       fonction: "politique",
       reponse: "Sur cette stèle de basalte est gravée une inscription de trente-quatre lignes remontant à l'époque du roi Mesha. Elle raconte les victoires de Mesha au cours de sa révolte contre le royaume d'Israël. L'écriture est ici utilisée afin de montrer la puissance du roi et de faire durer sa gloire bien après son règne." },
     { objet: "Le traité de Qadesh",
@@ -124,7 +124,7 @@ html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
       infos: [["Type", "Traité de paix"], ["Datation", "Vers 1259 av. J.-C."],
               ["Matériau", "Pierre (Égypte) et argile (Hittites)"], ["Signataires", "Ramsès II et Hattusili III"],
               ["Lieu de découverte", "Karnak, Abydos et Hattusa"], ["Conservation", "Sur place (Égypte) et Istanbul (Turquie)"]],
-      description: "Le traité de Qadesh est le plus ancien traité de paix international dont les textes nous soient parvenus. Il a été conclu vers 1259 av. J.-C. entre l'Empire égyptien de Ramsès II et l'Empire hittite d'Hattusili III, mettant fin à un long conflit pour le contrôle du Levant.",
+      description: "Le traité de Qadesh est le plus ancien traité de paix international dont les textes nous soient parvenus. Il ne vient pas de la Mésopotamie : il a été conclu vers 1259 av. J.-C. entre l'Empire égyptien de Ramsès II et l'Empire hittite d'Hattusili III, mettant fin à un long conflit pour le contrôle du Levant.",
       fonction: "diplomatique et politique",
       reponse: "Ce traité met fin au conflit qui a suivi la bataille de Qadesh. Il établit une paix éternelle, un pacte de non-agression, une alliance défensive mutuelle et des clauses sur l'extradition des réfugiés politiques. En fixant l'entente par écrit, dans les deux langues, chaque empire peut exiger de l'autre qu'il respecte sa parole." },
     { objet: "L'épopée de Gilgamesh",

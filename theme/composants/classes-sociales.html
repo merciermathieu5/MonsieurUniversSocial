@@ -4,7 +4,7 @@
 .cls .cls__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cls .cls__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
-.cls__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.cls__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .cls__onglets { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .cls__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-bottom: none; border-radius: var(--rayon) var(--rayon) 0 0; padding: .5rem .95rem; cursor: pointer; transition: background .15s, color .15s; }
 .cls__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -15,7 +15,7 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__sous { margin: 1.2rem 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .cls__cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .8rem; margin-bottom: 1rem; }
 .cls__carte { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .85rem 1.05rem; }
-.cls__etiquette { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
+.cls__etiquette { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
 .cls__carte p { margin: 0; font-size: .95rem; line-height: 1.55; }
 .cls__reveler { width: 100%; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--matiere-fonce); background: var(--matiere-voile); border: 1px dashed var(--matiere); border-radius: var(--rayon); padding: .8rem 1.05rem; cursor: pointer; transition: background .15s; }
 .cls__reveler:hover { background: var(--surface-2); }
@@ -31,7 +31,7 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__etape:last-child { padding-bottom: 0; }
 .cls__etape::before { content: ""; position: absolute; left: -.42rem; top: .25rem; width: .72rem; height: .72rem; border-radius: 50%; background: var(--matiere); border: 2px solid var(--surface); }
 .cls__moment { display: block; font-family: var(--titre); font-weight: 700; font-size: .95rem; }
-.cls__age { display: inline-block; font-family: var(--donnee); font-size: .7rem; color: var(--signal); margin-bottom: .2rem; }
+.cls__age { display: inline-block; font-family: var(--donnee); font-size: .82rem; font-weight: 600; color: var(--matiere-fonce); margin-bottom: .2rem; }
 .cls__etape p { margin: 0; font-size: .93rem; line-height: 1.55; }
 .cls .cls__puces { display: flex; flex-wrap: wrap; gap: .5rem; margin: .3rem 0 1rem; padding: 0; list-style: none; }
 .cls li { list-style: none; }
@@ -39,12 +39,12 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls li::before { content: none; }
 .cls .cls__puces > li { position: static; margin: 0; }
 .cls .cls__puces > li::before { content: none; display: none; }
-.cls__puce { font-family: var(--donnee); font-size: .74rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 100px; padding: .3rem .8rem; }
+.cls__puce { font-family: var(--donnee); font-size: .75rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 100px; padding: .3rem .8rem; }
 .cls__voies { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; }
 .cls__voie { background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .95rem 1.05rem; text-align: left; }
 .cls__romain { display: block; font-family: var(--donnee); font-size: 1rem; color: var(--signal); margin-bottom: .25rem; }
 .cls__question { margin: 0 0 1rem; font-family: var(--titre); font-weight: 700; font-size: 1.08rem; line-height: 1.45; }
-.cls__compteur { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); display: block; margin-bottom: .5rem; }
+.cls__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); display: block; margin-bottom: .5rem; }
 .cls__options { display: grid; gap: .55rem; margin-bottom: 1rem; }
 .cls__option { text-align: left; font-size: .98rem; line-height: 1.45; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .7rem 1rem; cursor: pointer; transition: border-color .15s, background .15s; }
 .cls__option:hover:not(:disabled) { border-color: var(--matiere); }
@@ -67,6 +67,7 @@ html[data-sombre="on"] .cls__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 @media (max-width: 40rem) { .cls__panneau { padding: 1.1rem 1rem 1rem; } .cls__onglets { padding: .7rem .8rem 0; } }
 @media print { .cls__panneau { display: block; page-break-inside: avoid; } .cls__cache { display: block; } .cls__reveler, .cls__onglets, .cls__nav { display: none; } }
+html[data-sombre="on"] .cls__age { color: var(--encre); }
 </style>
 <header class="cls__entete">
 <p class="cls__titre" role="heading" aria-level="3">Les classes sociales romaines</p>
@@ -84,7 +85,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <button class="cls__onglet" role="tab" aria-selected="false" data-cls-onglet="quiz">Quiz</button>
 </div>
 <div class="cls__panneau est-visible" data-cls-panneau="citoyennete" role="tabpanel">
-<p class="cls__intro">Les <strong>patriciens</strong> et les <strong>plébéiens</strong> sont les seuls à avoir le statut de <strong>citoyen romain</strong>. La citoyenneté romaine procure des avantages importants durant la période de l'Empire.</p>
+<p class="cls__intro">Les <strong>patriciens</strong> et les <strong>plébéiens</strong> ont le statut de <strong>citoyen romain</strong>. Certains affranchis l'obtiennent aussi, avec moins de droits. La citoyenneté romaine procure des avantages importants durant la période de l'Empire.</p>
 <div class="cls__cartes">
 <div class="cls__carte">
 <span class="cls__etiquette">Privilèges</span>
@@ -129,7 +130,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <p class="cls__retenir">Mêmes <strong>droits</strong> de citoyenneté, mais pas le même <strong>pouvoir</strong> ni la même <strong>richesse</strong>.</p>
 </div>
 <div class="cls__panneau" data-cls-panneau="libres" role="tabpanel">
-<p class="cls__intro">Les gens libres sont <strong>tous les habitants qui ne sont pas des esclaves</strong>. Il est donc possible d'être une personne libre sans être un citoyen. Seuls les patriciens et les plébéiens sont à la fois citoyens et libres.</p>
+<p class="cls__intro">Les gens libres sont <strong>tous les habitants qui ne sont pas des esclaves</strong>. Il est donc possible d'être une personne libre sans être un citoyen. C'est le cas des pérégrins et de certains affranchis.</p>
 <h4 class="cls__sous">Les pérégrins, des étrangers libres</h4>
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Qui sont-ils?</span><p>Les pérégrins habitent une <strong>province conquise</strong> par l'armée romaine. Certains sont venus s'installer à Rome pour profiter des avantages de la capitale.</p></div>
@@ -140,10 +141,10 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Qui sont-ils?</span><p>Les affranchis sont d'<strong>anciens esclaves</strong> à qui leur maître a rendu la liberté.</p></div>
 <div class="cls__carte"><span class="cls__etiquette">Relation avec le maître</span><p>Ils deviennent un <strong>« client »</strong> de leur ancien maître, à qui ils doivent encore le <strong>respect et certains services</strong>.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">Droits et limites</span><p>Ils ont des droits <strong>similaires à ceux de leur ancien maître</strong>, mais <strong>ne peuvent pas être élus</strong>.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">Leurs enfants</span><p>L'enfant de l'affranchi obtient la <strong>liberté complète</strong> et peut devenir citoyen.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">Droits et limites</span><p>L'esclave libéré officiellement par un citoyen romain <strong>devient citoyen</strong>. Il peut voter, mais il <strong>ne peut pas être élu</strong>. S'il est libéré sans cérémonie officielle, il est libre sans être citoyen.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">Leurs enfants</span><p>L'enfant de l'affranchi naît libre. Si son parent est citoyen, il l'est aussi, <strong>avec tous les droits</strong>.</p></div>
 </div>
-<p class="cls__retenir"><strong>Pérégrins et affranchis sont libres mais pas citoyens.</strong> Seuls les enfants des affranchis peuvent accéder à la citoyenneté romaine complète.</p>
+<p class="cls__retenir"><strong>Les pérégrins sont libres, mais pas citoyens.</strong> Les affranchis peuvent le devenir, avec des droits réduits. En <strong>212</strong>, l'édit de l'empereur Caracalla donne la citoyenneté à presque tous les habitants libres de l'empire.</p>
 </div>
 <div class="cls__panneau" data-cls-panneau="femmes" role="tabpanel">
 <p class="cls__intro">Les femmes appartiennent à la <strong>classe sociale de leur mari</strong>. Elles ont certaines libertés, mais <strong>n'ont pas les mêmes droits que les hommes</strong>. Elles sont considérées comme des <strong>mineures</strong> tout au long de leur vie.</p>
@@ -217,7 +218,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Sans droits</span><p>Les esclaves n'ont <strong>absolument aucun droit</strong> en tant que personnes. Ils ne peuvent pas participer à la vie politique, posséder des biens ou se marier légalement.</p></div>
 <div class="cls__carte"><span class="cls__etiquette">Propriété du maître</span><p>Les esclaves sont une <strong>propriété</strong> de leur maître. Ils peuvent être vendus, loués ou donnés comme n'importe quel autre bien matériel.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">L'affranchissement, seul espoir de liberté</span><p><strong>Certains esclaves auront la chance d'être affranchis par leur maître.</strong> C'est le <strong>seul moyen</strong> pour un esclave de retrouver la liberté. Une fois affranchi, l'ancien esclave devient un homme libre et peut même, à travers ses enfants, accéder à la citoyenneté romaine.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">L'affranchissement, seul espoir de liberté</span><p><strong>Certains esclaves auront la chance d'être affranchis par leur maître.</strong> C'est le <strong>seul moyen</strong> pour un esclave de retrouver la liberté. Une fois affranchi, l'ancien esclave devient un homme libre. Si son maître est citoyen et le libère officiellement, il devient citoyen à son tour, sans pouvoir être élu.</p></div>
 </div>
 <h4 class="cls__sous">Exemple historique : Lucius Caecilius Iucundus</h4>
 <p class="cls__intro">Lucius Caecilius Iucundus (vers 9 de notre ère, Pompéi) était un <strong>riche banquier</strong> (<em>argentarius</em>) et <strong>commissaire-priseur</strong> (<em>coactor</em>) romain de la ville de Pompéi. Son nom même, « Iucundus », suggère qu'il pourrait avoir des origines serviles. Il est célèbre pour avoir laissé derrière lui des <strong>archives documentaires exceptionnelles</strong> qui offrent un <strong>aperçu unique de la vie économique romaine</strong> du 1er siècle. Ces tablettes de cire et dossiers commerciaux, préservés par l'éruption du Vésuve en 79, nous permettent de comprendre le fonctionnement des banques, du commerce et des transactions financières romaines. Son histoire illustre parfaitement que certains esclaves ou fils d'esclaves pouvaient, après leur affranchissement, atteindre des positions de pouvoir et de richesse considérables dans la société romaine.</p>
@@ -228,7 +229,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <h4 class="cls__sous">Les trois voies vers la citoyenneté</h4>
 <div class="cls__voies">
 <div class="cls__voie"><span class="cls__romain">I</span><span class="cls__moment">Le service militaire</span><p class="cls__intro">Servir durant <strong>25 années</strong> dans l'armée romaine.</p></div>
-<div class="cls__voie"><span class="cls__romain">II</span><span class="cls__moment">L'achat</span><p class="cls__intro">Les gens <strong>fortunés</strong> peuvent acheter leur citoyenneté.</p></div>
+<div class="cls__voie"><span class="cls__romain">II</span><span class="cls__moment">L'achat</span><p class="cls__intro">Des étrangers <strong>fortunés</strong> l'obtiennent en payant des proches de l'empereur, même si ce n'est pas permis officiellement.</p></div>
 <div class="cls__voie"><span class="cls__romain">III</span><span class="cls__moment">La décision impériale</span><p class="cls__intro">L'empereur a le pouvoir d'accorder la citoyenneté romaine à <strong>qui il veut</strong>, à une seule personne comme à un peuple entier s'il le souhaite.</p></div>
 </div>
 </div>
@@ -269,7 +270,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
     });
   });
   var QUIZ = [
-    { q: "Quels sont les deux groupes qui possèdent le statut de citoyen romain?", o: ["Les esclaves et les patriciens", "Les patriciens et les plébéiens", "Les nobles et les soldats", "Les marchands et les patriciens"], b: 1 },
+    { q: "Quels sont les deux grands groupes de citoyens romains dès la naissance?", o: ["Les esclaves et les patriciens", "Les patriciens et les plébéiens", "Les nobles et les soldats", "Les marchands et les patriciens"], b: 1 },
     { q: "Quel est un privilège de la citoyenneté romaine?", o: ["Ne pas payer d'impôts", "Commander l'armée", "Posséder des terres", "Éviter le service militaire"], b: 2 },
     { q: "Comment le statut de patricien se transmet-il principalement?", o: ["Par un vote du peuple", "Par la richesse accumulée", "Par la naissance", "Par décision de l'empereur"], b: 2 },
     { q: "Quels métiers exercent les plébéiens?", o: ["Sénateurs et généraux", "Artisans, commerçants et paysans", "Prêtres et philosophes", "Gouverneurs et ambassadeurs"], b: 1 },
@@ -282,7 +283,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
     { q: "Qu'enseigne le magister ludi?", o: ["Les bases : lecture, écriture, calcul", "La rhétorique et l'art oratoire", "Le grec et les lettres classiques", "Seulement la philosophie"], b: 0 },
     { q: "Jusqu'à quel âge les filles romaines reçoivent-elles généralement l'instruction formelle?", o: ["7 ans", "11 ans", "16 ans", "20 ans"], b: 1 },
     { q: "Combien d'années de service militaire permettent d'obtenir la citoyenneté?", o: ["10 ans", "15 ans", "20 ans", "25 ans"], b: 3 },
-    { q: "Que se passe-t-il pour l'enfant d'un affranchi?", o: ["Il devient automatiquement esclave", "Il obtient la liberté complète et peut devenir citoyen", "Il doit servir son grand-père", "Il devient pérégrin"], b: 1 },
+    { q: "Que se passe-t-il pour l'enfant d'un affranchi?", o: ["Il devient automatiquement esclave", "Il naît libre et peut avoir tous les droits d'un citoyen", "Il doit servir son grand-père", "Il devient pérégrin"], b: 1 },
     { q: "Quel est le statut des esclaves dans l'Empire romain?", o: ["Ils ont les mêmes droits que les affranchis", "Ils sont citoyens mais sans droits politiques", "Ils n'ont absolument aucun droit", "Ils ont les mêmes droits que les pérégrins"], b: 2 },
     { q: "D'où viennent principalement les esclaves romains?", o: ["De criminels condamnés", "De soldats capturés lors de défaites militaires", "De paysans qui vendent leur liberté", "De naissance uniquement"], b: 1 },
     { q: "Quel est le seul moyen pour un esclave de retrouver la liberté?", o: ["S'enfuir et se cacher", "Devenir guerrier et gagner sa liberté", "Être affranchi par son maître", "Attendre la mort de son maître"], b: 2 },

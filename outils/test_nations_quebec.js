@@ -1,7 +1,7 @@
 /*
  * Test de la carte des onze nations du Québec (fiche de géographie 12) dans un DOM simulé.
  *     node outils/test_nations_quebec.js [composant.html]
- * On vérifie les 11 nations et les 55 communautés, la communauté la plus proche de l'école (Cacouna),
+ * On vérifie les 11 nations et les 55 communautés, le point que l'élève place sur la carte,
  * le déplacement du point, la désélection, les couches, le zoom à deux doigts, Réinitialiser et la typographie.
  */
 const ID = "nations-quebec", P = "nat";
@@ -66,10 +66,10 @@ verifier("total des nations + 425 sans affiliation = 131 050", D.nations.reduce(
 verifier("trois familles de langues : 8 algonquiennes, 2 iroquoiennes, 1 inuite", ["alg", "iro", "inu"].map((f) => D.nations.filter((n) => n.fam === f).length).join() === "8,2,1");
 verifier("aucun territoire tracé (seulement des points)", tous(".nat__terres path").length === 11 && !un(".nat__territoire"));
 verifier("au départ : accueil avec les onze nations", choix() === "" && /Onze nations, 55 communautés/.test(titre()) && tous(".nat__vue .nat__liste .nat__choisir").length === 11);
-verifier("la communauté la plus proche de l'école est Cacouna (Wolastoqiyik)", /plus proche de l'École secondaire de Rivière-du-Loup est Cacouna et Kataskomiq, de la nation Wolastoqiyik, à 11 km/.test(vue()), vue().slice(0, 400));
+verifier("au départ, aucun point : une invitation à placer le sien", /Place un point sur la carte/.test(vue()) && !/Rivière-du-Loup/.test(vue()), vue().slice(0, 400));
 verifier("la note de prudence sur les limites est présente", /pas des frontières/.test(vue()) && /revendications/.test(vue()));
 verifier("noms des nations sur la carte", tous(".nat__etiquette--nation").length >= 6 && !!un('.nat__etiquette--nation[data-nation="inuit"]'));
-verifier("l'école est marquée et reliée à la communauté la plus proche", un(".nat__ecole-marque").getAttribute("d") !== "" && un(".nat__lien").getAttribute("d") !== "");
+verifier("au départ, aucun marqueur de point", !un(".nat__ecole-marque").getAttribute("d") && !un(".nat__lien").getAttribute("d"));
 verifier("page.js ajoute Réinitialiser avant Plein écran", !!un(".nat__entete .reinitialiser") && un(".nat__entete .reinitialiser").nextElementSibling === un(".nat__entete .plein-ecran"));
 const depart = etatDepart(), vbDepart = un(".nat__svg").getAttribute("viewBox");
 
@@ -87,9 +87,9 @@ verifier("les autres nations sont estompées", tous(".nat__communaute.est-estomp
 clic(un('.nat__etiquette--nation[data-nation="inuit"]'));
 verifier("un second clic sur le nom désélectionne", choix() === "");
 clic(tous(".nat__vue .nat__liste .nat__choisir").find((b) => /Wolastoqiyik/.test(b.textContent)));
-verifier("la liste ouvre la nation Wolastoqiyik et rapproche la carte", choix() === "nation:wolastoqiyik" && un(".nat__svg").getAttribute("viewBox") !== vbDepart && /plus proche de ton école/.test(vue()));
+verifier("la liste ouvre la nation Wolastoqiyik et rapproche la carte", choix() === "nation:wolastoqiyik" && un(".nat__svg").getAttribute("viewBox") !== vbDepart && !/ton école/.test(vue()));
 clic(tous(".nat__vue .nat__liste .nat__choisir")[0]);
-verifier("depuis la nation, on ouvre Cacouna et Kataskomiq : deux terres, aucun résident", choix() === "com:cacouna" && /Kataskomiq/.test(vue()) && /Aucun membre inscrit ne réside/.test(vue()) && /11 km/.test(vue()));
+verifier("depuis la nation, on ouvre Cacouna et Kataskomiq : deux terres, aucun résident", choix() === "com:cacouna" && /Kataskomiq/.test(vue()) && /Aucun membre inscrit ne réside/.test(vue()) && !/Distance de/.test(vue()));
 clic(boutonVue(/Voir la nation/));
 verifier("le bouton Voir la nation revient à la nation", choix() === "nation:wolastoqiyik");
 racine.nat.choisir({ type: "com", id: "whapmagoostui" });
@@ -97,8 +97,8 @@ verifier("Whapmagoostui : non-résidents masqués par la source", /moins de 10/.
 racine.nat.choisir(null);
 
 console.log("ÉCOLE ET COUCHES");
-clic(boutonVue(/Déplacer le point/));
-verifier("Déplacer le point attend un clic sur la carte", racine.classList.contains("est-deplacement"));
+clic(boutonVue(/Placer mon point/));
+verifier("Placer mon point attend un clic sur la carte", racine.classList.contains("est-deplacement"));
 const montreal = D.villes.find((v) => v.n === "Montréal");
 const vb = un(".nat__svg").getAttribute("viewBox").split(" ").map(Number);
 const cx = (montreal.x - vb[0]) / vb[2] * 800, cy = (montreal.y - vb[1]) / vb[2] * 800;
@@ -109,12 +109,12 @@ verifier("la couleur par famille de langues s'active", racine.classList.contains
 clic(un('.nat__couche[data-couche="noms"]'));
 verifier("masquer les noms des communautés", tous(".nat__etiquette--com").length === 0);
 clic(un('.nat__couche[data-couche="ecole"]'));
-verifier("masquer l'école retire son marqueur", un(".nat__ecole-marque").getAttribute("d") === "" && !racine.classList.contains("avec-ecole"));
+verifier("masquer le point retire son marqueur", un(".nat__ecole-marque").getAttribute("d") === "" && !racine.classList.contains("avec-ecole"));
 
 console.log("RÉINITIALISATION");
 clic(un(".nat__replier"));
 clic(un(".nat__entete .reinitialiser"));
-verifier("Réinitialiser ramène l'état exact du départ (école comprise)", etatDepart() === depart && /Rivière-du-Loup est Cacouna/.test(vue()), etatDepart());
+verifier("Réinitialiser ramène l'état exact du départ (point compris)", etatDepart() === depart && /Place un point sur la carte/.test(vue()), etatDepart());
 verifier("Réinitialiser garde le texte masqué", racine.classList.contains("texte-masque"));
 pincer();
 clic(un(".nat__entete .reinitialiser"));

@@ -3,14 +3,14 @@
 .bab { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --bab-sur: #3A8A5C; --bab-lieu: #E39A2B; --bab-imagine: #A6A7B6; }
 .bab .bab__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .bab .bab__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.bab .bab__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.bab .bab__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .bab__scene { position: relative; width: 100%; height: 60vh; height: clamp(17rem, 62.5cqw, 82vh); background: #E3DBCB; overflow: hidden; border-bottom: 1px solid var(--trait); }
 .bab__scene:fullscreen { width: 100%; height: 100%; border: 0; }
 .bab__toile { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .bab__toile:active { cursor: grabbing; }
 .bab__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .bab__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.bab .bab__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.bab .bab__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .bab .bab__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .bab .bab__repere:hover { background: #fff; text-decoration: underline; }
 .bab .bab__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -23,7 +23,7 @@
 .bab__outil--droite { margin-left: auto; }
 .bab__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .bab:not(.est-plein-ecran) .bab__outil[data-action="texte"] { display: none; }
-.bab .bab__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.bab .bab__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
 .bab .bab__bulle.est-visible { opacity: 1; }
 .bab .bab__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .bab.est-construite .bab__chargement { opacity: 0; visibility: hidden; }
@@ -31,8 +31,8 @@
 .bab__legende[hidden] { display: none; }
 .bab__legende span { display: flex; align-items: center; gap: .45rem; }
 .bab__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
-.bab__legende small { font-size: .7rem; color: #4A4F55; max-width: 22rem; }
-.bab__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.bab__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
+.bab__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
 .bab.a-bouge .bab__aide { opacity: 0; }
 .bab__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .bab__secours[hidden] { display: none; }
@@ -55,13 +55,13 @@
 .bab.en-visite .bab__etapes { display: flex; }
 .bab.en-visite .bab__lancer, .bab.en-visite .bab__invite { display: none; }
 .bab .bab__etape { margin: 0; flex: 1 1 18rem; font-size: .93rem; line-height: 1.45; }
-.bab .bab__num { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bab .bab__num { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bab .bab__titre-etape { font-family: var(--titre); font-weight: 700; color: var(--matiere-fonce); margin-right: .35rem; }
 .bab__nav { display: flex; gap: .4rem; flex-wrap: wrap; }
 .bab__cote { container-type: inline-size; }
 .bab__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .bab__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
-.bab .bab__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bab .bab__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bab__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
 .bab__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .bab__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -72,14 +72,14 @@
 .bab__panneau + .bab__panneau { margin-top: 1.2rem; }
 .bab.est-pret .bab__panneau + .bab__panneau { margin-top: 0; }
 .bab__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.bab .bab__lieu { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.bab .bab__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .bab .bab__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .bab .bab__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .bab .bab__detail + .bab__detail { margin-top: .6rem; }
 .bab .bab__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
 .bab .bab__auj + .bab__auj { margin-top: .6rem; }
 .bab .bab__auj strong { color: var(--matiere-fonce); }
-.bab .bab__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.bab .bab__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 .bab__etape-donnees { display: none; }
 .bab.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
 .bab.est-plein-ecran > .bab__entete { grid-column: 1 / -1; position: static; }
@@ -118,10 +118,10 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
   .bab__choix, .bab__visite { padding: .8rem; }
   .bab__groupe { grid-template-columns: 1fr; }
   .bab .bab__groupe-nom { min-height: 0; margin-top: .2rem; }
-  .bab__outil { font-size: .72rem; padding: .26rem .62rem; }
+  .bab__outil { font-size: .75rem; padding: .26rem .62rem; }
   .bab__outil--rond { width: 1.85rem; padding: .26rem 0; }
   .bab__aide { display: none; }
-  .bab .bab__repere { font-size: .68rem; padding: .18rem .5rem; }
+  .bab .bab__repere { font-size: .75rem; padding: .18rem .5rem; }
 }
 @media print {
   .bab__scene, .bab__visite, .bab__choix, .bab .bab__consigne { display: none; }
@@ -177,7 +177,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <p class="bab__etape-donnees" data-partie="esagil" data-titre="L&#x27;Esagil." data-vue="70,-300,430,55,30,8">La statue de Marduk retrouve enfin son temple.</p>
 <p class="bab__etape-donnees" data-partie="maisons" data-titre="Les quartiers." data-vue="420,380,360,35,40,3">Pendant ce temps, la vie continue dans les quartiers d&#x27;habitation.</p>
 <p class="bab__etape-donnees" data-partie="pont" data-titre="Le pont sur l&#x27;Euphrate." data-vue="-170,-205,300,195,20,3">Le fleuve et son pont relient les deux moitiés de la ville.</p>
-<p class="bab__etape-donnees" data-partie="rempart-int" data-titre="Le rempart intérieur." data-vue="1240,600,330,75,22,8">Deux murs et un fossé protègent la ville. Fin de la visite : à toi d&#x27;explorer !</p>
+<p class="bab__etape-donnees" data-partie="rempart-int" data-titre="Le rempart intérieur." data-vue="1240,600,330,75,22,8">Deux murs et un fossé protègent la ville. Fin de la visite : à toi d&#x27;explorer!</p>
 <div class="bab__choix">
 <div class="bab__groupe">
 <p class="bab__groupe-nom">Dieux et temples</p>
@@ -191,7 +191,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <p class="bab__groupe-nom">Le roi et ses palais</p>
 <div class="bab__boutons">
 <button type="button" class="bab__bouton" data-partie="palais-sud" aria-pressed="false" aria-controls="bab-palais-sud">Palais sud</button>
-<button type="button" class="bab__bouton" data-partie="jardins" aria-pressed="false" aria-controls="bab-jardins" data-court="Jardins suspendus ?">Jardins suspendus ?</button>
+<button type="button" class="bab__bouton" data-partie="jardins" aria-pressed="false" aria-controls="bab-jardins" data-court="Jardins suspendus ?">Jardins suspendus?</button>
 <button type="button" class="bab__bouton" data-partie="palais-nord" aria-pressed="false" aria-controls="bab-palais-nord">Palais nord</button>
 <button type="button" class="bab__bouton" data-partie="palais-ete" aria-pressed="false" aria-controls="bab-palais-ete">Palais d&#x27;été</button>
 </div>
@@ -271,7 +271,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <div class="bab__panneau" data-partie="jardins" id="bab-jardins">
 <div class="bab__fiche">
 <span class="bab__lieu">Un mystère</span>
-<span class="bab__role">Les jardins suspendus ont-ils existé ?</span>
+<span class="bab__role">Les jardins suspendus ont-ils existé?</span>
 <p class="bab__detail">Des auteurs grecs racontent qu'un roi de Babylone a fait aménager des jardins en terrasses pour sa femme, qui regrettait les montagnes de son pays. Ils en font l'une des sept merveilles du monde.</p>
 <p class="bab__detail">Pourtant, aucun texte babylonien n'en parle. L'historien grec Hérodote, qui décrit Babylone, n'en dit rien non plus. Koldewey croyait les avoir trouvés ici, dans un bâtiment voûté du palais sud. On pense aujourd'hui qu'il s'agissait plutôt d'entrepôts ou de bureaux. Certains spécialistes placent même les jardins à Ninive, la capitale de l'Assyrie.</p>
 </div>
