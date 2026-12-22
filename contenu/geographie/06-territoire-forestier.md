@@ -90,7 +90,7 @@ chose.
 2. Nomme une différence entre l'exploitation forestière et la sylviculture.
 :::
 
-## Qu'est-ce qu'un territoire forestier
+## Qu'est-ce qu'un territoire forestier?
 
 Un territoire forestier est une région organisée autour de l'exploitation de
 la forêt. Cette exploitation prend deux orientations distinctes :
@@ -574,7 +574,7 @@ riveraines, les entrepreneurs forestiers, les agriculteurs et le gouvernement
 brésilien. Ils n'attendent pas la même chose de la forêt et ne s'entendent donc
 pas sur les moyens. Plusieurs voies se sont ouvertes.
 
-### Pourquoi c'est urgent
+### Pourquoi est-ce urgent?
 
 ![Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge](../medias/06-territoire-forestier/secheresse-tefe.jpg)
 
@@ -595,7 +595,7 @@ point de pourcentage gagné ou perdu.
 Source : Wunderling et collab., revue *Nature*, 2026
 {: .source-texte }
 
-### Qui veut quoi
+### Qui veut quoi?
 
 Avant de comparer les solutions, il faut savoir qui les porte. Chaque acteur
 défend ses intérêts et privilégie les moyens qui les servent.

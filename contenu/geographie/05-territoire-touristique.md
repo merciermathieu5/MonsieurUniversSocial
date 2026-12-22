@@ -78,7 +78,7 @@ vivent toutes les deux du regard que les autres portent sur elles.
    il faudrait pour recevoir cent visiteurs par jour.
 :::
 
-## Qu'est-ce qu'un territoire touristique
+## Qu'est-ce qu'un territoire touristique?
 
 ::: schema flux-touristique
 :::
@@ -195,7 +195,7 @@ Source : ONU Tourisme, Baromètre du tourisme mondial, janvier 2026
 
 ::: composant tourisme-flux
 
-### D'où viennent les touristes
+### D'où viennent les touristes?
 
 Le tourisme mondial reste largement dominé par les pays riches. En Europe,
 l'Allemagne, le Royaume-Uni, la France et l'Italie comptent parmi les principaux
@@ -209,7 +209,7 @@ moyenne de plus en plus mobile. Les pays du Golfe, notamment les Émirats arabes
 unis et l'Arabie saoudite, s'affirment comme des émetteurs à fort pouvoir
 d'achat. Voyager demeure pourtant hors de portée pour la majorité de l'humanité.
 
-### Où vont les touristes
+### Où vont les touristes?
 
 ::: schema top-destinations
 :::

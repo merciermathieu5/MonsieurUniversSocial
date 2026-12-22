@@ -49,7 +49,7 @@ gouvernement appelle une entente, une nation peut le vivre comme une perte. Tu
 verras les deux versions côte à côte, et tu auras à te faire une idée.
 :::
 
-## Nommer les choses correctement
+## Le vocabulaire à employer
 
 Le vocabulaire compte, et il a changé. Voici les mots justes.
 
@@ -89,7 +89,7 @@ que les nations emploient entre elles.
 2. Nomme deux nations du Québec et leur nom dans leur propre langue.
 :::
 
-## Qui sont les peuples autochtones
+## Qui sont les peuples autochtones?
 
 ::: schema trois-groupes-autochtones
 :::
