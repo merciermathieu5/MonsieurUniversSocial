@@ -229,7 +229,7 @@ html[data-sombre="on"] .porte { background: var(--matiere-voile); } html[data-so
   .page--accueil .ouverture__interieur { display: block !important; padding: 1.2rem 1.1rem !important; min-height: 0 !important; } .page--accueil .ouverture__interieur > * { margin-bottom: .8rem; } .page--accueil .mascotte { display: none; }
   .page--accueil .ouverture__portes { display: grid !important; grid-template-columns: minmax(0,1fr) !important; grid-template-rows: none !important; margin: 0 -1.1rem -1.2rem !important; }
   [data-accueil="a"] .porte__fiches { display: block; } [data-accueil="b"] .porte { min-height: 15rem; } .ouverture__titre { font-size: 2.4rem !important; }
-  .texte { padding: .8rem 1.1rem 2rem 1.6rem; border-radius: 0; border-width: 0; } .texte h2, .texte > h2:first-child { margin-left: -1.6rem; margin-right: -1.1rem; padding-left: 1.6rem; padding-right: 1.1rem; border-radius: 0; } .colonnes, .page__corps { padding: 0; }
+  .texte { padding: .8rem 1.1rem 2rem 1.6rem; border-radius: 0; border-width: 0; } .texte h2, .texte > h2:first-child { margin-left: 0; margin-right: 0; } .colonnes, .page__corps { padding: 0; }
 }
 /* Accueil : les deux matières sont deux cartes, détachées l'une de l'autre et du haut de la page. */
 @media (min-width: 62.01rem) {
@@ -291,7 +291,6 @@ body[data-diapo="on"] .texte h2 { margin-top: 0 !important; border-radius: 0; }
 body[data-classe="on"] .declencheur--parcours { display: none; }
 @media (max-width: 62rem) { .frise .frise__contenu { grid-template-columns: 1fr 1fr; } .entete__bas .actions { margin-top: .2rem; } }
 @media (max-width: 62rem) {
-  .sommaire__onglet { width: 1.3rem; } .sommaire__etiquette { font-size: .78rem; }
   body:not([data-sommaire="ouvert"]) .frise { position: relative; z-index: 45; }
   body:not([data-sommaire="ouvert"]) .bandeau { z-index: 46; }
 }
@@ -334,3 +333,8 @@ body[data-diapo="on"] .texte { padding-top: 0; }
 .encadre { border: 0; border-top: 4px solid var(--matiere); } .encadre--note { border-top-color: #C08A1E; } .encadre--activite { border-left: 0; }
 /* Téléphone : le chiffre de la première section a la couleur de l'entête; un espace les sépare. */
 @media (max-width: 62rem) { .fiche .colonnes { padding-top: .8rem; background: var(--surface); } body[data-classe="on"] .fiche .colonnes, body[data-diapo="on"] .fiche .colonnes { background: none; } .fiche .texte { padding-top: 0; } .fiche .texte > h2:first-child { margin-top: 0; } body[data-classe="on"] .fiche .texte > h2:first-child { margin-top: -2.5rem; } }
+/* L'onglet du sommaire tient dans la marge de gauche, que les titres laissent libre : il ne couvre
+   ni numéro ni texte. */
+.sommaire__onglet { width: 1.3rem; } .sommaire__etiquette { font-size: .78rem; }
+@media (max-width: 62rem) { .texte h2, .texte > h2:first-child { padding-right: .4rem; gap: .8rem; } }
+@media (max-width: 40rem) { .texte h2, .texte > h2:first-child { gap: .65rem; font-size: 1.42rem; } .texte h2::before { padding-inline: .6rem; font-size: 1.2rem; } }
