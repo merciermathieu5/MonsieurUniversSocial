@@ -420,7 +420,7 @@ CLASSES_EMISES = [
     "repere-ligne", "entete__bas", "pastilles",
     "frise__bascule", "sommaire__onglet", "declencheur", "actions",
     "mascotte", "documents", "galerie",
-    "entete--page", "page__corps", "ouverture__acces",
+    "entete--page", "page__corps",
     "matieres__lien--ressources", "matieres__lien--actualite",
 ]
 
