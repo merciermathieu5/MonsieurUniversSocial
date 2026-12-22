@@ -504,8 +504,26 @@ def lire_page(chemin: Path, credits: dict) -> dict:
     return donnees
 
 
+TITRE_CONCEPTS = re.compile(r"^## Concepts à l'étude\s*$", re.MULTILINE)
+
+
+def ajouter_concepts(corps: str, concepts: list) -> str:
+    """Pose la liste des concepts du programme à la fin de la fiche, avant les sources.
+
+    Les fiches qui ont déjà une section « Concepts à l'étude », avec les
+    définitions, ne changent pas.
+    """
+    if not concepts or TITRE_CONCEPTS.search(corps):
+        return corps
+    liste = "".join(f"<li>{html.escape(str(c))}</li>" for c in concepts)
+    bloc = f'## Concepts à l\'étude\n\n<ul class="concepts">{liste}</ul>\n\n'
+    avant, titre, sources = corps.partition("\n## Sources")
+    return f"{avant}\n\n{bloc}{titre.lstrip()}{sources}"
+
+
 def lire_fiche(chemin: Path, credits: dict) -> dict:
     donnees, corps = ouvrir(chemin)
+    corps = ajouter_concepts(corps, donnees.get("concepts"))
     donnees["html"], donnees["sommaire"] = mettre_en_forme(corps, credits)
     donnees["nom"] = chemin.stem
     donnees["url"] = f"{donnees['section']}/{chemin.stem}{EXT}"

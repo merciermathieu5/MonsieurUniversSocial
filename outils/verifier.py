@@ -417,7 +417,7 @@ CLASSES_EMISES = [
     "galerie", "illustration", "figure-legende", "credit", "videos-duo", "videos-duo--trois", "source-texte", "cartes", "integration",
     "encadre", "encadre__titre", "schema", "video", "attente-image",
     "visionneuse", "diapo-barre", "jalon", "entete__ligne",
-    "repere-ligne", "entete__bas", "pastilles",
+    "repere-ligne", "repere-cas", "entete__bas", "concepts",
     "frise__bascule", "sommaire__onglet", "declencheur", "actions",
     "mascotte", "documents", "galerie",
     "entete--page", "page__corps",

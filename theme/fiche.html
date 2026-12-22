@@ -19,23 +19,11 @@
 
       {% set reperes = [fiche.periode, fiche.angle, fiche.type_territoire,
                         fiche.echelle, fiche.enjeu] | select | list %}
-      {% if reperes %}
-      <p class="repere-ligne">{{ reperes | join("\u2002\u00b7\u2002") }}</p>
+      {% if reperes or fiche.etudes_de_cas %}
+      <p class="repere-ligne">{{ reperes | join("\u2002\u00b7\u2002") }}{% if fiche.etudes_de_cas %}<span class="repere-cas">{% if reperes %}{{ "\u2002\u00b7\u2002" }}{% endif %}<span class="visuellement-cache">Études de cas{{ "\u00a0" }}: </span>{{ fiche.etudes_de_cas | join("\u2002\u00b7\u2002") }}</span>{% endif %}</p>
       {% endif %}
 
       <div class="entete__bas">
-        <div class="entete__etiquettes">
-          {% if fiche.concepts %}
-          <ul class="pastilles" aria-label="Concepts à l'étude">
-            {% for c in fiche.concepts %}<li>{{ c }}</li>{% endfor %}
-          </ul>
-          {% endif %}
-          {% if fiche.etudes_de_cas %}
-          <ul class="pastilles pastilles--cas" aria-label="Études de cas">
-            {% for c in fiche.etudes_de_cas %}<li>{{ c }}</li>{% endfor %}
-          </ul>
-          {% endif %}
-        </div>
       <div class="actions">
         {% if fiche.position %}
         <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
