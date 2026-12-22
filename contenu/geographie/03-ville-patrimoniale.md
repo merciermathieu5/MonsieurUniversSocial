@@ -94,7 +94,7 @@ parce qu'on ne peut pas comprendre le Vieux-Québec sans elle.
 2. Explique la différence entre conserver un bâtiment et le restaurer.
 :::
 
-## Qu'est-ce que le patrimoine
+## Qu'est-ce que le patrimoine?
 
 Le patrimoine désigne tout objet ou tout ensemble, naturel ou culturel, qu'une
 société reconnaît pour sa valeur unique, historique, esthétique ou culturelle.

@@ -100,7 +100,7 @@ fonction première : nourrir.
 2. Pourquoi dit-on que chaque maillon ajoute de la valeur au produit?
 :::
 
-## Le Québec est-il fait pour l'agriculture
+## Le Québec est-il fait pour l'agriculture?
 
 ### Les basses-terres du Saint-Laurent
 
@@ -291,7 +291,7 @@ conflit : il portait sur les automobiles. Ce sont eux qui en ont payé le prix.
    territoire industriel.
 :::
 
-## Comment cultiver
+## Comment cultiver?
 
 ::: composant modes-culture
 

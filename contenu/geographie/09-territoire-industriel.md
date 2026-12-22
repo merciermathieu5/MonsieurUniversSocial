@@ -72,7 +72,7 @@ même enjeu à une autre échelle.
    l'industrialisation? Défends ta réponse.
 :::
 
-## Qu'est-ce qui attire une industrie
+## Qu'est-ce qui attire une industrie?
 
 ![Une usine de bouletage du minerai de fer, au Minnesota](../medias/09-territoire-industriel/mine-taconite.jpg)
 
@@ -209,7 +209,7 @@ Source : Alloprof
    elle seule?
 :::
 
-## Pourquoi les industries ont choisi cette région
+## Pourquoi les industries ont-elles choisi cette région?
 
 ::: activite
 Le RÉCIT en univers social propose une tâche de trois périodes,
