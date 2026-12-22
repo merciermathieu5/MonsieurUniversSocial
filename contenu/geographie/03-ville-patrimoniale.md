@@ -480,6 +480,10 @@ elles-mêmes, ce sont des moyens de faire durer un ensemble.
 Une maison d'exception du site patrimonial du Vieux-Québec
 :::
 
+::: video efAq8VIijvI
+Le Vieux-Québec d'il y a 200 ans, recréé en 3D
+:::
+
 ::: questions
 1. Un incendie détruit le toit d'une maison ancienne, mais ses murs de pierre
    tiennent. Parle-t-on de conservation, de restauration ou de reconstitution?

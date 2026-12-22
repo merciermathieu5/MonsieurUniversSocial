@@ -229,6 +229,10 @@ pays. Quatre causes se combinent, et elles ne sont pas toutes naturelles.
 Au Bangladesh, les déplacés climatiques fuient la montée des eaux
 :::
 
+::: video NldER1kbgVY
+L'érosion des terres par le fleuve Padma
+:::
+
 ::: questions
 1. Reprends les quatre causes et classe chacune en risque naturel ou artificiel.
    Certaines sont les deux à la fois : explique lesquelles.
@@ -269,6 +273,10 @@ cultiver une seule très bien.
 
 ::: video CRWAZAA4meE
 Le Bangladesh face aux changements climatiques
+:::
+
+::: video rv-6IyCDTrg
+La montée des eaux au Bangladesh
 :::
 
 ::: questions
@@ -343,6 +351,10 @@ passée d'environ 200 000 kilomètres carrés avant leur dégradation par l'huma
 Les mangroves et l'érosion des berges
 :::
 
+::: video ROlZ3innTqA
+Les animaux des mangroves, par C'est pas sorcier
+:::
+
 ::: activite
 Deux lectures pour aller plus loin :
 **[Les mangroves, des milieux très riches et menacés](https://www.lapresse.ca/environnement/en-vrac/201805/09/01-5179475-les-mangroves-des-milieux-tres-riches-et-menaces.php)**
@@ -379,6 +391,10 @@ les plus vulnérables.
 
 ::: video mz_ISuNUHaI
 Bangladesh, en première ligne de la crise climatique
+:::
+
+::: video zBdrSALTFoU
+Adapter le Bangladesh aux changements climatiques
 :::
 
 ::: questions

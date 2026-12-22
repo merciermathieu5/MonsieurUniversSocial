@@ -106,6 +106,14 @@ majorité, et un sentiment d'appartenance à sa nation.
 Qui sont les peuples autochtones du Canada
 :::
 
+::: video 8xRUgcOKdi0
+Les Premières Nations, les Métis et les Inuits
+:::
+
+::: video yjMlRviPhMQ
+L'État canadien, les Premières Nations et la nation inuite
+:::
+
 ::: questions
 1. Le recensement compte 1 807 250 Autochtones au Canada, soit 5 % de la
    population. Pourquoi ce chiffre est-il plus élevé qu'il y a vingt ans?
@@ -187,6 +195,10 @@ les cartes gouvernementales.
 
 ::: video i_OGA6S68mo
 Eeyou Istchee
+:::
+
+::: video VjPgYf5V8i8
+Les Cris d'Eeyou Istchee Baie-James
 :::
 
 ::: savais-tu
@@ -360,6 +372,10 @@ Source : Atlas des peuples autochtones du Canada
 Le Nunavut, un territoire du Nord canadien
 :::
 
+::: video wTJO10-dc5g
+À la découverte du Nunavut
+:::
+
 ### Iqaluit
 
 ![L'Assemblée législative du Nunavut, à Iqaluit](../medias/12-territoire-autochtone/assemblee-legislative.jpg)
@@ -463,6 +479,14 @@ socioéconomique.
 
 ::: video Oiz1Q7vqquY
 Des chasseurs et des chercheurs aident à combattre l'insécurité alimentaire à Iqaluit
+:::
+
+::: video 9NBgi5d1Dkw
+Au Nunavik, un désert alimentaire
+:::
+
+::: video VmaXlG8MeFE
+Le mode de vie traditionnel contre l'insécurité alimentaire, au Nunavik
 :::
 
 ::: activite

@@ -419,6 +419,10 @@ durablement les écosystèmes des lacs et des rivières.
 La bande riveraine et la protection des cours d'eau
 :::
 
+::: video xFo67BaHe4c
+Les bandes riveraines, par l'Union des producteurs agricoles
+:::
+
 ::: questions
 1. Explique par quel chemin l'engrais d'un champ finit dans un lac.
 2. Une bande riveraine occupe de la terre cultivable. Nomme ce que l'agriculteur

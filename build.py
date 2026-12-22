@@ -349,17 +349,29 @@ GALERIE_FIXE = re.compile(r'<div class="galerie galerie--fixe">.*?</div>\s*<!-- 
 # Une vidéo exactement : le contenu ne peut pas franchir sa balise fermante,
 # ce qui interdit à la paire d'engloutir du texte entre deux vidéos éloignées.
 UNE_VIDEO = r'<figure class="video">(?:(?!</figure>).)*</figure>'
-DUO_VIDEOS = re.compile('(' + UNE_VIDEO + r')\s*(' + UNE_VIDEO + ')', re.DOTALL)
+SUITE_VIDEOS = re.compile(UNE_VIDEO + r'(?:\s*' + UNE_VIDEO + ')+', re.DOTALL)
 
 
 def jumeler_videos(html: str) -> str:
-    """Deux vidéos consécutives se placent côte à côte.
+    """Les vidéos consécutives se placent côte à côte, par deux ou par trois.
 
-    Dès que deux figures vidéo se suivent sans texte entre elles, elles sont
-    enveloppées dans une grille à deux colonnes qui se replie sur mobile. Une
-    éventuelle troisième vidéo consécutive reste seule sous la paire.
+    Dès que des figures vidéo se suivent sans texte entre elles, elles sont
+    enveloppées dans une grille qui se replie sur mobile. Quatre vidéos font
+    deux paires; au-delà, on forme des rangées de trois sans laisser de vidéo
+    seule.
     """
-    return DUO_VIDEOS.sub(r'<div class="videos-duo">\1\2</div>', html)
+    def ranger(m):
+        videos = re.findall(UNE_VIDEO, m.group(0), re.DOTALL)
+        rangees = []
+        while videos:
+            n = 3 if len(videos) == 3 or len(videos) > 4 else 2
+            rangees.append(videos[:n])
+            videos = videos[n:]
+        return "\n".join(
+            f'<div class="videos-duo{" videos-duo--trois" if len(r) == 3 else ""}">'
+            + "".join(r) + "</div>" for r in rangees)
+
+    return SUITE_VIDEOS.sub(ranger, html)
 
 
 def marquer_sources(html: str) -> str:
@@ -440,6 +452,25 @@ def lier_nombres(html: str) -> str:
     for i in range(0, len(morceaux), 2):
         morceaux[i] = NOMBRE_MILLIERS.sub(
             lambda m: re.sub(r"[ \n]", "\u00a0", m.group(0)), morceaux[i])
+    return "".join(morceaux)
+
+
+PONCTUATION_LIEE = re.compile(
+    r"(?<=\S)[ \n]+(?=[:;»%](?:[\s.,)<]|$))|(?<=«)[ \n]+|(?<=\bav\.)[ \n](?=J)"
+    r"|(?<=\d)[ \n](?=(?:km|m|cm|ha|MW|kV|TWh|MWh|ans|millions?|milliards?)(?![\w'’]))")
+
+
+def lier_ponctuation(html: str) -> str:
+    """Rend insécables les espaces de la ponctuation et des unités.
+
+    « nouveauté : escalade » ou « 71 000 km² » ne se coupent plus en fin de
+    ligne. S'applique à la page finale, donc aussi aux interfaces, mais pas
+    aux Ressources ni à l'Actualité, que l'administration réécrit; les balises,
+    les scripts et les styles ne sont pas touchés.
+    """
+    morceaux = BALISE_OU_SCRIPT.split(lier_nombres(html))
+    for i in range(0, len(morceaux), 2):
+        morceaux[i] = PONCTUATION_LIEE.sub("\u00a0", morceaux[i])
     return "".join(morceaux)
 
 
@@ -640,8 +671,8 @@ def construire(servir: bool = False, brouillon: bool = False,
     # basculerait sans fin d'un format de fin de ligne a l'autre.
     # Accueil
     (sortie / "index.html").write_text(
-        env.get_template("accueil.html").render(**contexte, base=racine,
-                                                canonique="/"),
+        lier_ponctuation(env.get_template("accueil.html").render(**contexte, base=racine,
+                                                canonique="/")),
         encoding="utf-8", newline="\n")
     adresses.append("/")
 
@@ -653,16 +684,16 @@ def construire(servir: bool = False, brouillon: bool = False,
         dossier = sortie / cle
         dossier.mkdir(parents=True, exist_ok=True)
         (dossier / "index.html").write_text(
-            gabarit_index.render(**contexte, section=section,
+            lier_ponctuation(gabarit_index.render(**contexte, section=section,
                                  groupes=grouper(section), base=parent,
-                                 canonique=f"/{cle}/"),
+                                 canonique=f"/{cle}/")),
             encoding="utf-8", newline="\n")
         adresses.append(f"/{cle}/")
         for fiche in section["fiches"]:
             (dossier / f"{fiche['nom']}.html").write_text(
-                gabarit_fiche.render(**contexte, section=section,
+                lier_ponctuation(gabarit_fiche.render(**contexte, section=section,
                                      fiche=fiche, base=parent,
-                                     canonique=f"/{cle}/{fiche['nom']}"),
+                                     canonique=f"/{cle}/{fiche['nom']}")),
                 encoding="utf-8", newline="\n")
             adresses.append(f"/{cle}/{fiche['nom']}")
             total += 1

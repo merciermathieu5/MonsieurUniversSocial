@@ -425,6 +425,10 @@ sainte.
 Les croisades expliquées
 :::
 
+::: video aAERHe8HR3E
+La première croisade
+:::
+
 ### La vie éternelle
 
 En 880, le pape Jean VIII a fait une déclaration qui allait prendre beaucoup
