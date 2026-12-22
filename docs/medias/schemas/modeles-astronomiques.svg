@@ -8,9 +8,9 @@
     .as-c { font-size: 12.5px; fill: var(--encre-doux); }
     .as-orbite { fill: none; stroke: var(--schema-trait); stroke-width: 1.5; stroke-dasharray: 5 5; }
   </style>
-  <rect x="70" y="36" width="420" height="44" rx="5" fill="var(--bloc)"/>
+  <rect x="70" y="36" width="420" height="44" fill="var(--bloc)"/>
   <text class="as-t as-h1" x="280" y="64" text-anchor="middle">Le géocentrisme</text>
-  <rect x="610" y="36" width="420" height="44" rx="5" fill="var(--schema-accent)"/>
+  <rect x="610" y="36" width="420" height="44" fill="var(--schema-accent)"/>
   <text class="as-t as-h2" x="820" y="64" text-anchor="middle">L'héliocentrisme</text>
   <circle class="as-orbite" cx="280" cy="245" r="60"/>
   <circle class="as-orbite" cx="280" cy="245" r="95"/>

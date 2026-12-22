@@ -9,32 +9,32 @@
     .ke-l { stroke: var(--schema-trait); stroke-width: 2; fill: none; }
   </style>
 
-  <rect x="20" y="40" width="320" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="20" y="40" width="320" height="120" fill="var(--bloc-pale)"/>
   <text class="ke-t ke-h" x="180" y="76" text-anchor="middle">1. Le capital</text>
   <text class="ke-t ke-e" x="180" y="106" text-anchor="middle">Le bourgeois investit son argent</text>
   <text class="ke-t ke-e" x="180" y="128" text-anchor="middle">dans la création d'une usine.</text>
 
-  <rect x="390" y="40" width="320" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="390" y="40" width="320" height="120" fill="var(--bloc-pale)"/>
   <text class="ke-t ke-h" x="550" y="76" text-anchor="middle">2. Les moyens de production</text>
   <text class="ke-t ke-e" x="550" y="106" text-anchor="middle">Il achète les machines, le bâtiment</text>
   <text class="ke-t ke-e" x="550" y="128" text-anchor="middle">et la matière première.</text>
 
-  <rect x="760" y="40" width="320" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="760" y="40" width="320" height="120" fill="var(--bloc-pale)"/>
   <text class="ke-t ke-h" x="920" y="76" text-anchor="middle">3. La main-d'oeuvre</text>
   <text class="ke-t ke-e" x="920" y="106" text-anchor="middle">Il embauche des ouvriers et leur</text>
   <text class="ke-t ke-e" x="920" y="128" text-anchor="middle">verse un salaire.</text>
 
-  <rect x="20" y="260" width="320" height="120" rx="6" fill="var(--schema-accent)"/>
+  <rect x="20" y="260" width="320" height="120" fill="var(--schema-accent)"/>
   <text class="ke-t ke-h6" x="180" y="296" text-anchor="middle">6. Le profit</text>
   <text class="ke-t ke-e6" x="180" y="326" text-anchor="middle">Ce qui reste est réinvesti pour</text>
   <text class="ke-t ke-e6" x="180" y="348" text-anchor="middle">produire encore plus.</text>
 
-  <rect x="390" y="260" width="320" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="390" y="260" width="320" height="120" fill="var(--bloc-pale)"/>
   <text class="ke-t ke-h" x="550" y="296" text-anchor="middle">5. La vente</text>
   <text class="ke-t ke-e" x="550" y="326" text-anchor="middle">Les biens sont vendus sur le marché,</text>
   <text class="ke-t ke-e" x="550" y="348" text-anchor="middle">à un prix concurrentiel.</text>
 
-  <rect x="760" y="260" width="320" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="760" y="260" width="320" height="120" fill="var(--bloc-pale)"/>
   <text class="ke-t ke-h" x="920" y="296" text-anchor="middle">4. La production</text>
   <text class="ke-t ke-e" x="920" y="326" text-anchor="middle">L'usine fabrique des biens</text>
   <text class="ke-t ke-e" x="920" y="348" text-anchor="middle">en très grande quantité.</text>

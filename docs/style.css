@@ -71,7 +71,7 @@ body {
   font-optical-sizing: auto;
 }
 a { color: inherit; }
-:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 0; }
 
 .donnee { font-family: var(--donnee); font-size: .82em; }
 .visuellement-cache {
@@ -107,7 +107,7 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
 .matieres { display: flex; gap: .3rem; flex-wrap: wrap; }
 .matieres__lien {
   font-family: var(--titre); font-weight: 600; font-size: .88rem;
-  text-decoration: none; padding: .42rem .95rem; border-radius: 100px;
+  text-decoration: none; padding: .42rem .95rem; border-radius: 0;
   color: rgba(255,255,255,.72); transition: background .15s, color .15s;
 }
 .matieres__lien:hover { background: rgba(255,255,255,.12); color: #fff; }
@@ -168,7 +168,7 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
 .pastilles li {
   font-family: var(--titre); font-weight: 500; font-size: .78rem;
   background: rgba(255,255,255,.14); color: #fff;
-  padding: .18rem .6rem; border-radius: 100px;
+  padding: .18rem .6rem; border-radius: 0;
 }
 .pastilles--cas li { background: rgba(210,149,46,.28); }
 .chapeau { font-size: 1.22rem; color: rgba(255,255,255,.82); max-width: var(--lecture); margin: 0; }
@@ -194,7 +194,7 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
 .entete-concepts li {
   font-family: var(--titre); font-weight: 500; font-size: .84rem;
   background: rgba(255,255,255,.16); color: #fff;
-  padding: .25rem .7rem; border-radius: 100px;
+  padding: .25rem .7rem; border-radius: 0;
 }
 
 .cas { margin: 1.4rem 0 0; }
@@ -205,14 +205,14 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
 .cas em {
   font-style: normal; font-family: var(--titre); font-weight: 500; font-size: .85rem;
   background: rgba(255,255,255,.16); color: #fff;
-  padding: .22rem .65rem; border-radius: 100px; margin-right: .3rem; display: inline-block;
+  padding: .22rem .65rem; border-radius: 0; margin-right: .3rem; display: inline-block;
 }
 
 .declencheur {
   margin-top: 1.75rem; display: inline-flex; align-items: center; gap: .55rem;
   font-family: var(--titre); font-weight: 600; font-size: .92rem;
   color: var(--matiere-fonce); background: #fff; border: 0;
-  border-radius: 100px; padding: .65rem 1.3rem; cursor: pointer;
+  border-radius: 0; padding: .65rem 1.3rem; cursor: pointer;
   transition: transform .15s, box-shadow .15s;
   box-shadow: 0 2px 10px rgba(0,0,0,.15);
 }
@@ -245,7 +245,7 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
 .frise__cran { min-width: 0; }
 .frise__cran > a {
   display: flex; flex-direction: column; gap: .3rem; height: 100%;
-  padding: .5rem .55rem .6rem; border-radius: var(--rayon);
+  padding: .5rem .55rem .6rem; border-radius: 0;
   background: rgba(255,255,255,.11); border-top: 3px solid rgba(255,255,255,.28);
   transition: background .15s, border-color .15s;
 }
@@ -360,7 +360,7 @@ body[data-sommaire="ouvert"] .sommaire {
   /* var(--surface) et non #fff : en thème sombre, la couleur de matière
      pâlit et le texte doit foncer avec elle pour rester lisible. */
   background: var(--matiere-fonce); color: var(--surface); border: 0;
-  border-radius: 0 9px 9px 0; cursor: pointer;
+  border-radius: 0; cursor: pointer;
   box-shadow: 4px 2px 10px rgba(0, 0, 0, .22);
 }
 .sommaire__onglet:hover { background: var(--matiere); }
@@ -394,14 +394,14 @@ body[data-sommaire="ouvert"] .sommaire__fleche { transform: rotate(180deg); }
 .concepts li {
   font-family: var(--titre); font-size: .78rem; font-weight: 500;
   background: var(--matiere-voile); color: var(--matiere-fonce);
-  padding: .22rem .6rem; border-radius: 100px;
+  padding: .22rem .6rem; border-radius: 0;
 }
 
 /* ------------------------------------------------------------- le contenu */
 
 .texte {
   background: var(--surface); border: 1px solid var(--trait);
-  border-radius: var(--rayon); padding: 2.75rem 3.25rem 3rem;
+  border-radius: 0; padding: 2.75rem 3.25rem 3rem;
   counter-reset: chapitre;
 }
 .texte > :first-child { margin-top: 0; }
@@ -422,7 +422,7 @@ body[data-sommaire="ouvert"] .sommaire__fleche { transform: rotate(180deg); }
   content: counter(chapitre, decimal-leading-zero);
   font-family: var(--donnee); font-size: .82rem; font-weight: 400;
   color: #fff; background: var(--matiere);
-  padding: .2rem .5rem; border-radius: var(--rayon); align-self: start;
+  padding: .2rem .5rem; border-radius: 0; align-self: start;
 }
 .texte h3 {
   /* Comme les h2 : une sous-section ne démarre jamais à côté d'une figure
@@ -470,7 +470,7 @@ body[data-sommaire="ouvert"] .sommaire__fleche { transform: rotate(180deg); }
   display: inline-flex; align-items: center; gap: .5rem;
   font-family: var(--titre); font-weight: 600; font-size: .92rem;
   color: #fff; background: var(--matiere-fonce); text-decoration: none;
-  border: 0; border-radius: 100px; padding: .58rem 1.25rem;
+  border: 0; border-radius: 0; padding: .58rem 1.25rem;
   transition: transform .15s, box-shadow .15s;
 }
 .bouton::after { content: "\2192"; }
@@ -488,7 +488,7 @@ html[data-sombre="on"] .bouton, html[data-sombre="on"] .texte a.bouton { backgro
   width: 100%; aspect-ratio: 16 / 9;
   min-height: 17rem; max-height: 36rem;
   border: 1px solid var(--trait);
-  border-radius: var(--rayon); background: var(--surface-2); display: block;
+  border-radius: 0; background: var(--surface-2); display: block;
   resize: vertical;
 }
 .integration figcaption { margin-top: .5rem; }
@@ -510,7 +510,7 @@ p.source-texte { margin: -.55rem 0 1.4rem; }
 .illustration { margin: .4rem 0 1.6rem; }
 .illustration img {
   width: 100%; height: auto; display: block;
-  border-radius: var(--rayon);
+  border-radius: 0;
 }
 /* Une figure flottante plus haute que son texte laisse un vide sous le
    paragraphe, puisque la sous-section suivante repart dessous. On plafonne
@@ -553,7 +553,7 @@ details.credit > span { display: block; max-width: 34rem; }
 .attente-image {
   display: grid; gap: .5rem; place-items: center; text-align: center;
   min-height: 10rem; padding: 1.5rem 1.1rem;
-  border: 1px dashed var(--encre-pale); border-radius: var(--rayon); background: var(--surface-2);
+  border: 1px dashed var(--encre-pale); border-radius: 0; background: var(--surface-2);
 }
 .attente-image span {
   font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em;
@@ -562,12 +562,12 @@ details.credit > span { display: block; max-width: 34rem; }
 .attente-image em { font-style: normal; font-family: var(--titre); font-weight: 500; font-size: .92rem; }
 .attente-image code {
   font-family: var(--donnee); font-size: .7rem; color: var(--encre-doux);
-  background: var(--fond-creux); padding: .2rem .5rem; border-radius: var(--rayon);
+  background: var(--fond-creux); padding: .2rem .5rem; border-radius: 0;
 }
 
 .video { margin: 2rem 0; display: flow-root; }
 .video iframe {
-  width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--rayon);
+  width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 0;
   background: var(--encre); display: block;
 }
 .videos-duo {
@@ -592,7 +592,7 @@ details.credit > span { display: block; max-width: 34rem; }
   padding: .22rem .65rem; font-family: var(--donnee); font-size: .64rem;
   letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
   color: rgba(255,255,255,.88); background: transparent;
-  border: 1px solid rgba(255,255,255,.42); border-radius: 100px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.42); border-radius: 0; cursor: pointer;
 }
 .plein-ecran:hover, .reinitialiser:hover { color: #fff; background: rgba(255,255,255,.14); }
 .plein-ecran:focus-visible, .reinitialiser:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
@@ -633,7 +633,7 @@ body[data-plein-ecran="on"] { overflow: hidden; }
 /* --------------------------------------------------------------- encadrés */
 
 .encadre {
-  margin: 1.9rem 0; padding: 1.3rem 1.5rem; border-radius: var(--rayon);
+  margin: 1.9rem 0; padding: 1.3rem 1.5rem; border-radius: 0;
   background: var(--matiere-voile); border: 0; clear: both;
 }
 .encadre__titre {
@@ -653,14 +653,14 @@ body[data-plein-ecran="on"] { overflow: hidden; }
 
 .avis {
   font-family: var(--titre); font-size: .9rem; color: var(--encre-doux);
-  background: var(--fond-creux); padding: .85rem 1.1rem; border-radius: var(--rayon);
+  background: var(--fond-creux); padding: .85rem 1.1rem; border-radius: 0;
 }
 
 /* --------------------------------------------------- schémas et colonnage */
 
 .schema {
   margin: 2rem 0; clear: both; padding: 1.5rem 1.75rem;
-  background: var(--surface-2); border-radius: var(--rayon);
+  background: var(--surface-2); border-radius: 0;
   border: 1px solid var(--trait);
 }
 .schema svg { width: 100%; height: auto; display: block; }
@@ -681,7 +681,7 @@ body[data-plein-ecran="on"] { overflow: hidden; }
 .cartes > p {
   background: var(--matiere-voile); border: 0;
   border-top: 3px solid var(--matiere);
-  border-radius: 0 0 10px 10px; padding: .95rem 1.15rem 1.1rem; margin: 0;
+  border-radius: 0; padding: .95rem 1.15rem 1.1rem; margin: 0;
   color: var(--encre);
 }
 .cartes > p > strong:first-child {
@@ -715,7 +715,7 @@ body[data-plein-ecran="on"] { overflow: hidden; }
 .suite__lien {
   text-decoration: none; display: grid; gap: .2rem; max-width: 21rem;
   font-family: var(--titre); font-weight: 600; font-size: 1rem;
-  padding: 1rem 1.25rem; border-radius: var(--rayon);
+  padding: 1rem 1.25rem; border-radius: 0;
   background: var(--surface); border: 1px solid var(--trait); transition: transform .15s;
 }
 .suite__lien:hover { transform: translateY(-2px); }
@@ -766,7 +766,7 @@ body[data-plein-ecran="on"] { overflow: hidden; }
 .documents a {
   font-family: var(--titre); font-weight: 500; font-size: .82rem;
   background: rgba(255,255,255,.14); color: #fff; text-decoration: none;
-  padding: .25rem .7rem; border-radius: 100px; transition: background .15s;
+  padding: .25rem .7rem; border-radius: 0; transition: background .15s;
 }
 .documents a:hover { background: rgba(255,255,255,.28); }
 @media (max-width: 62rem) {
@@ -788,7 +788,7 @@ html[data-sombre="on"] .documents a { background: var(--matiere-voile); color: v
 .carte > a {
   display: grid; gap: .5rem; height: 100%; text-decoration: none;
   background: var(--surface); border: 1px solid var(--trait);
-  border-top: 4px solid var(--matiere); border-radius: var(--rayon);
+  border-top: 4px solid var(--matiere); border-radius: 0;
   padding: 1.25rem 1.35rem; transition: transform .15s, box-shadow .15s;
 }
 .carte > a:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(26,37,48,.14); }
@@ -799,7 +799,7 @@ html[data-sombre="on"] .documents a { background: var(--matiere-voile); color: v
   justify-self: start; font-family: var(--donnee); font-size: .64rem;
   letter-spacing: .1em; text-transform: uppercase;
   background: var(--fond-creux); color: var(--encre-doux);
-  padding: .18rem .55rem; border-radius: 100px;
+  padding: .18rem .55rem; border-radius: 0;
 }
 .carte--attente > a { border-top-color: var(--trait); }
 
@@ -836,7 +836,7 @@ html[data-sombre="on"] .documents a { background: var(--matiere-voile); color: v
 .ouverture__acces span { color: rgba(255,255,255,.7); font-size: .95rem; }
 .porte {
   display: grid; gap: .55rem; text-decoration: none; color: var(--encre);
-  padding: 1.75rem 1.9rem; border-radius: var(--rayon); background: var(--surface);
+  padding: 1.75rem 1.9rem; border-radius: 0; background: var(--surface);
   border-top: 5px solid var(--encre); transition: transform .15s, box-shadow .15s;
 }
 .porte:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,.28); }
@@ -908,7 +908,7 @@ html[data-sombre="on"] .documents a { background: var(--matiere-voile); color: v
   display: inline-flex; align-items: center; gap: .5rem;
   font-family: var(--titre); font-weight: 600; font-size: .84rem;
   background: rgba(255,255,255,.16); color: #fff;
-  border: 1px solid rgba(255,255,255,.3); border-radius: 100px;
+  border: 1px solid rgba(255,255,255,.3); border-radius: 0;
   padding: .45rem 1rem; cursor: pointer; transition: background .15s;
 }
 .declencheur:hover { background: rgba(255,255,255,.28); }
@@ -982,13 +982,13 @@ body[data-diapo="on"] .texte h2 { border-top: 0; padding-top: .5rem; margin-top:
   position: fixed; left: 1.25rem; bottom: 1.25rem;
   z-index: 60; display: flex; align-items: center; gap: .4rem;
   background: #1A2530; color: #fff;
-  padding: .5rem .65rem; border-radius: 100px;
+  padding: .5rem .65rem; border-radius: 0;
   box-shadow: 0 8px 28px rgba(0, 0, 0, .35);
   max-width: calc(100vw - 2rem);
 }
 .diapo-barre button {
   font-family: var(--titre); font-weight: 600; font-size: .88rem; color: #fff;
-  background: rgba(255,255,255,.14); border: 0; border-radius: 100px;
+  background: rgba(255,255,255,.14); border: 0; border-radius: 0;
   padding: .45rem .95rem; cursor: pointer; transition: background .15s;
   white-space: nowrap;
 }
@@ -1049,17 +1049,17 @@ body[data-diapo="on"] .texte h2 { border-top: 0; padding-top: .5rem; margin-top:
    ::: concepts dans une fiche : chaque concept se retourne pour montrer sa
    définition. Le comportement vit dans page.js. */
 
-.cp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.cp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .cp .cp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cp .cp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.cp__tout { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 100px; padding: .35rem .8rem; cursor: pointer; }
+.cp__tout { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 0; padding: .35rem .8rem; cursor: pointer; }
 .cp__tout:hover { background: rgba(255,255,255,.3); }
 .cp__grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 1rem; padding: 1.2rem; }
 .cp__carte { display: grid; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 900px; font: inherit; color: inherit; text-align: left; }
-.cp__carte:focus-visible { outline: 3px solid var(--matiere); outline-offset: 3px; border-radius: 10px; }
+.cp__carte:focus-visible { outline: 3px solid var(--matiere); outline-offset: 3px; border-radius: 0; }
 .cp__interieur { display: grid; height: 100%; min-height: 9.5rem; transition: transform .5s ease; transform-style: preserve-3d; }
 .cp__carte.est-retournee .cp__interieur { transform: rotateY(180deg); }
-.cp__face { grid-area: 1 / 1; display: flex; flex-direction: column; border-radius: 10px; padding: .95rem 1.1rem 1rem; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.cp__face { grid-area: 1 / 1; display: flex; flex-direction: column; border-radius: 0; padding: .95rem 1.1rem 1rem; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .cp__face--avant { background: var(--matiere-voile); border-top: 3px solid var(--matiere); justify-content: space-between; }
 .cp__face--arriere { background: var(--matiere-fonce); color: #fff; transform: rotateY(180deg); justify-content: center; }
 .cp__numero { display: block; font-family: var(--donnee); font-size: .7rem; letter-spacing: .1em; color: var(--encre-pale); }
@@ -1139,7 +1139,7 @@ details.credit > span { display: block; max-width: 34rem; }
 .visionneuse figure { margin: 0; max-width: min(94vw, 90rem); text-align: center; }
 .visionneuse img {
   max-width: 100%; max-height: 82vh; width: auto; height: auto;
-  border-radius: var(--rayon); box-shadow: 0 20px 60px rgba(0,0,0,.5);
+  border-radius: 0; box-shadow: 0 20px 60px rgba(0,0,0,.5);
   cursor: zoom-out;
   /* Fond plein : un PNG transparent (graphique, schéma) ne laisse plus
      paraître la page derrière et garde ses textes gris lisibles. */

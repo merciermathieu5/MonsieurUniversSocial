@@ -179,12 +179,15 @@
       s.titre.style.display = visible ? "" : "none";
       s.membres.forEach(function (m) { m.style.display = visible ? "" : "none"; });
     });
+    // Les titres cachés ne comptent plus : on repart du bon numéro de section.
+    sections[index].titre.parentNode.style.counterReset = "chapitre " + index;
     if (position) position.textContent = (index + 1) + " / " + sections.length;
     if (etiquette) etiquette.textContent = sections[index].titre.textContent;
     window.scrollTo({ top: 0 });
   }
 
   function toutMontrer() {
+    if (sections.length) sections[0].titre.parentNode.style.counterReset = "";
     sections.forEach(function (s) {
       s.titre.style.display = "";
       s.membres.forEach(function (m) { m.style.display = ""; });

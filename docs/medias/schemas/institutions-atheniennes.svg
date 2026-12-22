@@ -8,7 +8,7 @@
     .ia-m { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; fill: var(--schema-accent); }
     .ia-note { font-size: 13.5px; fill: var(--encre); }
   </style>
-  <rect x="290" y="14" width="420" height="58" rx="4" fill="var(--bloc)"/>
+  <rect x="290" y="14" width="420" height="58" fill="var(--bloc)"/>
   <text class="ia-t ia-b" x="500" y="39" text-anchor="middle">Les citoyens d'Athènes</text>
   <text class="ia-t ia-v" x="500" y="60" text-anchor="middle">Environ 40 000 hommes, soit 10 % de la population.</text>
   <path d="M500 76 v18" stroke="var(--bloc)" stroke-width="2.5" fill="none"/>
@@ -18,19 +18,19 @@
   <path d="M830 94 v22 l-9 -10 M830 116 l9 -10" stroke="var(--bloc)" stroke-width="2.5" fill="none"/>
 
   <text class="ia-t ia-p" x="170" y="146" text-anchor="middle">POUVOIR LÉGISLATIF</text>
-  <rect x="20" y="160" width="300" height="120" rx="4" fill="var(--bloc)"/>
+  <rect x="20" y="160" width="300" height="120" fill="var(--bloc)"/>
   <text class="ia-t ia-b" x="170" y="189" text-anchor="middle">L'ecclésia</text>
   <text class="ia-t ia-v" x="170" y="214" text-anchor="middle">L'assemblée de tous les citoyens.</text>
   <text class="ia-t ia-v" x="170" y="234" text-anchor="middle">Elle vote les lois et décide</text>
   <text class="ia-t ia-v" x="170" y="254" text-anchor="middle">de la guerre et de la paix.</text>
-  <rect x="20" y="292" width="300" height="98" rx="4" fill="var(--bloc)" opacity=".85"/>
+  <rect x="20" y="292" width="300" height="98" fill="var(--bloc)" opacity=".85"/>
   <text class="ia-t ia-b" x="170" y="321" text-anchor="middle">La boulè</text>
   <text class="ia-t ia-v" x="170" y="346" text-anchor="middle">Un conseil de 500 citoyens</text>
   <text class="ia-t ia-v" x="170" y="366" text-anchor="middle">qui prépare les projets de lois.</text>
   <text class="ia-t ia-m" x="170" y="418" text-anchor="middle">Tirage au sort</text>
 
   <text class="ia-t ia-p" x="500" y="146" text-anchor="middle">POUVOIR EXÉCUTIF</text>
-  <rect x="350" y="160" width="300" height="120" rx="4" fill="var(--bloc)"/>
+  <rect x="350" y="160" width="300" height="120" fill="var(--bloc)"/>
   <text class="ia-t ia-b" x="500" y="189" text-anchor="middle">Les magistrats</text>
   <text class="ia-t ia-v" x="500" y="214" text-anchor="middle">Ils appliquent les décisions.</text>
   <text class="ia-t ia-v" x="500" y="234" text-anchor="middle">Les dix stratèges commandent</text>
@@ -38,7 +38,7 @@
   <text class="ia-t ia-m" x="500" y="418" text-anchor="middle">Élection des stratèges</text>
 
   <text class="ia-t ia-p" x="830" y="146" text-anchor="middle">POUVOIR JUDICIAIRE</text>
-  <rect x="680" y="160" width="300" height="120" rx="4" fill="var(--bloc)"/>
+  <rect x="680" y="160" width="300" height="120" fill="var(--bloc)"/>
   <text class="ia-t ia-b" x="830" y="189" text-anchor="middle">L'héliée</text>
   <text class="ia-t ia-v" x="830" y="214" text-anchor="middle">Le grand tribunal populaire.</text>
   <text class="ia-t ia-v" x="830" y="234" text-anchor="middle">Ses 6 000 jurés jugent</text>

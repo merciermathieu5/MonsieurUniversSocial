@@ -5,7 +5,7 @@
     .fm-e { font-size: 13.5px; fill: var(--encre); }
     .fm-d { font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; fill: var(--schema-accent); }
   </style>
-  <rect x="70" y="182" width="960" height="16" rx="8" fill="var(--bloc)"/>
+  <rect x="70" y="182" width="960" height="16" fill="var(--bloc)"/>
   <text class="fm-t fm-d" x="8" y="195">-3 500</text>
   <text class="fm-t fm-d" x="1092" y="195" text-anchor="end">-539</text>
   <line x1="70.0" y1="182" x2="70.0" y2="164" stroke="var(--schema-trait)" stroke-width="1.5"/>

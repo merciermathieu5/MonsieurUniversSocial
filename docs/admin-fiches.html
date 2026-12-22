@@ -36,22 +36,22 @@ body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: va
 main { max-width: 54rem; margin: 0 auto; padding: 1.5rem 1rem 5rem; }
 h1 { font-size: 1.35rem; letter-spacing: -.01em; margin: 0 0 .2rem; }
 .sous-titre { margin: 0 0 1.4rem; color: var(--encre-doux); font-size: .95rem; }
-.panneau { background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 1.1rem 1.2rem; margin: 0 0 1rem; }
+.panneau { background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: 1.1rem 1.2rem; margin: 0 0 1rem; }
 .panneau h2 { font-size: 1rem; margin: 0 0 .6rem; }
 label { display: block; font-size: .82rem; color: var(--encre-doux); margin: .6rem 0 .15rem; font-family: system-ui, sans-serif; }
 input[type="password"], select {
   width: 100%; font-family: system-ui, sans-serif; font-size: .95rem; color: var(--encre);
-  background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .45rem .6rem;
+  background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem .6rem;
 }
 input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-button { font-family: system-ui, sans-serif; font-weight: 600; font-size: .88rem; border-radius: 100px;
+button { font-family: system-ui, sans-serif; font-weight: 600; font-size: .88rem; border-radius: 0;
   padding: .45rem 1.1rem; cursor: pointer; border: 1px solid var(--accent-fonce);
   background: var(--accent-fonce); color: #fff; transition: background .15s; }
 button:hover { background: var(--accent); }
 button.secondaire { background: transparent; color: var(--accent-fonce); }
 button.secondaire:hover { background: var(--surface-2); }
 button[disabled] { opacity: .45; cursor: not-allowed; }
-.message { padding: .7rem .9rem; border-radius: var(--rayon); font-size: .9rem; margin: 0 0 1rem;
+.message { padding: .7rem .9rem; border-radius: 0; font-size: .9rem; margin: 0 0 1rem;
   font-family: system-ui, sans-serif; display: none; white-space: pre-line; }
 .message.visible { display: block; }
 .message--erreur { background: #f6e4e2; border: 1px solid var(--alerte); color: var(--alerte); }
@@ -69,10 +69,10 @@ button[disabled] { opacity: .45; cursor: not-allowed; }
 .verrou--replie::after { content: "... (cliquer pour déplier)"; position: absolute; bottom: 0; left: 0; right: 0;
   padding: .15rem .7rem; background: var(--surface-2); font-family: system-ui, sans-serif; font-size: .7rem; }
 textarea.texte { width: 100%; font-family: Georgia, serif; font-size: .92rem; line-height: 1.5;
-  color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon);
+  color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0;
   padding: .5rem .7rem; resize: vertical; min-height: 2.6rem; margin: .35rem 0; display: block; }
 textarea.texte.est-change { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-.barre-etat { position: sticky; bottom: 0; background: var(--accent-fonce); color: #fff; border-radius: var(--rayon);
+.barre-etat { position: sticky; bottom: 0; background: var(--accent-fonce); color: #fff; border-radius: 0;
   padding: .7rem 1rem; display: none; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
   font-family: system-ui, sans-serif; font-size: .9rem; box-shadow: 0 -2px 12px rgba(0,0,0,.15); }
 .barre-etat.visible { display: flex; }

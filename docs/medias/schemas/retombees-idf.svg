@@ -19,12 +19,12 @@
   <text class="rd-t rd-c" x="300" y="210" text-anchor="middle">24 milliards</text>
   <text class="rd-t rd-s" x="300" y="232" text-anchor="middle">d'euros au total</text>
 
-  <rect x="560" y="146" width="22" height="22" rx="3" fill="var(--schema-cle)"/>
+  <rect x="560" y="146" width="22" height="22" fill="var(--schema-cle)"/>
   <text class="rd-t rd-l" x="596" y="163">Les visiteurs internationaux</text>
   <text class="rd-t rd-d" x="596" y="187">Près de 16 milliards d'euros, soit les deux tiers du total.</text>
   <text class="rd-t rd-d" x="596" y="208">Ils sont plus de 23 millions à venir chaque année.</text>
 
-  <rect x="560" y="248" width="22" height="22" rx="3" fill="var(--schema-accent)"/>
+  <rect x="560" y="248" width="22" height="22" fill="var(--schema-accent)"/>
   <text class="rd-t rd-l" x="596" y="265">Les clientèles françaises</text>
   <text class="rd-t rd-d" x="596" y="289">8 milliards d'euros, soit un tiers du total.</text>
   <text class="rd-t rd-d" x="596" y="310">C'est ce chiffre que l'on prend souvent pour le total.</text>

@@ -8,8 +8,8 @@
     .fp-v { font-size: 14px; fill: var(--encre); }
     .fp-date { font-family: 'IBM Plex Mono', monospace; font-size: 14px; fill: var(--schema-cle); }
   </style>
-  <rect x="8" y="46" width="574" height="60" rx="4" fill="var(--bloc-pale)"/>
-  <rect x="590" y="46" width="302" height="60" rx="4" fill="var(--bloc)"/>
+  <rect x="8" y="46" width="574" height="60" fill="var(--bloc-pale)"/>
+  <rect x="590" y="46" width="302" height="60" fill="var(--bloc)"/>
   <text class="fp-t fp-nom" x="34" y="84" fill="var(--bloc-pale-texte)">Le Paléolithique</text>
   <text class="fp-t fp-nom" x="616" y="84" fill="var(--bloc-texte)">Le Néolithique</text>
   <line x1="586" y1="28" x2="586" y2="118" stroke="var(--schema-accent)" stroke-width="3"/>
