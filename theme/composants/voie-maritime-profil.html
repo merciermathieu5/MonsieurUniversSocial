@@ -360,8 +360,8 @@ html[data-sombre="on"] .vmp .vmp__principal { background: var(--matiere-voile); 
     var t = svgEl("text", { "class": "vmp__nom-section", x: s.fx, y: yN, "text-anchor": "middle" }, g); t.textContent = typo(s.id === "montreal" ? "Montréal" : s.n);
     if (s.alt) { var ta = svgEl("text", { "class": "vmp__alt", x: s.fx, y: yN + 14, "text-anchor": "middle" }, g); ta.textContent = s.alt; }
   });
-  [["lac Saint-Laurent", 617, 6], ["lac Saint-François", 738, 4], ["lac Saint-Louis", 845, 2], ["bassin de\nLa Prairie", 902, 1]].forEach(function (l) {
-    var t = svgEl("text", { "class": "vmp__nom-lac", x: l[1], y: Y(NIV[l[2]]) - 17, "text-anchor": "middle" }, gSec);
+  [["lac Saint-Laurent", 617, 6], ["lac Saint-François", 738, 4], ["lac Saint-Louis", 845, 2], ["bassin de\nLa Prairie", 905, 1]].forEach(function (l) {
+    var t = svgEl("text", { "class": "vmp__nom-lac", x: l[1], y: Y(NIV[l[2]]) - (l[2] === 1 ? 46 : 17), "text-anchor": "middle" }, gSec);
     l[0].split("\n").forEach(function (li, j) { var ts = svgEl("tspan", { x: l[1], dy: j ? "1.1em" : (l[0].indexOf("\n") >= 0 ? "-.55em" : "0") }, t); ts.textContent = typo(li); });
   });
   var GE = {};

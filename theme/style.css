@@ -623,6 +623,9 @@ body[data-plein-ecran="on"] { overflow: hidden; }
   .texte section.est-plein-ecran > [class$="__entete"] > .plein-ecran,
   .texte section.est-plein-ecran > [class$="__entete"] > .entete-actions { margin-left: auto; }
   .texte section[data-reinitialiser] > [class$="__entete"] > [class$="__consigne"] { text-align: left; }
+  /* Sans bouton Réinitialiser, même rangement : la consigne à gauche, le bouton à droite. */
+  .texte section[id] > [class$="__entete"] > [class$="__consigne"] { margin-left: 0; }
+  .texte section[id] > [class$="__entete"] > .plein-ecran { margin-left: auto; }
 }
 @media print { .plein-ecran, .reinitialiser { display: none; } }
 
