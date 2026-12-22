@@ -526,7 +526,7 @@ Bâtir sur un sol qui dégèle
    dans la fiche précédente. Qu'ont-elles en commun?
 :::
 
-## Les noms qui reviennent
+## Les noms de lieux autochtones
 
 La toponymie, c'est-à-dire l'ensemble des noms de lieux, raconte qui a nommé le
 territoire. Depuis sa création en 1977, la Commission de toponymie du Québec inventorie
