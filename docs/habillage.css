@@ -117,6 +117,11 @@ html[data-sombre="on"] .declencheur { background: #fff; color: #1E2A3E; }
 .bandeau__interieur { position: static; }
 .menu__volet { position: absolute; left: 0; right: 0; top: 100%; background: var(--surface); color: var(--encre); border-top: 1px solid var(--trait); border-bottom: 4px solid var(--matiere); box-shadow: 0 22px 40px -12px rgba(30,42,62,.28); visibility: hidden; opacity: 0; transition: opacity .14s, visibility 0s .14s; }
 .menu:hover .menu__volet, .menu:focus-within .menu__volet { visibility: visible; opacity: 1; transition: opacity .16s .1s, visibility 0s .1s; }
+/* Les liens occupent toute la hauteur du bandeau : le curseur descend dans le menu sans traverser
+   de vide, et une fermeture légèrement retardée pardonne un petit écart de la souris. */
+@media (min-width: 62.01rem) { .matieres { align-self: stretch; } .matieres__lien { height: auto; } }
+.menu:not(:hover):not(:focus-within) .menu__volet { transition: opacity .14s .12s, visibility 0s .26s; }
+.menu:hover .menu__volet { z-index: 1; }
 .menu__interieur { display: grid; gap: 0 2rem; padding: 1.1rem 1.5rem 1.2rem; }
 .menu--histoire .menu__interieur { grid-template-columns: 1fr 1fr; }
 .menu--histoire .menu__groupe ul { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(3, auto); gap: .3rem .8rem; }
