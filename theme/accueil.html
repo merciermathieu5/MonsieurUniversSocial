@@ -11,10 +11,6 @@
       présentés de la même façon d'une fiche à l'autre : le contexte, les concepts,
       les grandes idées et des questions pour vérifier ta compréhension.
     </p>
-    <p class="ouverture__acces">
-      <a href="{{ base }}/ressources{{ ext }}">Ressources pédagogiques</a>
-      <span>Des questionnaires interactifs et d'autres ressources, classés par matière et par thème.</span>
-    </p>
     <div class="ouverture__portes">
       {% for cle, s in sections.items() %}
       <div class="porte porte--{{ s.couleur }}" data-couleur="{{ s.couleur }}">
