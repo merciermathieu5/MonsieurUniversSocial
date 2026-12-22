@@ -224,6 +224,20 @@ html[data-sombre="on"] .porte { background: var(--matiere-voile); } html[data-so
   [data-accueil="a"] .porte__fiches { display: block; } [data-accueil="b"] .porte { min-height: 15rem; } .ouverture__titre { font-size: 2.4rem !important; }
   .texte { padding: .8rem 1.1rem 2rem 1.6rem; border-radius: 0; border-width: 0; } .texte h2, .texte > h2:first-child { margin-left: -1.6rem; margin-right: -1.1rem; padding-left: 1.6rem; padding-right: 1.1rem; border-radius: 0; } .colonnes, .page__corps { padding: 0; }
 }
+/* Accueil : les deux matières sont deux cartes, détachées l'une de l'autre et du haut de la page. */
+@media (min-width: 62.01rem) {
+  [data-accueil="a"] .ouverture__interieur { padding: .7rem 1.5rem 1.6rem; grid-template-rows: auto auto auto; row-gap: 0; }
+  [data-accueil="a"] .ouverture__titre { grid-column: 1; grid-row: 1; align-self: end; font-size: clamp(1.9rem, 2.7vw, 3.2rem); text-wrap: balance; }
+  [data-accueil="a"] .ouverture__texte { grid-column: 1; grid-row: 2; align-self: start; max-width: 84rem; padding: .5rem 0 1.5rem; }
+  /* Le personnage est posé en entier sur le bord de la carte Géographie, tourné vers le texte. */
+  [data-accueil="a"] .mascotte { position: static; grid-column: 2; grid-row: 1 / 3; align-self: end; height: 11.2rem; margin: 0 3.5rem -3px 0; }
+  [data-accueil="a"] .ouverture__portes { grid-row: 3; margin: 0; gap: 1.6rem; min-height: calc(100vh - 17rem); }
+  [data-accueil="a"] .porte__texte { min-height: 2.8em; }
+  [data-accueil="a"] .porte__fiches { grid-template-rows: repeat(4, minmax(3.7rem, auto)); }
+  [data-accueil="a"] .porte__fiches a { height: 100%; }
+}
+[data-accueil="a"] .porte { border-radius: 16px; box-shadow: 0 6px 22px rgba(26, 39, 62, .18); }
+@media (max-width: 62rem) { .page--accueil[data-accueil="a"] .ouverture__portes { margin: 1.2rem 0 0 !important; gap: 1.1rem; } }
 html[data-sombre="on"] .encadre--note { background: #3A3120; border-color: #5C4D2E; } html[data-sombre="on"] .encadre--note .encadre__titre { color: #F2C255; }
 body[data-classe="on"] .texte h2, body[data-classe="on"] .texte > h2:first-child { margin-inline: -3rem; padding-inline: 3rem; border-radius: 0; }
 body[data-classe="on"] .texte > h2:first-child { margin-top: -2.5rem; border-radius: 12px 12px 0 0; }
@@ -274,17 +288,3 @@ body[data-classe="on"] .declencheur--parcours { display: none; }
   body:not([data-sommaire="ouvert"]) .frise { position: relative; z-index: 45; }
   body:not([data-sommaire="ouvert"]) .bandeau { z-index: 46; }
 }
-/* Accueil : les deux matières sont deux cartes, détachées l'une de l'autre et du haut de la page. */
-@media (min-width: 62.01rem) {
-  [data-accueil="a"] .ouverture__interieur { padding: .7rem 1.5rem 1.6rem; grid-template-rows: auto auto auto; row-gap: 0; }
-  [data-accueil="a"] .ouverture__titre { grid-column: 1; grid-row: 1; align-self: end; }
-  [data-accueil="a"] .ouverture__texte { grid-column: 1; grid-row: 2; align-self: start; max-width: 84rem; padding: .5rem 0 1.5rem; }
-  /* Le personnage est posé en entier sur le bord de la carte Géographie, tourné vers le texte. */
-  [data-accueil="a"] .mascotte { position: static; grid-column: 2; grid-row: 1 / 3; align-self: end; height: 11.2rem; margin: 0 3.5rem -3px 0; }
-  [data-accueil="a"] .ouverture__portes { grid-row: 3; margin: 0; gap: 1.6rem; min-height: calc(100vh - 17rem); }
-  [data-accueil="a"] .porte__texte { min-height: 2.8em; }
-  [data-accueil="a"] .porte__fiches { grid-template-rows: repeat(4, minmax(3.7rem, auto)); }
-  [data-accueil="a"] .porte__fiches a { height: 100%; }
-}
-[data-accueil="a"] .porte { border-radius: 16px; box-shadow: 0 6px 22px rgba(26, 39, 62, .18); }
-@media (max-width: 62rem) { .page--accueil[data-accueil="a"] .ouverture__portes { margin: 1.2rem 0 0 !important; gap: 1.1rem; } }
