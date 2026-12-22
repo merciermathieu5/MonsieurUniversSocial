@@ -36,15 +36,15 @@ body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: va
 main { max-width: 62rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
 h1 { font-size: 1.35rem; letter-spacing: -.01em; margin: 0 0 .2rem; }
 .sous-titre { margin: 0 0 1.4rem; color: var(--encre-doux); font-size: .95rem; }
-.panneau { background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 1.1rem 1.2rem; margin: 0 0 1rem; }
+.panneau { background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: 1.1rem 1.2rem; margin: 0 0 1rem; }
 .panneau h2 { font-size: 1rem; margin: 0 0 .6rem; }
 label { display: block; font-size: .82rem; color: var(--encre-doux); margin: .6rem 0 .15rem; font-family: system-ui, sans-serif; letter-spacing: .02em; }
 input[type="text"], input[type="url"], input[type="password"], input[type="search"], select {
   width: 100%; font-family: system-ui, sans-serif; font-size: .95rem; color: var(--encre);
-  background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .45rem .6rem;
+  background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem .6rem;
 }
 input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-button { font-family: system-ui, sans-serif; font-weight: 600; font-size: .88rem; border-radius: 100px;
+button { font-family: system-ui, sans-serif; font-weight: 600; font-size: .88rem; border-radius: 0;
   padding: .45rem 1.1rem; cursor: pointer; border: 1px solid var(--accent-fonce);
   background: var(--accent-fonce); color: #fff; transition: background .15s; }
 button:hover { background: var(--accent); }
@@ -56,7 +56,7 @@ button[disabled] { opacity: .45; cursor: not-allowed; }
 .rangee { display: flex; gap: .8rem; flex-wrap: wrap; align-items: end; }
 .rangee > div { flex: 1 1 12rem; }
 .rangee > .etroit { flex: 0 1 9rem; }
-.message { padding: .7rem .9rem; border-radius: var(--rayon); font-size: .9rem; margin: 0 0 1rem;
+.message { padding: .7rem .9rem; border-radius: 0; font-size: .9rem; margin: 0 0 1rem;
   font-family: system-ui, sans-serif; display: none; }
 .message.visible { display: block; }
 .message--erreur { background: #f6e4e2; border: 1px solid var(--alerte); color: var(--alerte); }
@@ -69,7 +69,7 @@ td { padding: .45rem .5rem; border-bottom: 1px solid var(--trait); vertical-alig
 tr.modifie td { background: #fdf6de; }
 tr.nouveau td { background: #e9f2e6; }
 td .type { display: inline-block; font-family: system-ui, sans-serif; font-size: .62rem; letter-spacing: .07em;
-  text-transform: uppercase; color: #fff; background: var(--encre-pale); border-radius: 100px; padding: .12rem .55rem; }
+  text-transform: uppercase; color: #fff; background: var(--encre-pale); border-radius: 0; padding: .12rem .55rem; }
 td .type--kahoot { background: #5B3A8A; }
 td .type--cahier-de-l-eleve { background: #8A5A1E; }
 td .type--jeu-serieux { background: #17605F; }
@@ -78,7 +78,7 @@ td .adresse { display: block; font-family: ui-monospace, monospace; font-size: .
   word-break: break-all; max-width: 26rem; }
 td.actions { white-space: nowrap; text-align: right; }
 td.actions button { padding: .25rem .7rem; font-size: .78rem; }
-.barre-etat { position: sticky; bottom: 0; background: var(--accent-fonce); color: #fff; border-radius: var(--rayon);
+.barre-etat { position: sticky; bottom: 0; background: var(--accent-fonce); color: #fff; border-radius: 0;
   padding: .7rem 1rem; display: none; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
   font-family: system-ui, sans-serif; font-size: .9rem; box-shadow: 0 -2px 12px rgba(0,0,0,.15); }
 .barre-etat.visible { display: flex; }
@@ -88,7 +88,7 @@ td.actions button { padding: .25rem .7rem; font-size: .78rem; }
 .filtres select, .filtres input { width: auto; flex: 0 1 auto; }
 .filtres input[type="search"] { flex: 1 1 12rem; }
 .aide { font-size: .82rem; color: var(--encre-doux); font-family: system-ui, sans-serif; margin: .5rem 0 0; }
-.aide code { font-family: ui-monospace, monospace; font-size: .78rem; background: var(--surface-2); padding: .05rem .3rem; border-radius: 3px; }
+.aide code { font-family: ui-monospace, monospace; font-size: .78rem; background: var(--surface-2); padding: .05rem .3rem; border-radius: 0; }
 [hidden] { display: none !important; }
 </style>
 </head>

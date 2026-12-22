@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=68daf21c">
-<link rel="stylesheet" href="/habillage.css?v=68daf21c">
+<link rel="stylesheet" href="/style.css?v=c2cbb146">
+<link rel="stylesheet" href="/habillage.css?v=c2cbb146">
 </head>
 <body data-accueil="a" class="page--libre">
 
@@ -132,14 +132,14 @@ sur le titre, si tu sais déjà ce que tu cherches. Un bouton ouvre la ressource
 dans un nouvel onglet, sur le site de son fournisseur.</p>
 <section class="res" id="ressources" aria-label="Répertoire des ressources pédagogiques">
 <style>
-.res { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.res { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .res .res__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .res .res__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .res__compte { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .res__reglages { padding: 1rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); display: grid; gap: .75rem; }
 .res__rangee { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .res__etiquette { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); flex: 0 0 5.5rem; }
-.res__filtre { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .85rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.res__filtre { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .85rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 .res__filtre:hover:not([disabled]) { border-color: var(--matiere); }
 .res__filtre[disabled] { opacity: .42; cursor: not-allowed; }
 .res__grain { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .4rem; vertical-align: 0; }
@@ -148,22 +148,22 @@ dans un nouvel onglet, sur le site de son fournisseur.</p>
 .res__grain--jeu-serieux { background: #17605F; }
 .res__filtre[aria-pressed="true"] .res__grain { outline: 1px solid rgba(255,255,255,.7); }
 .res__filtre[aria-pressed="true"] { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
-.res__recherche { font-family: var(--corps); font-size: .95rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .4rem .7rem; min-width: 14rem; flex: 1 1 14rem; }
+.res__recherche { font-family: var(--corps); font-size: .95rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .7rem; min-width: 14rem; flex: 1 1 14rem; }
 .res__recherche:focus { outline: 2px solid var(--matiere); outline-offset: 1px; }
 .res__grille { list-style: none; margin: 0; padding: 1.1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .75rem; }
 .res .res__grille > li::marker { content: ""; }
 .res .res__grille > li::before { content: none; display: none; }
-.res__carte { list-style: none; margin: 0; display: flex; flex-direction: column; gap: .3rem; background: var(--surface-2); border: 1px solid var(--trait); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .85rem .95rem .8rem; }
+.res__carte { list-style: none; margin: 0; display: flex; flex-direction: column; gap: .3rem; background: var(--surface-2); border: 1px solid var(--trait); border-top: 3px solid var(--matiere); border-radius: 0; padding: .85rem .95rem .8rem; }
 .res__carte::marker { content: ""; }
 .res__haut { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
-.res__type { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: #fff; background: var(--matiere-fonce); border-radius: 100px; padding: .15rem .6rem; }
+.res__type { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: #fff; background: var(--matiere-fonce); border-radius: 0; padding: .15rem .6rem; }
 /* Une couleur par famille de ressource. Ni le bleu de l'histoire ni le vert de
    la géographie : la famille n'est pas la matière, et les confondre ferait
    croire qu'un cahier n'existe que d'un côté. */
 .res__type--kahoot { background: #5B3A8A; }
 .res__type--cahier-de-l-eleve { background: #8A5A1E; }
 .res__type--jeu-serieux { background: #17605F; }
-.res__menu { font-family: var(--corps); font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .38rem .6rem; max-width: 22rem; }
+.res__menu { font-family: var(--corps); font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .6rem; max-width: 22rem; }
 .res__menu:focus { outline: 2px solid var(--matiere); outline-offset: 1px; }
 .res__couple { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .res__couple[hidden] { display: none; }
@@ -172,7 +172,7 @@ dans un nouvel onglet, sur le site de son fournisseur.</p>
 .res__fiche { display: block; font-size: .84rem; line-height: 1.4; color: var(--encre-doux); }
 .res__note { display: block; font-size: .86rem; line-height: 1.4; color: var(--encre); }
 .res__pied { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin-top: .5rem; }
-.res .res__bouton { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: #fff; background: var(--matiere-fonce); border: 1px solid var(--matiere-fonce); border-radius: 100px; padding: .4rem 1rem; text-decoration: none; transition: background .15s; }
+.res .res__bouton { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: #fff; background: var(--matiere-fonce); border: 1px solid var(--matiere-fonce); border-radius: 0; padding: .4rem 1rem; text-decoration: none; transition: background .15s; }
 .res .res__bouton:hover { background: var(--matiere); text-decoration: none; }
 .res .res__lien { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--encre-doux); text-decoration: underline; text-underline-offset: 2px; }
 .res .res__lien:hover { color: var(--matiere); }
@@ -652,7 +652,7 @@ verras la différence sur ton résultat.</p>
   </div>
 </footer>
 
-<script src="/page.js?v=68daf21c" defer></script>
+<script src="/page.js?v=c2cbb146" defer></script>
 
 </body>
 </html>

@@ -9,15 +9,15 @@
   <text class="ne-t ne-n" x="8" y="22">VERS -3500</text>
   <text class="ne-t ne-n" x="350" y="22">PEU APRÈS</text>
   <text class="ne-t ne-n" x="692" y="22">VERS -2800</text>
-  <rect x="8" y="36" width="300" height="64" rx="4" fill="var(--bloc)"/>
+  <rect x="8" y="36" width="300" height="64" fill="var(--bloc)"/>
   <text class="ne-t ne-e" x="158" y="62" text-anchor="middle">On compte les biens</text>
   <text class="ne-t ne-e" x="158" y="84" text-anchor="middle">et on garde une trace</text>
   <path d="M318 68 h24 l-10 -9 M342 68 l-10 9" stroke="var(--bloc)" stroke-width="2.5" fill="none"/>
-  <rect x="350" y="36" width="300" height="64" rx="4" fill="var(--bloc)"/>
+  <rect x="350" y="36" width="300" height="64" fill="var(--bloc)"/>
   <text class="ne-t ne-e" x="500" y="62" text-anchor="middle">On dessine des pictogrammes :</text>
   <text class="ne-t ne-e" x="500" y="84" text-anchor="middle">un dessin pour chaque chose</text>
   <path d="M660 68 h24 l-10 -9 M684 68 l-10 9" stroke="var(--bloc)" stroke-width="2.5" fill="none"/>
-  <rect x="692" y="36" width="300" height="64" rx="4" fill="var(--bloc)"/>
+  <rect x="692" y="36" width="300" height="64" fill="var(--bloc)"/>
   <text class="ne-t ne-e" x="842" y="62" text-anchor="middle">On trace le cunéiforme :</text>
   <text class="ne-t ne-e" x="842" y="84" text-anchor="middle">des signes en coin, au calame</text>
   <text class="ne-t ne-d" x="8" y="132">Les marques sont imprimées dans</text>

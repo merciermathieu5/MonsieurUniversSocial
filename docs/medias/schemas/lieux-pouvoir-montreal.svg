@@ -16,7 +16,7 @@
   <line x1="625" y1="48" x2="625" y2="262" stroke="var(--schema-trait)"/>
   <line x1="855" y1="48" x2="855" y2="262" stroke="var(--schema-trait)"/>
 
-  <rect x="40" y="52" width="330" height="56" rx="5" fill="var(--schema-accent)"/>
+  <rect x="40" y="52" width="330" height="56" fill="var(--schema-accent)"/>
   <text class="lp-t lp-b1" x="205" y="76" text-anchor="middle">Le pouvoir politique</text>
   <text class="lp-t lp-b1" x="205" y="94" text-anchor="middle">et administratif</text>
   <text class="lp-t lp-a" x="395" y="72">Les décisions publiques</text>
@@ -26,7 +26,7 @@
   <text class="lp-t lp-a" x="870" y="72">Le siège de l'OACI,</text>
   <text class="lp-t lp-a" x="870" y="91">depuis 1946.</text>
 
-  <rect x="40" y="128" width="330" height="56" rx="5" fill="var(--schema-cle)"/>
+  <rect x="40" y="128" width="330" height="56" fill="var(--schema-cle)"/>
   <text class="lp-t lp-b2" x="205" y="152" text-anchor="middle">Le pouvoir économique</text>
   <text class="lp-t lp-b2" x="205" y="170" text-anchor="middle">et financier</text>
   <text class="lp-t lp-a" x="395" y="148">L'argent, les entreprises</text>
@@ -36,7 +36,7 @@
   <text class="lp-t lp-a" x="870" y="148">La tour de la Bourse,</text>
   <text class="lp-t lp-a" x="870" y="167">la Banque Nationale.</text>
 
-  <rect x="40" y="204" width="330" height="56" rx="5" fill="var(--bloc)"/>
+  <rect x="40" y="204" width="330" height="56" fill="var(--bloc)"/>
   <text class="lp-t lp-b3" x="205" y="228" text-anchor="middle">Le pouvoir culturel</text>
   <text class="lp-t lp-b3" x="205" y="246" text-anchor="middle">et de savoirs</text>
   <text class="lp-t lp-a" x="395" y="224">La culture, la recherche</text>

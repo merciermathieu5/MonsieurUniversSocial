@@ -9,14 +9,14 @@
     .ea-j { fill: none; stroke: var(--schema-accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 
-  <rect x="30" y="30" width="500" height="350" rx="6" fill="var(--bloc-pale)" opacity="0.35"/>
-  <rect x="570" y="30" width="500" height="280" rx="6" fill="var(--matiere-voile)"/>
+  <rect x="30" y="30" width="500" height="350" fill="var(--bloc-pale)" opacity="0.35"/>
+  <rect x="570" y="30" width="500" height="280" fill="var(--matiere-voile)"/>
 
   <text class="ea-t ea-c" x="52" y="60">Ce que le Québec doit importer</text>
   <text class="ea-t ea-c" x="592" y="60">Ce qu'il exporte</text>
 
   <g transform="translate(54,84)">
-    <rect class="ea-i" x="2" y="4" width="22" height="18" rx="2"/>
+    <rect class="ea-i" x="2" y="4" width="22" height="18"/>
     <path class="ea-i" d="M9 4V22 M16 4V22 M2 13H24"/>
   </g>
   <text class="ea-t ea-n" x="100" y="99">Le chocolat, le cacao et le sucre</text>

@@ -10,13 +10,13 @@
     .va-fleche { stroke: var(--schema-trait); stroke-width: 2.5; fill: none; }
     .va-pointe { fill: var(--schema-trait); }
   </style>
-  <rect x="370" y="40" width="360" height="52" rx="5" fill="var(--schema-accent)"/>
+  <rect x="370" y="40" width="360" height="52" fill="var(--schema-accent)"/>
   <text class="va-t va-r" x="550" y="72" text-anchor="middle">Le roi, suzerain suprême</text>
-  <rect x="370" y="150" width="360" height="52" rx="5" fill="var(--bloc)"/>
+  <rect x="370" y="150" width="360" height="52" fill="var(--bloc)"/>
   <text class="va-t va-g" x="550" y="182" text-anchor="middle">Les grands seigneurs</text>
-  <rect x="370" y="260" width="360" height="52" rx="5" fill="var(--bloc-pale)"/>
+  <rect x="370" y="260" width="360" height="52" fill="var(--bloc-pale)"/>
   <text class="va-t va-p" x="550" y="292" text-anchor="middle">Les petits seigneurs et les chevaliers</text>
-  <rect x="370" y="370" width="360" height="52" rx="5" fill="var(--matiere-voile)"/>
+  <rect x="370" y="370" width="360" height="52" fill="var(--matiere-voile)"/>
   <text class="va-t va-c" x="550" y="402" text-anchor="middle">Les paysans, ou censitaires</text>
   <line class="va-fleche" x1="300" y1="96" x2="300" y2="140"/>
   <polygon class="va-pointe" points="300,150 294,138 306,138"/>

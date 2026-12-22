@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=68daf21c">
-<link rel="stylesheet" href="/habillage.css?v=68daf21c">
+<link rel="stylesheet" href="/style.css?v=c2cbb146">
+<link rel="stylesheet" href="/habillage.css?v=c2cbb146">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -442,7 +442,7 @@ explorateur pour voir son itinéraire étape par étape.</p>
 <style>
 .exa { --exa-mer: #D5E3EE; --exa-terre: #F4EEDF; --exa-ctx: #E2E2DB; --exa-cote: #8BA5BD; --exa-fleuve: #5B8CBE; --exa-lac: #B2CFE7; --exa-front: #C8B999;
   --exa-niger: #A8661A; --exa-nil: #0E7A72; --exa-congo: #B1262F; --exa-attenue: #B3AA99; --exa-halo: #FBF8F1; --exa-repere: #4B4A45;
-  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: exa / inline-size; }
+  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: exa / inline-size; }
 html[data-sombre="on"] .exa { --exa-mer: #142231; --exa-terre: #2E3843; --exa-ctx: #222A33; --exa-cote: #577391; --exa-fleuve: #5F8FC2; --exa-lac: #22415E; --exa-front: #4F5964;
   --exa-niger: #E8A54A; --exa-nil: #4FC5B8; --exa-congo: #F27C70; --exa-attenue: #66717D; --exa-halo: #18212B; --exa-repere: #C9CED4; }
 .exa [data-g="niger"] { --exa-g: var(--exa-niger); }
@@ -490,9 +490,9 @@ html[data-sombre="on"] .exa .exa__consigne { color: var(--encre-pale); }
 .exa__marqueur { fill: var(--exa-halo); stroke: var(--exa-g); stroke-width: 2px; vector-effect: non-scaling-stroke; cursor: pointer; }
 .exa__marqueur.est-actif { fill: var(--exa-g); }
 .exa__marque-nom { font-family: var(--titre); font-weight: 700; font-size: calc(var(--k) * 12.5px); fill: var(--encre); paint-order: stroke; stroke: var(--exa-halo); stroke-width: calc(var(--k) * 3.6px); stroke-linejoin: round; pointer-events: none; }
-.exa__bulle { position: absolute; z-index: 3; pointer-events: none; max-width: 15rem; padding: .3rem .55rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--trait); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); opacity: 0; transform: translate(-50%, calc(-100% - 10px)); transition: opacity .15s ease; }
+.exa__bulle { position: absolute; z-index: 3; pointer-events: none; max-width: 15rem; padding: .3rem .55rem; border-radius: 0; background: var(--surface); border: 1px solid var(--trait); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); opacity: 0; transform: translate(-50%, calc(-100% - 10px)); transition: opacity .15s ease; }
 .exa__bulle.est-visible { opacity: 1; }
-.exa .exa__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.exa .exa__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .exa .exa__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .exa:not(.est-plein-ecran) .exa__replier { display: none; }
 .exa__temps { display: grid; grid-template-columns: auto minmax(0, 1fr) 8.6rem; align-items: center; gap: .3rem 1rem; padding: .7rem 1.2rem .8rem; border-top: 1px solid var(--trait); background: var(--surface); }
@@ -515,21 +515,21 @@ html[data-sombre="on"] .exa__marques i.est-passe { background: var(--matiere); }
 .exa__lecture { border-top: 1px solid var(--trait); background: var(--surface); }
 .exa__lecture-interieur { display: flex; flex-direction: column; min-height: 0; }
 .exa__choix { padding: .9rem 1.2rem .8rem; border-bottom: 1px solid var(--trait); background: var(--fond-creux, var(--surface-2)); display: grid; gap: .55rem; }
-.exa .exa__ensemble { justify-self: start; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .32rem .9rem; border-radius: 100px; border: 1px solid var(--trait); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__ensemble { justify-self: start; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .32rem .9rem; border-radius: 0; border: 1px solid var(--trait); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__ensemble[aria-pressed="true"] { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .exa .exa__ensemble[aria-pressed="true"] { background: var(--matiere); border-color: var(--matiere); color: var(--fond); }
 .exa__groupe { display: grid; gap: .3rem; }
 .exa .exa__groupe-nom { display: flex; align-items: center; gap: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); }
-.exa__trait { display: inline-block; width: 1.4rem; height: 3px; border-radius: 2px; background: var(--exa-g); }
+.exa__trait { display: inline-block; width: 1.4rem; height: 3px; border-radius: 0; background: var(--exa-g); }
 .exa__boutons { display: flex; flex-wrap: wrap; gap: .35rem; }
-.exa .exa__bouton { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; padding: .3rem .75rem .3rem .65rem; border-radius: 100px; border: 1px solid var(--trait); border-left: 4px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__bouton { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; padding: .3rem .75rem .3rem .65rem; border-radius: 0; border: 1px solid var(--trait); border-left: 4px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__bouton:hover { background: var(--matiere-voile); }
 .exa .exa__bouton[aria-pressed="true"] { background: var(--exa-g); border-color: var(--exa-g); color: #fff; }
 html[data-sombre="on"] .exa .exa__bouton[aria-pressed="true"] { color: #10161C; }
 .exa__vue { padding: 1.1rem 1.2rem 1.3rem; }
 .exa .exa__intro { font-size: 1rem; line-height: 1.6; color: var(--encre); }
 .exa__blocs { display: grid; gap: .7rem; margin-top: 1rem; }
-.exa__bloc { padding: .7rem .9rem; border-radius: var(--rayon); background: var(--matiere-voile); }
+.exa__bloc { padding: .7rem .9rem; border-radius: 0; background: var(--matiere-voile); }
 .exa .exa__bloc-titre { display: block; font-family: var(--titre); font-weight: 700; font-size: .86rem; color: var(--matiere-fonce); margin-bottom: .15rem; }
 html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa .exa__bloc p { font-size: .92rem; line-height: 1.55; color: var(--encre); }
@@ -541,11 +541,11 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa__infos div { padding-left: .7rem; border-left: 3px solid var(--exa-g); }
 .exa__infos dt { font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
 .exa__infos dd { margin: .05rem 0 0; font-size: .92rem; line-height: 1.5; color: var(--encre); }
-.exa .exa__suivre { margin-top: .9rem; display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .38rem .95rem; border-radius: 100px; border: 1px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__suivre { margin-top: .9rem; display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .38rem .95rem; border-radius: 0; border: 1px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__suivre svg { width: .7rem; height: .7rem; fill: var(--exa-g); }
 .exa .exa__suivre:hover { background: var(--matiere-voile); }
-.exa__voyage { margin-top: .6rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
-.exa .exa__voyage-titre { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; text-align: left; padding: .55rem .8rem; border: 0; border-radius: var(--rayon); background: none; cursor: pointer; font-family: var(--titre); font-weight: 700; font-size: .9rem; line-height: 1.3; color: var(--encre); }
+.exa__voyage { margin-top: .6rem; border: 1px solid var(--trait); border-radius: 0; }
+.exa .exa__voyage-titre { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; text-align: left; padding: .55rem .8rem; border: 0; border-radius: 0; background: none; cursor: pointer; font-family: var(--titre); font-weight: 700; font-size: .9rem; line-height: 1.3; color: var(--encre); }
 .exa .exa__voyage-titre:hover { background: var(--matiere-voile); }
 .exa .exa__voyage-titre::after { content: ""; flex: none; width: .5rem; height: .5rem; border-right: 2px solid var(--exa-g); border-bottom: 2px solid var(--exa-g); transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s ease; }
 .exa .exa__voyage-titre[aria-expanded="true"]::after { transform: rotate(-135deg) translate(-2px, -2px); }
@@ -553,7 +553,7 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa__voyage .exa__etapes[hidden] { display: none; }
 .exa__etapes { display: grid; gap: .1rem; border-left: 2px solid var(--trait); margin-left: .3rem; }
 .exa__voyage[data-pointille="1"] .exa__etapes { border-left-style: dashed; }
-.exa .exa__etape { position: relative; display: block; width: 100%; text-align: left; font-family: var(--corps); font-size: 1rem; line-height: 1.5; padding: .35rem .5rem .4rem 1rem; border: 0; border-radius: 0 6px 6px 0; background: none; color: var(--encre); cursor: pointer; }
+.exa .exa__etape { position: relative; display: block; width: 100%; text-align: left; font-family: var(--corps); font-size: 1rem; line-height: 1.5; padding: .35rem .5rem .4rem 1rem; border: 0; border-radius: 0; background: none; color: var(--encre); cursor: pointer; }
 .exa .exa__etape::before { content: ""; position: absolute; left: -.42rem; top: .7rem; width: .62rem; height: .62rem; border-radius: 50%; background: var(--surface); border: 2px solid var(--exa-g); }
 .exa .exa__etape:hover { background: var(--matiere-voile); }
 .exa .exa__etape[aria-current="true"] { background: var(--matiere-voile); }
@@ -561,7 +561,7 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa .exa__date { display: block; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
 .exa .exa__lieu { display: block; font-family: var(--titre); font-weight: 700; font-size: .86rem; line-height: 1.3; }
 .exa .exa__texte { display: block; font-size: .9rem; line-height: 1.5; color: var(--encre); }
-.exa__change { margin-top: 1.1rem; padding: .7rem .9rem; border-radius: var(--rayon); background: var(--matiere-voile); }
+.exa__change { margin-top: 1.1rem; padding: .7rem .9rem; border-radius: 0; background: var(--matiere-voile); }
 .exa .exa__change p { font-size: .92rem; line-height: 1.55; }
 .exa .exa__source { margin: 0; padding: .6rem 1.2rem .85rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.55; color: var(--encre-pale); border-top: 1px solid var(--trait); }
 .exa .exa__source span { display: block; }
@@ -1087,25 +1087,25 @@ d'un territoire étranger, dont il exploite la population et les ressources.</p>
     .mo-l { stroke: var(--schema-trait); stroke-width: 2; fill: none; }
   </style>
 
-  <rect x="20" y="40" width="250" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="20" y="40" width="250" height="120" fill="var(--bloc-pale)"/>
   <text class="mo-t mo-h" x="145" y="76" text-anchor="middle">Le facteur économique</text>
   <text class="mo-t mo-e" x="145" y="104" text-anchor="middle">Les industries européennes</text>
   <text class="mo-t mo-e" x="145" y="124" text-anchor="middle">importent du caoutchouc,</text>
   <text class="mo-t mo-e" x="145" y="144" text-anchor="middle">du coton et des métaux.</text>
 
-  <rect x="290" y="40" width="250" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="290" y="40" width="250" height="120" fill="var(--bloc-pale)"/>
   <text class="mo-t mo-h" x="415" y="76" text-anchor="middle">Le facteur politique</text>
   <text class="mo-t mo-e" x="415" y="104" text-anchor="middle">Les États rivalisent pour</text>
   <text class="mo-t mo-e" x="415" y="124" text-anchor="middle">le nombre de colonies et</text>
   <text class="mo-t mo-e" x="415" y="144" text-anchor="middle">les points stratégiques.</text>
 
-  <rect x="560" y="40" width="250" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="560" y="40" width="250" height="120" fill="var(--bloc-pale)"/>
   <text class="mo-t mo-h" x="685" y="76" text-anchor="middle">Le facteur technique</text>
   <text class="mo-t mo-e" x="685" y="104" text-anchor="middle">Bateaux à vapeur, chemins</text>
   <text class="mo-t mo-e" x="685" y="124" text-anchor="middle">de fer, quinine et armes</text>
   <text class="mo-t mo-e" x="685" y="144" text-anchor="middle">à répétition.</text>
 
-  <rect x="830" y="40" width="250" height="120" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="830" y="40" width="250" height="120" fill="var(--bloc-pale)"/>
   <text class="mo-t mo-h" x="955" y="76" text-anchor="middle">Le facteur idéologique</text>
   <text class="mo-t mo-e" x="955" y="104" text-anchor="middle">La mission civilisatrice et</text>
   <text class="mo-t mo-e" x="955" y="124" text-anchor="middle">le darwinisme social sont</text>
@@ -1119,7 +1119,7 @@ d'un territoire étranger, dont il exploite la population et les ressources.</p>
   <path class="mo-l" d="M 550 230 L 550 288"/>
   <path d="M 538 288 L 562 288 L 550 306 Z" fill="var(--schema-trait)"/>
 
-  <rect x="20" y="310" width="1060" height="86" rx="6" fill="var(--bloc)"/>
+  <rect x="20" y="310" width="1060" height="86" fill="var(--bloc)"/>
   <text class="mo-t mo-r" x="550" y="348" text-anchor="middle">La course au partage de l'Afrique</text>
   <text class="mo-t mo-s" x="550" y="376" text-anchor="middle">En 1884, l'Europe occupe environ le cinquième du continent. En 1913, tout sauf deux États.</text>
 </svg>
@@ -1199,7 +1199,7 @@ plus tard, il ne leur échappe presque plus rien.</p>
 .paf { --paf-mer: #CFE0EE; --paf-terre: #F7F2E7; --paf-ctx: #E3E5E0; --paf-cote: #7C9FC0; --paf-fleuve: #6E9DCB; --paf-lac: #AFCDE8; --paf-halo: #FBFBF8; --paf-or: #8C6209; --paf-droite: #C2410C;
   --paf-fr: #A9C4EC; --paf-fr-t: #3A6BB5; --paf-gb: #F1B0A8; --paf-gb-t: #B8463B; --paf-de: #CDBFA8; --paf-de-t: #6B5940; --paf-be: #F4DA7A; --paf-be-t: #9A7A12;
   --paf-pt: #A8D8A6; --paf-pt-t: #33803A; --paf-it: #CDB4E6; --paf-it-t: #7A4DAE; --paf-es: #F7C58A; --paf-es-t: #B0640E; --paf-ot: #D2D5DA; --paf-ot-t: #7D8591;
-  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: paf / inline-size; }
+  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: paf / inline-size; }
 html[data-sombre="on"] .paf { --paf-mer: #13202D; --paf-terre: #34404D; --paf-ctx: #222C37; --paf-cote: #56708D; --paf-fleuve: #4F7AA6; --paf-lac: #1F3A55; --paf-halo: #18222D; --paf-or: #E5AC44; --paf-droite: #FB923C;
   --paf-fr: #2E4A70; --paf-fr-t: #8FB4E6; --paf-gb: #6A3530; --paf-gb-t: #F09A90; --paf-de: #4E4537; --paf-de-t: #C7B597; --paf-be: #66561C; --paf-be-t: #EDCD5C;
   --paf-pt: #2E5A31; --paf-pt-t: #8FD08D; --paf-it: #4D3A66; --paf-it-t: #C8A8EE; --paf-es: #6E4A1E; --paf-es-t: #F2B46A; --paf-ot: #3E434B; --paf-ot-t: #A8AFBA; }
@@ -1270,20 +1270,20 @@ html[data-sombre="on"] .paf .paf__consigne { color: var(--encre-pale); }
 .paf__etiquette--independant { fill: var(--paf-or); font-size: calc(var(--k) * 12px); }
 html[data-sombre="on"] .paf__etiquette--independant { fill: var(--paf-or); }
 .paf .paf__modes { position: absolute; top: .65rem; left: .65rem; display: flex; gap: .3rem; flex-wrap: wrap; z-index: 2; max-width: calc(100% - 1.3rem); }
-.paf__mode { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.paf__mode { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .paf__mode:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .paf__mode[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .paf__mode[aria-pressed="true"] { color: #10171F; }
-.paf .paf__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.paf .paf__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .paf .paf__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .paf:not(.est-plein-ecran) .paf__replier { display: none; }
-.paf .paf__infobulle { position: absolute; z-index: 3; margin: 0; max-width: 16rem; padding: .35rem .6rem; font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: 0 2px 6px rgba(0,0,0,.12); pointer-events: none; }
+.paf .paf__infobulle { position: absolute; z-index: 3; margin: 0; max-width: 16rem; padding: .35rem .6rem; font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; box-shadow: 0 2px 6px rgba(0,0,0,.12); pointer-events: none; }
 .paf .paf__infobulle[hidden] { display: none; }
 .paf .paf__infobulle strong { display: block; font-weight: 700; }
 .paf .paf__legende { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; padding: .6rem 1.2rem; border-bottom: 1px solid var(--trait); font-family: var(--titre); font-size: .76rem; line-height: 1.3; color: var(--encre-doux); }
 .paf .paf__legende[hidden] { display: none; }
 .paf__cle { display: inline-flex; align-items: center; gap: .4rem; }
-.paf__pastille { width: 1.15rem; height: .8rem; flex: none; border-radius: 2px; overflow: hidden; }
+.paf__pastille { width: 1.15rem; height: .8rem; flex: none; border-radius: 0; overflow: hidden; }
 .paf__pastille rect { stroke: var(--encre-pale); stroke-width: .6; }
 .paf__pastille--point { width: .9rem; height: .9rem; overflow: visible; }
 .paf .paf__pastille .paf__pastille-independant { fill: var(--paf-terre); stroke: var(--paf-or); stroke-width: 2.6; }
@@ -1295,10 +1295,10 @@ html[data-sombre="on"] .paf__mode[aria-pressed="true"] { color: #10171F; }
 html[data-sombre="on"] .paf__jouer { color: #10171F; }
 .paf__glissiere { --pouce: 1.15rem; position: relative; flex: 1; min-width: 0; }
 .paf__curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 1.6rem; margin: 0; background: transparent; cursor: pointer; }
-.paf__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 4px; }
-.paf__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
-.paf__curseur::-moz-range-track { height: .4rem; border-radius: 1rem; background: var(--trait); }
-.paf__curseur::-moz-range-progress { height: .4rem; border-radius: 1rem; background: var(--matiere); }
+.paf__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 0; }
+.paf__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 0; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
+.paf__curseur::-moz-range-track { height: .4rem; border-radius: 0; background: var(--trait); }
+.paf__curseur::-moz-range-progress { height: .4rem; border-radius: 0; background: var(--matiere); }
 .paf__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .paf__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .paf__axe { position: relative; height: 1.2rem; }
@@ -1316,7 +1316,7 @@ html[data-sombre="on"] .paf__jouer { color: #10171F; }
 .paf__lecture { border-top: 1px solid var(--trait); background: var(--surface); container: paflecture / inline-size; }
 .paf__lecture-interieur { display: flex; flex-direction: column; }
 .paf .paf__onglets { display: flex; gap: .2rem; padding: .55rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.paf__onglet { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .75rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: var(--rayon) var(--rayon) 0 0; background: transparent; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
+.paf__onglet { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .75rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: 0; background: transparent; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
 .paf__onglet:hover { color: var(--matiere-fonce); }
 .paf__onglet[aria-selected="true"] { color: var(--matiere-fonce); background: var(--surface); border-color: var(--trait); box-shadow: inset 0 3px 0 var(--matiere); }
 .paf__onglet:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
@@ -1330,17 +1330,17 @@ html[data-sombre="on"] .paf__jouer { color: #10171F; }
 .paf .paf__intertitre { margin: 0 0 .55rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .paf .paf__paragraphe { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
 .paf .paf__paragraphe--note { font-size: .86rem; color: var(--encre-doux); }
-.paf__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
+.paf__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .paf__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .paf__bouton:disabled { opacity: .45; cursor: default; }
 .paf__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .paf__bouton:hover:not(:disabled), html[data-sombre="on"] .paf__bouton--plein { color: #10171F; }
 .paf .paf__actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 .7rem; }
-.paf .paf__badge { display: inline-flex; align-items: center; gap: .45rem; margin: 0 0 .7rem; padding: .25rem .75rem .25rem .35rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); }
+.paf .paf__badge { display: inline-flex; align-items: center; gap: .45rem; margin: 0 0 .7rem; padding: .25rem .75rem .25rem .35rem; border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); }
 .paf .paf__infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem 1.2rem; margin: 0 0 .75rem; }
 .paf .paf__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .paf .paf__infos dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .88rem; line-height: 1.35; }
-.paf .paf__frise { display: flex; height: .9rem; margin: .2rem 0 .3rem; border-radius: 3px; overflow: hidden; border: 1px solid var(--trait); }
+.paf .paf__frise { display: flex; height: .9rem; margin: .2rem 0 .3rem; border-radius: 0; overflow: hidden; border: 1px solid var(--trait); }
 .paf .paf__frise > span { display: block; height: 100%; }
 .paf .paf__frise-annees { display: flex; justify-content: space-between; margin: 0 0 .5rem; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
 .paf .paf__periodes { margin: 0 0 .75rem; padding: 0; list-style: none; font-family: var(--titre); font-size: .84rem; line-height: 1.45; }
@@ -1349,11 +1349,11 @@ html[data-sombre="on"] .paf__bouton:hover:not(:disabled), html[data-sombre="on"]
 .paf .paf__periodes li::marker { content: ""; }
 .paf .paf__periodes strong { font-family: var(--donnee); font-weight: 500; font-size: .78rem; color: var(--encre-doux); margin-right: .35rem; }
 .paf .paf__exemples { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0 0 .8rem; }
-.paf__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.paf__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .paf__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .paf__puce[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .paf__puce[aria-pressed="true"] { color: #10171F; }
-.paf .paf__exemple { margin: 0 0 .75rem; padding: .6rem .85rem; border-left: 3px solid var(--paf-droite); border-radius: 0 var(--rayon) var(--rayon) 0; background: var(--surface-2); font-size: .92rem; line-height: 1.55; }
+.paf .paf__exemple { margin: 0 0 .75rem; padding: .6rem .85rem; border-top: 3px solid var(--paf-droite); border-radius: 0; background: var(--surface-2); font-size: .92rem; line-height: 1.55; }
 .paf .paf__exemple[hidden] { display: none; }
 .paf .paf__liste { border-top: 1px solid var(--trait); }
 .paf .paf__liste > summary { padding: .75rem 1.2rem; cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
@@ -2259,7 +2259,7 @@ au détriment de sa propre culture</p>
     .sq-l { stroke: var(--schema-trait); stroke-width: 2; fill: none; }
   </style>
 
-  <rect x="330" y="20" width="440" height="60" rx="6" fill="var(--bloc)"/>
+  <rect x="330" y="20" width="440" height="60" fill="var(--bloc)"/>
   <text class="sq-t sq-b" x="550" y="58" text-anchor="middle">La domination coloniale</text>
 
   <path class="sq-l" d="M 550 80 L 550 106"/>
@@ -2269,25 +2269,25 @@ au détriment de sa propre culture</p>
   <path class="sq-l" d="M 680 106 L 680 138"/>
   <path class="sq-l" d="M 945 106 L 945 138"/>
 
-  <rect x="20" y="140" width="270" height="130" rx="6" fill="var(--schema-accent)"/>
+  <rect x="20" y="140" width="270" height="130" fill="var(--schema-accent)"/>
   <text class="sq-t sq-a" x="155" y="176" text-anchor="middle">Sur les personnes</text>
   <text class="sq-t sq-f" x="155" y="204" text-anchor="middle">Travail forcé, châtiments</text>
   <text class="sq-t sq-f" x="155" y="224" text-anchor="middle">corporels et forte baisse</text>
   <text class="sq-t sq-f" x="155" y="244" text-anchor="middle">de la population.</text>
 
-  <rect x="300" y="140" width="240" height="130" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="300" y="140" width="240" height="130" fill="var(--bloc-pale)"/>
   <text class="sq-t sq-h" x="420" y="176" text-anchor="middle">Sur l'économie</text>
   <text class="sq-t sq-e" x="420" y="204" text-anchor="middle">Mines, plantations et</text>
   <text class="sq-t sq-e" x="420" y="224" text-anchor="middle">voies ferrées servent</text>
   <text class="sq-t sq-e" x="420" y="244" text-anchor="middle">l'exportation.</text>
 
-  <rect x="560" y="140" width="240" height="130" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="560" y="140" width="240" height="130" fill="var(--bloc-pale)"/>
   <text class="sq-t sq-h" x="680" y="176" text-anchor="middle">Sur la culture</text>
   <text class="sq-t sq-e" x="680" y="204" text-anchor="middle">L'école impose la langue</text>
   <text class="sq-t sq-e" x="680" y="224" text-anchor="middle">du colonisateur, ce qui</text>
   <text class="sq-t sq-e" x="680" y="244" text-anchor="middle">mène à l'acculturation.</text>
 
-  <rect x="820" y="140" width="260" height="130" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="820" y="140" width="260" height="130" fill="var(--bloc-pale)"/>
   <text class="sq-t sq-h" x="950" y="176" text-anchor="middle">Sur les frontières</text>
   <text class="sq-t sq-e" x="950" y="204" text-anchor="middle">Les tracés fixés après 1885</text>
   <text class="sq-t sq-e" x="950" y="224" text-anchor="middle">séparent ou réunissent</text>
@@ -2359,7 +2359,7 @@ grand pour que la Belgique retire le Congo à son roi en 1908.</p>
 </aside>
 <section class="cgo" id="congo-documents" aria-label="Le Congo de Léopold II en documents">
 <style>
-.cgo { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: cgo / inline-size; }
+.cgo { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: cgo / inline-size; }
 .cgo ul, .cgo ol { list-style: none; margin: 0; padding: 0; }
 .cgo ul > li::before, .cgo ol > li::before { content: none; }
 .cgo li::marker { content: none; }
@@ -2371,12 +2371,12 @@ html[data-sombre="on"] .cgo .cgo__titre { color: var(--encre); }
 html[data-sombre="on"] .cgo .cgo__consigne { color: var(--encre-pale); }
 .cgo__barre { display: flex; align-items: center; gap: .6rem; padding: .6rem 1rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .cgo__onglets { display: flex; flex-wrap: wrap; gap: .35rem; flex: 1 1 auto; }
-.cgo .cgo__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; text-align: left; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .85rem; cursor: pointer; transition: background .12s, color .12s; }
+.cgo .cgo__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; text-align: left; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .85rem; cursor: pointer; transition: background .12s, color .12s; }
 .cgo .cgo__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cgo .cgo__onglet[aria-selected="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .cgo .cgo__onglet[aria-selected="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--matiere); }
 .cgo__num { font-family: var(--donnee); font-size: .7em; letter-spacing: .06em; margin-right: .35rem; opacity: .8; }
-.cgo .cgo__replier { flex: none; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cgo .cgo__replier { flex: none; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .cgo .cgo__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cgo:not(.est-plein-ecran) .cgo__replier { display: none; }
 .cgo__panneau { display: grid; grid-template-columns: minmax(0, 1fr); }
@@ -2388,18 +2388,18 @@ html[data-sombre="on"] .cgo .cgo__onglet[aria-selected="true"] { color: var(--en
   .cgo__aide { border-top: 0; border-left: 1px solid var(--trait); }
 }
 .cgo__fiche { display: flex; flex-wrap: wrap; gap: .35rem .5rem; margin: 0 0 .8rem; }
-.cgo__fiche li { font-family: var(--donnee); font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--matiere-fonce); background: var(--matiere-voile); border-radius: 100px; padding: .2rem .6rem; }
+.cgo__fiche li { font-family: var(--donnee); font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--matiere-fonce); background: var(--matiere-voile); border-radius: 0; padding: .2rem .6rem; }
 html[data-sombre="on"] .cgo__fiche li { color: var(--encre); }
 .cgo .cgo__doc-titre { margin: 0 0 .25rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; color: var(--encre); }
 .cgo .cgo__auteur { margin: 0 0 1rem; font-size: .9rem; color: var(--encre-doux); }
-.cgo .cgo__extrait { margin: 0 0 .8rem; padding: 1rem 1.2rem; border-left: 4px solid var(--matiere); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; }
+.cgo .cgo__extrait { margin: 0 0 .8rem; padding: 1rem 1.2rem; border-left: 4px solid var(--matiere); background: var(--surface-2); border-radius: 0; }
 .cgo .cgo__extrait p { margin: 0 0 .7rem; font-family: var(--texte, inherit); font-size: 1.05rem; line-height: 1.65; }
 .cgo .cgo__extrait p:last-child { margin-bottom: 0; }
 .cgo .cgo__etiquette { display: block; margin-bottom: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
-.cgo .cgo__original-bouton, .cgo .cgo__question-bouton, .cgo .cgo__choix { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: transparent; border: 1px solid var(--matiere); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cgo .cgo__original-bouton, .cgo .cgo__question-bouton, .cgo .cgo__choix { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: transparent; border: 1px solid var(--matiere); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 html[data-sombre="on"] .cgo .cgo__original-bouton, html[data-sombre="on"] .cgo .cgo__question-bouton, html[data-sombre="on"] .cgo .cgo__choix { color: var(--encre); }
 .cgo .cgo__original-bouton:hover, .cgo .cgo__question-bouton:hover, .cgo .cgo__choix:hover { background: var(--matiere-voile); }
-.cgo .cgo__original { margin: .7rem 0 0; padding: .8rem 1rem; border: 1px dashed var(--trait); border-radius: var(--rayon); font-size: .92rem; line-height: 1.6; color: var(--encre-doux); }
+.cgo .cgo__original { margin: .7rem 0 0; padding: .8rem 1rem; border: 1px dashed var(--trait); border-radius: 0; font-size: .92rem; line-height: 1.6; color: var(--encre-doux); }
 .cgo .cgo__original p { margin: 0 0 .5rem; }
 .cgo .cgo__original p:last-child { margin-bottom: 0; }
 .cgo .cgo__source { margin: 1rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1.6; color: var(--encre-doux); }
@@ -2413,7 +2413,7 @@ html[data-sombre="on"] .cgo__lexique b { color: var(--encre); }
 .cgo__questions > li { margin: 0 0 .9rem; padding: 0 0 .9rem; border-bottom: 1px solid var(--trait); }
 .cgo__questions > li:last-child { border-bottom: 0; margin-bottom: 0; }
 .cgo .cgo__question { margin: 0 0 .45rem; font-weight: 600; line-height: 1.5; font-size: .95rem; }
-.cgo .cgo__piste { margin: .55rem 0 0; padding: .6rem .8rem; background: var(--surface); border-radius: var(--rayon); font-size: .9rem; line-height: 1.55; }
+.cgo .cgo__piste { margin: .55rem 0 0; padding: .6rem .8rem; background: var(--surface); border-radius: 0; font-size: .9rem; line-height: 1.55; }
 .cgo__bilan { padding: 1.3rem 1.5rem; }
 .cgo .cgo__bilan > p { margin: 0 0 1rem; line-height: 1.6; }
 .cgo__tri > li { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; padding: .8rem 0; border-top: 1px solid var(--trait); }
@@ -2423,7 +2423,7 @@ html[data-sombre="on"] .cgo__lexique b { color: var(--encre); }
 .cgo__groupe-nom { width: 100%; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .cgo .cgo__choix[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .cgo .cgo__choix[aria-pressed="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--matiere); }
-.cgo .cgo__retour { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.5; padding: .5rem .8rem; border-radius: var(--rayon); background: var(--surface-2); }
+.cgo .cgo__retour { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.5; padding: .5rem .8rem; border-radius: 0; background: var(--surface-2); }
 .cgo .cgo__retour:empty { display: none; }
 .cgo .cgo__retour.est-juste { border-left: 4px solid #2F855A; }
 .cgo .cgo__retour.est-faux { border-left: 4px solid #B7791F; }
@@ -2990,7 +2990,7 @@ batailles historiques, comme celles de la Somme ou de Verdun. Les colonies
   </div>
 </footer>
 
-<script src="/page.js?v=68daf21c" defer></script>
+<script src="/page.js?v=c2cbb146" defer></script>
 
 </body>
 </html>

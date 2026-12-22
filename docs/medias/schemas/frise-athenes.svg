@@ -5,7 +5,7 @@
     .fa-e { font-size: 13.5px; fill: var(--encre); }
     .fa-d { font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; fill: var(--schema-accent); }
   </style>
-  <rect x="70" y="182" width="960" height="16" rx="8" fill="var(--bloc)"/>
+  <rect x="70" y="182" width="960" height="16" fill="var(--bloc)"/>
   <text class="fa-t fa-d" x="8" y="195">-800</text>
   <text class="fa-t fa-d" x="1092" y="195" text-anchor="end">-480</text>
   <line x1="220.0" y1="182" x2="220.0" y2="164" stroke="var(--schema-trait)" stroke-width="1.5"/>

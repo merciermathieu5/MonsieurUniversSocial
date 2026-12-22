@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=68daf21c">
-<link rel="stylesheet" href="/habillage.css?v=68daf21c">
+<link rel="stylesheet" href="/style.css?v=c2cbb146">
+<link rel="stylesheet" href="/habillage.css?v=c2cbb146">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -410,13 +410,13 @@ le développement de la pensée moderne et ont contribué aux révolutions
 américaine et française, ainsi qu'à la révolution industrielle.</p>
 <section class="lum" id="philosophes" aria-label="Les philosophes des Lumières">
 <style>
-.lum { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.lum { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .lum .lum__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lum .lum__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .lum__galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .7rem; padding: 1rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
-.lum__vignette { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); cursor: pointer; overflow: hidden; transition: transform .15s, box-shadow .15s, border-color .15s; font-family: var(--titre); }
+.lum__vignette { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); cursor: pointer; overflow: hidden; transition: transform .15s, box-shadow .15s, border-color .15s; font-family: var(--titre); }
 .lum__vignette:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,37,48,.16); }
 .lum__vignette.est-actif { border-color: var(--matiere); box-shadow: 0 0 0 2px var(--matiere); }
 .lum__portrait { width: 100%; aspect-ratio: 1 / 1; max-height: 29vh; object-fit: cover; object-position: center 18%; display: block; background: var(--matiere-voile); }
@@ -428,7 +428,7 @@ html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum__panneau { padding: 1.4rem 1.6rem 1.2rem; }
 .lum__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 3px solid var(--matiere); padding-bottom: .7rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .lum__nom { margin: 0; font-family: var(--titre); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
-.lum__service { font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; padding: .28rem .8rem; border-radius: 100px; white-space: nowrap; }
+.lum__service { font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; padding: .28rem .8rem; border-radius: 0; white-space: nowrap; }
 .lum__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .8rem 1.4rem; margin-bottom: 1.1rem; }
 .lum__grille dt { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
 .lum__grille dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .92rem; line-height: 1.35; }
@@ -437,18 +437,18 @@ html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum .lum__idees { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0 0; padding: 0; }
 .lum .lum__idees li::marker { content: ""; }
 .lum .lum__idees li::before { content: none; }
-.lum .lum__idees li { list-style: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; background: var(--matiere-voile); color: var(--matiere-fonce); padding: .38rem .8rem; border-radius: 100px; }
+.lum .lum__idees li { list-style: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; background: var(--matiere-voile); color: var(--matiere-fonce); padding: .38rem .8rem; border-radius: 0; }
 .lum__pied { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.4rem; border-top: 1px solid var(--trait); background: var(--surface-2); flex-wrap: wrap; }
-.lum__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
+.lum__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
 .lum__bouton:hover { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .lum__bouton--defi { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 .lum__bouton--defi:hover { background: var(--matiere); }
 .lum__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
 .lum__defi { display: none; padding: 1.4rem 1.6rem 1.2rem; }
 .lum__defi.est-visible { display: block; }
-.lum__indice { margin: 0 0 1.1rem; padding: 1rem 1.2rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: 1.05rem; line-height: 1.6; }
+.lum__indice { margin: 0 0 1.1rem; padding: 1rem 1.2rem; background: var(--matiere-voile); border-radius: 0; font-size: 1.05rem; line-height: 1.6; }
 .lum__choix { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .6rem; margin-bottom: 1rem; }
-.lum__choix button { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .7rem .9rem; cursor: pointer; text-align: left; transition: background .15s, border-color .15s; }
+.lum__choix button { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .7rem .9rem; cursor: pointer; text-align: left; transition: background .15s, border-color .15s; }
 .lum__choix button:hover:not(:disabled) { border-color: var(--matiere); background: var(--matiere-voile); }
 .lum__choix button:disabled { cursor: default; opacity: .55; }
 .lum__choix button.est-juste { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; opacity: 1; }
@@ -894,23 +894,23 @@ Treize colonies dans la guerre d'indépendance.</p>
   <text class="cr-t cr-h" x="40" y="34" text-anchor="start">CINQ CAUSES</text>
   <text class="cr-t cr-h" x="1060" y="34" text-anchor="end">UN RÉSULTAT</text>
 
-  <rect x="40" y="52" width="330" height="56" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="40" y="52" width="330" height="56" fill="var(--bloc-pale)"/>
   <text class="cr-t cr-n" x="60" y="76" text-anchor="start">La Proclamation royale de 1763</text>
   <text class="cr-t cr-s" x="60" y="96" text-anchor="start">Les terres de l'Ouest sont fermées aux colons</text>
 
-  <rect x="40" y="118" width="330" height="56" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="40" y="118" width="330" height="56" fill="var(--bloc-pale)"/>
   <text class="cr-t cr-n" x="60" y="142" text-anchor="start">Des taxes jugées injustifiées</text>
   <text class="cr-t cr-s" x="60" y="162" text-anchor="start">Sugar Act, Stamp Act et Tea Act</text>
 
-  <rect x="40" y="184" width="330" height="56" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="40" y="184" width="330" height="56" fill="var(--bloc-pale)"/>
   <text class="cr-t cr-n" x="60" y="208" text-anchor="start">La non-représentation</text>
   <text class="cr-t cr-s" x="60" y="228" text-anchor="start">Aucun député des colonies à Londres</text>
 
-  <rect x="40" y="250" width="330" height="56" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="40" y="250" width="330" height="56" fill="var(--bloc-pale)"/>
   <text class="cr-t cr-n" x="60" y="274" text-anchor="start">Le contrôle économique</text>
   <text class="cr-t cr-s" x="60" y="294" text-anchor="start">Commercer seulement avec la métropole</text>
 
-  <rect x="40" y="316" width="330" height="56" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="40" y="316" width="330" height="56" fill="var(--bloc-pale)"/>
   <text class="cr-t cr-n" x="60" y="340" text-anchor="start">Un sentiment national</text>
   <text class="cr-t cr-s" x="60" y="360" text-anchor="start">Les colons se disent désormais Américains</text>
 
@@ -921,7 +921,7 @@ Treize colonies dans la guerre d'indépendance.</p>
   <line class="cr-fl" x1="380" y1="344" x2="470" y2="234"/>
   <polygon points="486,212 468,204 468,220" fill="var(--schema-trait)"/>
 
-  <rect x="490" y="150" width="270" height="124" rx="8" fill="var(--bloc)"/>
+  <rect x="490" y="150" width="270" height="124" fill="var(--bloc)"/>
   <text class="cr-t cr-nb" x="625" y="196" text-anchor="middle">La rupture</text>
   <text class="cr-t cr-sb" x="625" y="220" text-anchor="middle">Massacre de Boston, Boston Tea</text>
   <text class="cr-t cr-sb" x="625" y="238" text-anchor="middle">Party, congrès continentaux</text>
@@ -929,7 +929,7 @@ Treize colonies dans la guerre d'indépendance.</p>
   <line class="cr-fl" x1="770" y1="212" x2="846" y2="212"/>
   <polygon points="862,212 844,204 844,220" fill="var(--schema-trait)"/>
 
-  <rect x="866" y="150" width="194" height="124" rx="8" fill="var(--schema-accent)"/>
+  <rect x="866" y="150" width="194" height="124" fill="var(--schema-accent)"/>
   <text class="cr-t cr-f" x="963" y="190" text-anchor="middle">1776</text>
   <text class="cr-t cr-fs" x="963" y="216" text-anchor="middle">La Déclaration</text>
   <text class="cr-t cr-fs" x="963" y="236" text-anchor="middle">d'indépendance</text>
@@ -1022,7 +1022,7 @@ les premières munitions de la guerre d'indépendance qui a suivi.</p>
 <h3 id="lire-la-declaration-dindependance">Lire la Déclaration d'indépendance</h3>
 <section class="lec" id="declaration-independance" aria-label="Le texte de la Déclaration d'indépendance des États-Unis">
 <style>
-.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .lec .lec__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lec .lec__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lec .lec__entete { background: var(--matiere-voile); }
@@ -1030,7 +1030,7 @@ html[data-sombre="on"] .lec .lec__titre { color: var(--encre); }
 .lec__reglages { display: flex; align-items: center; gap: .4rem; }
 .lec__reglages span { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-right: .3rem; }
 html[data-sombre="on"] .lec__reglages span { color: var(--encre-pale); }
-.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 100px; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
+.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 0; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
 .lec__zoom:hover:not(:disabled) { transform: translateY(-1px); background: var(--signal); }
 .lec__zoom:disabled { opacity: .45; cursor: default; }
 .lec__taille { font-family: var(--donnee); font-size: .75rem; color: rgba(255,255,255,.8); min-width: 3.1rem; text-align: center; }
@@ -1133,7 +1133,7 @@ Richard Henry Lee.</p>
 <h2 id="les-evenements-de-la-guerre-dindependance-americaine">Les événements de la guerre d'indépendance américaine</h2>
 <section class="chr" id="guerre-independance" aria-label="Les événements de la guerre d'indépendance américaine">
 <style>
-.chr { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.chr { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .chr .chr__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .chr .chr__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .chr .chr__entete { background: var(--matiere-voile); }
@@ -1141,7 +1141,7 @@ html[data-sombre="on"] .chr .chr__titre { color: var(--encre); }
 .chr__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .chr__consigne { color: var(--encre-pale); }
 .chr__filtres { display: flex; gap: .45rem; flex-wrap: wrap; padding: .85rem 1.4rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
-.chr__filtre { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--encre-doux); background: transparent; border: 1px solid var(--trait); border-radius: 100px; padding: .35rem .95rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.chr__filtre { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--encre-doux); background: transparent; border: 1px solid var(--trait); border-radius: 0; padding: .35rem .95rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 .chr__filtre:hover { border-color: var(--matiere); color: var(--matiere-fonce); }
 .chr__filtre.est-actif { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 .chr .chr__liste { list-style: none; margin: 0; padding: 1rem 1.6rem 1.1rem; position: relative; }
@@ -1158,7 +1158,7 @@ html[data-sombre="on"] .chr__consigne { color: var(--encre-pale); }
 .chr__mois { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); }
 .chr__annee { display: block; font-family: var(--donnee); font-size: 1.02rem; font-weight: 700; color: var(--matiere-fonce); }
 .chr__pastille { position: absolute; left: 5.165rem; top: .78rem; width: .77rem; height: .77rem; border-radius: 50%; background: var(--surface); border: 2.5px solid var(--matiere); box-sizing: border-box; }
-.chr__carte { background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); overflow: hidden; transition: border-color .15s, box-shadow .15s; }
+.chr__carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 0; overflow: hidden; transition: border-color .15s, box-shadow .15s; }
 .chr__carte:hover { border-color: var(--matiere); box-shadow: 0 3px 12px rgba(26,37,48,.08); }
 .chr__bouton { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; text-align: left; background: none; border: 0; padding: .5rem 1rem; cursor: pointer; font-family: var(--titre); }
 .chr .chr__nom { display: block; margin: 0; font-family: var(--titre); font-weight: 600; font-size: 1rem; color: var(--encre); line-height: 1.3; }
@@ -1341,7 +1341,7 @@ le droit de vote.</p>
 <p class="source-texte">Source : Hérodote.net</p>
 <section class="lec" id="bill-of-rights" aria-label="Les dix amendements du Bill of Rights">
 <style>
-.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .lec .lec__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lec .lec__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lec .lec__entete { background: var(--matiere-voile); }
@@ -1349,7 +1349,7 @@ html[data-sombre="on"] .lec .lec__titre { color: var(--encre); }
 .lec__reglages { display: flex; align-items: center; gap: .4rem; }
 .lec__reglages span { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-right: .3rem; }
 html[data-sombre="on"] .lec__reglages span { color: var(--encre-pale); }
-.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 100px; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
+.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 0; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
 .lec__zoom:hover:not(:disabled) { transform: translateY(-1px); background: var(--signal); }
 .lec__zoom:disabled { opacity: .45; cursor: default; }
 .lec__taille { font-family: var(--donnee); font-size: .75rem; color: rgba(255,255,255,.8); min-width: 3.1rem; text-align: center; }
@@ -1460,7 +1460,7 @@ html[data-sombre="on"] .lec__taille { color: var(--encre-doux); }
   </div>
 </footer>
 
-<script src="/page.js?v=68daf21c" defer></script>
+<script src="/page.js?v=c2cbb146" defer></script>
 
 </body>
 </html>

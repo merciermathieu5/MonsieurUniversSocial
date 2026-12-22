@@ -7,11 +7,11 @@
     .cq-p { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; }
     .cq-d { font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; fill: var(--schema-accent); }
   </style>
-  <rect x="70" y="175" width="960" height="40" rx="8" fill="var(--bloc-pale)" opacity=".3"/>
+  <rect x="70" y="175" width="960" height="40" fill="var(--bloc-pale)" opacity=".3"/>
   <rect x="444.4" y="175" width="288.0" height="40" fill="var(--bloc)"/>
   <text class="cq-t cq-b" x="588.4" y="191" text-anchor="middle" fill="var(--bloc-texte)">L'âge d'or d'Athènes</text>
   <text class="cq-t cq-p" x="588.4" y="207" text-anchor="middle" fill="var(--bloc-texte)">-461 à -429</text>
-  <rect x="732.4" y="175" width="259.2" height="40" rx="8" fill="var(--bloc-pale)"/>
+  <rect x="732.4" y="175" width="259.2" height="40" fill="var(--bloc-pale)"/>
   <text class="cq-t cq-b" x="862.0" y="191" text-anchor="middle" fill="var(--bloc-pale-texte)">La guerre du Péloponnèse</text>
   <text class="cq-t cq-p" x="862.0" y="207" text-anchor="middle" fill="var(--bloc-pale-texte)">-431 à -404</text>
   <text class="cq-t cq-d" x="8" y="200">-500</text>

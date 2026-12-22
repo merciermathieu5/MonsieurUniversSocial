@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=68daf21c">
-<link rel="stylesheet" href="/habillage.css?v=68daf21c">
+<link rel="stylesheet" href="/style.css?v=c2cbb146">
+<link rel="stylesheet" href="/habillage.css?v=c2cbb146">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -417,7 +417,7 @@ l'empire de connaître une période de prospérité jusqu'au 2e siècle de notre
 <h3 id="levolution-territoriale">L'évolution territoriale</h3>
 <section class="rom" id="rome-territoire" data-reinitialiser aria-label="Carte interactive : l'évolution du territoire romain, de -509 à 476">
 <style>
-.rom { --rom-rome: #9B2C2C; --rom-orient: #5B3E8A; --rom-gain: #B7791F; --rom-royaume: #7A828C; --rom-mer: #DCE6EE; --rom-terre: #FAF8F3; --rom-cote: #8DA2B5; --rom-fleuve: #6F95B8; --rom-halo: #FAF8F3; --rom-prov: #FFF8EF; --rom-prov-halo: rgba(84, 22, 22, .72); --rom-limite: rgba(255, 246, 236, .78); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: rom / inline-size; }
+.rom { --rom-rome: #9B2C2C; --rom-orient: #5B3E8A; --rom-gain: #B7791F; --rom-royaume: #7A828C; --rom-mer: #DCE6EE; --rom-terre: #FAF8F3; --rom-cote: #8DA2B5; --rom-fleuve: #6F95B8; --rom-halo: #FAF8F3; --rom-prov: #FFF8EF; --rom-prov-halo: rgba(84, 22, 22, .72); --rom-limite: rgba(255, 246, 236, .78); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: rom / inline-size; }
 html[data-sombre="on"] .rom { --rom-rome: #E8857A; --rom-orient: #B9A8F0; --rom-gain: #F2C46B; --rom-royaume: #8B98A3; --rom-mer: #13202D; --rom-terre: #313E4C; --rom-cote: #56708D; --rom-fleuve: #5C83A8; --rom-halo: #18222D; --rom-prov: #1C1512; --rom-prov-halo: rgba(250, 214, 206, .8); --rom-limite: rgba(40, 18, 14, .62); }
 .rom .rom__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .rom .rom__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -468,14 +468,14 @@ html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
 @keyframes rom-voile { from { opacity: 1; } to { opacity: 0; } }
 @keyframes rom-gain { 0% { opacity: 0; stroke-width: 6px; } 40% { opacity: 1; stroke-width: 4.5px; } 100% { opacity: 1; stroke-width: 2px; } }
 @keyframes rom-apparait { from { opacity: 0; } to { opacity: 1; } }
-.rom .rom__bouton-carte { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.rom .rom__bouton-carte { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .rom .rom__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .rom .rom__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .rom .rom__replier { right: .65rem; }
 .rom:not(.est-plein-ecran) .rom__replier { display: none; }
 .rom .rom__barre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; padding: .55rem 1.2rem; border-bottom: 1px solid var(--trait); }
 .rom .rom__legende { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; margin: 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .78rem; line-height: 1.3; color: var(--encre-doux); }
-.rom .rom__provinces { flex: none; font-family: var(--titre); font-weight: 600; font-size: .76rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .26rem .75rem; cursor: pointer; }
+.rom .rom__provinces { flex: none; font-family: var(--titre); font-weight: 600; font-size: .76rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .26rem .75rem; cursor: pointer; }
 .rom .rom__provinces:hover { background: var(--matiere-voile); }
 .rom .rom__provinces:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .rom .rom__provinces[hidden] { display: none; }
@@ -493,10 +493,10 @@ html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
 html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__glissiere { --pouce: 1.15rem; position: relative; flex: 1; min-width: 0; }
 .rom .rom__curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 1.6rem; margin: 0; background: transparent; cursor: pointer; }
-.rom .rom__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 4px; }
-.rom__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
-.rom__curseur::-moz-range-track { height: .4rem; border-radius: 1rem; background: var(--trait); }
-.rom__curseur::-moz-range-progress { height: .4rem; border-radius: 1rem; background: var(--matiere); }
+.rom .rom__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 0; }
+.rom__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 0; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
+.rom__curseur::-moz-range-track { height: .4rem; border-radius: 0; background: var(--trait); }
+.rom__curseur::-moz-range-progress { height: .4rem; border-radius: 0; background: var(--matiere); }
 .rom__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom .rom__axe { position: relative; height: 1.3rem; margin: 0; padding: 0; list-style: none; }
@@ -525,13 +525,13 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__provliste[hidden] { display: none; }
 .rom .rom__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .rom .rom__provliste > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
-.rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
+.rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 0; }
 .rom .rom__provliste-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: .15rem .8rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .82rem; line-height: 1.3; }
 .rom .rom__provliste-items > li { margin: 0; padding: .12rem 0; }
 .rom .rom__provliste-items i { font-size: .75rem; color: var(--encre-pale); }
 .rom .rom__pilote { display: flex; align-items: center; justify-content: space-between; gap: .4rem; margin-top: auto; padding: .65rem 1rem .8rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
 .rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
+.rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .rom .rom__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .rom .rom__bouton:disabled { opacity: .45; cursor: default; }
 .rom .rom__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
@@ -1065,27 +1065,27 @@ présente les grands groupes sociaux, du plus puissant au plus démuni.</p>
     .hr-t5 { font-size: 14px; font-weight: 600; fill: var(--encre); }
     .hr-a { font-size: 12.5px; fill: var(--encre-doux); }
   </style>
-  <rect class="hr-b1" x="40" y="28" width="340" height="52" rx="4"/>
+  <rect class="hr-b1" x="40" y="28" width="340" height="52"/>
   <text class="hr-t hr-t1" x="210" y="59" text-anchor="middle">L'empereur et sa famille</text>
   <line x1="384" y1="54" x2="822" y2="54" stroke="var(--schema-trait)" stroke-width="1.5"/>
   <text class="hr-t hr-a" x="830" y="50">Il dirige l'État, l'armée</text>
   <text class="hr-t hr-a" x="830" y="68">et la vie religieuse.</text>
-  <rect class="hr-b2" x="40" y="92" width="460" height="52" rx="4"/>
+  <rect class="hr-b2" x="40" y="92" width="460" height="52"/>
   <text class="hr-t hr-t2" x="270" y="123" text-anchor="middle">Les patriciens et les grandes familles</text>
   <line x1="504" y1="118" x2="822" y2="118" stroke="var(--schema-trait)" stroke-width="1.5"/>
   <text class="hr-t hr-a" x="830" y="114">Sénateurs, magistrats et</text>
   <text class="hr-t hr-a" x="830" y="132">grands propriétaires terriens.</text>
-  <rect class="hr-b3" x="40" y="156" width="560" height="52" rx="4"/>
+  <rect class="hr-b3" x="40" y="156" width="560" height="52"/>
   <text class="hr-t hr-t3" x="320" y="187" text-anchor="middle">Les plébéiens, citoyens du peuple</text>
   <line x1="604" y1="182" x2="822" y2="182" stroke="var(--schema-trait)" stroke-width="1.5"/>
   <text class="hr-t hr-a" x="830" y="178">Paysans, artisans et</text>
   <text class="hr-t hr-a" x="830" y="196">commerçants des cités.</text>
-  <rect class="hr-b4" x="40" y="220" width="660" height="52" rx="4"/>
+  <rect class="hr-b4" x="40" y="220" width="660" height="52"/>
   <text class="hr-t hr-t4" x="370" y="251" text-anchor="middle">Les affranchis et les pérégrins</text>
   <line x1="704" y1="246" x2="822" y2="246" stroke="var(--schema-trait)" stroke-width="1.5"/>
   <text class="hr-t hr-a" x="830" y="242">Anciens esclaves libérés et</text>
   <text class="hr-t hr-a" x="830" y="260">hommes libres des provinces.</text>
-  <rect class="hr-b5" x="40" y="284" width="760" height="52" rx="4"/>
+  <rect class="hr-b5" x="40" y="284" width="760" height="52"/>
   <text class="hr-t hr-t5" x="420" y="315" text-anchor="middle">Les esclaves, sans aucun droit</text>
   <line x1="804" y1="310" x2="822" y2="310" stroke="var(--schema-trait)" stroke-width="1.5"/>
   <text class="hr-t hr-a" x="830" y="306">Prisonniers de guerre, personnes</text>
@@ -1100,13 +1100,13 @@ citoyenneté, les patriciens, les plébéiens, les gens libres, les femmes, les
 enfants et les esclaves, puis vérifie ce que tu retiens avec le quiz.</p>
 <section class="cls" id="classes-sociales" aria-label="Les classes sociales romaines">
 <style>
-.cls { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.cls { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .cls .cls__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cls .cls__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .cls__onglets { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.cls__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-bottom: none; border-radius: var(--rayon) var(--rayon) 0 0; padding: .5rem .95rem; cursor: pointer; transition: background .15s, color .15s; }
+.cls__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-bottom: none; border-radius: 0; padding: .5rem .95rem; cursor: pointer; transition: background .15s, color .15s; }
 .cls__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cls__onglet.est-actif { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .cls__panneau { display: none; padding: 1.4rem 1.6rem 1.3rem; }
@@ -1114,17 +1114,17 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__intro { margin: 0 0 1.1rem; font-size: 1.02rem; line-height: 1.65; }
 .cls__sous { margin: 1.2rem 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .cls__cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .8rem; margin-bottom: 1rem; }
-.cls__carte { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .85rem 1.05rem; }
+.cls__carte { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .85rem 1.05rem; }
 .cls__etiquette { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
 .cls__carte p { margin: 0; font-size: .95rem; line-height: 1.55; }
-.cls__reveler { width: 100%; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--matiere-fonce); background: var(--matiere-voile); border: 1px dashed var(--matiere); border-radius: var(--rayon); padding: .8rem 1.05rem; cursor: pointer; transition: background .15s; }
+.cls__reveler { width: 100%; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--matiere-fonce); background: var(--matiere-voile); border: 1px dashed var(--matiere); border-radius: 0; padding: .8rem 1.05rem; cursor: pointer; transition: background .15s; }
 .cls__reveler:hover { background: var(--surface-2); }
 .cls__reveler[aria-expanded="true"] { display: none; }
 .cls__cache { display: none; }
 .cls__cache.est-visible { display: block; }
 .cls__liste { margin: .4rem 0 0; padding-left: 1.15rem; }
 .cls__liste li { margin-bottom: .35rem; font-size: .95rem; line-height: 1.5; }
-.cls__retenir { margin: 1.1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-fonce); color: #fff; border-radius: var(--rayon); font-size: .95rem; line-height: 1.6; }
+.cls__retenir { margin: 1.1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-fonce); color: #fff; border-radius: 0; font-size: .95rem; line-height: 1.6; }
 .cls__retenir strong { color: var(--signal); }
 .cls__etapes { margin: 0 0 .4rem; padding: 0; list-style: none; }
 .cls__etape { position: relative; padding: 0 0 .95rem 1.6rem; border-left: 2px solid var(--matiere); margin-left: .45rem; }
@@ -1139,14 +1139,14 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls li::before { content: none; }
 .cls .cls__puces > li { position: static; margin: 0; }
 .cls .cls__puces > li::before { content: none; display: none; }
-.cls__puce { font-family: var(--donnee); font-size: .75rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 100px; padding: .3rem .8rem; }
+.cls__puce { font-family: var(--donnee); font-size: .75rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 0; padding: .3rem .8rem; }
 .cls__voies { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; }
-.cls__voie { background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .95rem 1.05rem; text-align: left; }
+.cls__voie { background: var(--surface-2); border: 1px solid var(--trait); border-radius: 0; padding: .95rem 1.05rem; text-align: left; }
 .cls__romain { display: block; font-family: var(--donnee); font-size: 1rem; color: var(--signal); margin-bottom: .25rem; }
 .cls__question { margin: 0 0 1rem; font-family: var(--titre); font-weight: 700; font-size: 1.08rem; line-height: 1.45; }
 .cls__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); display: block; margin-bottom: .5rem; }
 .cls__options { display: grid; gap: .55rem; margin-bottom: 1rem; }
-.cls__option { text-align: left; font-size: .98rem; line-height: 1.45; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .7rem 1rem; cursor: pointer; transition: border-color .15s, background .15s; }
+.cls__option { text-align: left; font-size: .98rem; line-height: 1.45; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); border-radius: 0; padding: .7rem 1rem; cursor: pointer; transition: border-color .15s, background .15s; }
 .cls__option:hover:not(:disabled) { border-color: var(--matiere); }
 .cls__option:disabled { cursor: default; opacity: .82; }
 .cls__option.est-bonne { border-color: var(--matiere); background: var(--matiere-voile); font-weight: 700; opacity: 1; }
@@ -1154,7 +1154,7 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__verdict { display: none; margin: 0 0 1rem; font-family: var(--titre); font-weight: 600; font-size: .95rem; }
 .cls__verdict.est-visible { display: block; }
 .cls__nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.cls__bouton { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 100px; padding: .55rem 1.3rem; cursor: pointer; transition: transform .15s; }
+.cls__bouton { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 0; padding: .55rem 1.3rem; cursor: pointer; transition: transform .15s; }
 .cls__bouton:hover { transform: translateY(-1px); }
 .cls__bouton[hidden] { display: none; }
 .cls__score { font-family: var(--donnee); font-size: .82rem; color: var(--encre-doux); }
@@ -1775,7 +1775,7 @@ découvrir le rôle de chaque bâtiment dans la vie de la ville et dans sa
 romanisation.</p>
 <section class="vro" id="ville-romaine" data-reinitialiser aria-label="Maquette interactive de Lutèce vers l'an 200">
 <style>
-.vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
+.vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
 .vro .vro__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .vro .vro__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
@@ -1785,29 +1785,29 @@ romanisation.</p>
 .vro__toile:active { cursor: grabbing; }
 .vro__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .vro__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 0; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .vro .vro__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .vro .vro__repere:hover { background: #fff; text-decoration: underline; }
 .vro .vro__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .vro .vro__repere.est-choisi::after { background: var(--matiere-fonce); }
 .vro__outils { position: absolute; top: .65rem; left: .65rem; right: .65rem; display: flex; flex-wrap: wrap; gap: .3rem; pointer-events: none; }
-.vro__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.vro__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .vro__outil:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .vro__outil--rond { width: 2.05rem; padding: .32rem 0; font-size: .95rem; text-align: center; }
 .vro__outil[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .vro__outil--droite { margin-left: auto; }
 .vro__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .vro:not(.est-plein-ecran) .vro__outil[data-action="texte"] { display: none; }
-.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: 0; pointer-events: none; opacity: 0; transition: opacity .12s; }
 .vro .vro__bulle.est-visible { opacity: 1; }
 .vro .vro__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .vro.est-construite .vro__chargement { opacity: 0; visibility: hidden; }
-.vro__legende { position: absolute; left: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .55rem .75rem; display: grid; gap: .25rem; background: rgba(255,255,255,.95); color: #1F2328; border-radius: var(--rayon); box-shadow: 0 1px 4px rgba(0,0,0,.2); font-family: var(--titre); font-size: .76rem; line-height: 1.3; }
+.vro__legende { position: absolute; left: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .55rem .75rem; display: grid; gap: .25rem; background: rgba(255,255,255,.95); color: #1F2328; border-radius: 0; box-shadow: 0 1px 4px rgba(0,0,0,.2); font-family: var(--titre); font-size: .76rem; line-height: 1.3; }
 .vro__legende[hidden] { display: none; }
 .vro__legende span { display: flex; align-items: center; gap: .45rem; }
-.vro__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
+.vro__legende i { width: .85rem; height: .85rem; border-radius: 0; flex: none; }
 .vro__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
-.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: 0; transition: opacity .5s; pointer-events: none; }
 .vro.a-bouge .vro__aide { opacity: 0; }
 .vro__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .vro__secours[hidden] { display: none; }
@@ -1817,9 +1817,9 @@ romanisation.</p>
 .vro.a-plan .vro__scene { height: 80vh; height: clamp(20rem, 100cqw, 80vh); }
 .vro.a-plan .vro__secours { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .6rem; padding: .8rem; }
 .vro.a-plan .vro__secours-texte { align-self: center; }
-.vro__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: var(--rayon); }
+.vro__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: 0; }
 .vro__visite { display: flex; align-items: center; gap: .6rem 1rem; flex-wrap: wrap; padding: .75rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--matiere-voile); }
-.vro__lancer, .vro__prec, .vro__suiv, .vro__quitter { font-family: var(--titre); font-weight: 600; font-size: .84rem; border-radius: 100px; padding: .42rem 1rem; cursor: pointer; }
+.vro__lancer, .vro__prec, .vro__suiv, .vro__quitter { font-family: var(--titre); font-weight: 600; font-size: .84rem; border-radius: 0; padding: .42rem 1rem; cursor: pointer; }
 .vro__lancer, .vro__suiv { color: #fff; background: var(--matiere); border: 1px solid var(--matiere); }
 .vro__lancer:hover, .vro__suiv:hover { background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .vro__prec, .vro__quitter { color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); }
@@ -1838,7 +1838,7 @@ romanisation.</p>
 .vro__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
 .vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
-.vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .vro__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .vro__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .vro__contenu { padding: 1.3rem 1.4rem 1.4rem; }
@@ -1846,12 +1846,12 @@ romanisation.</p>
 .vro.est-pret .vro__panneau.est-visible { display: block; }
 .vro__panneau + .vro__panneau { margin-top: 1.2rem; }
 .vro.est-pret .vro__panneau + .vro__panneau { margin-top: 0; }
-.vro__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
+.vro__fiche { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .95rem 1.15rem; }
 .vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .vro .vro__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .vro .vro__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .vro .vro__detail + .vro__detail { margin-top: .6rem; }
-.vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .vro .vro__auj + .vro__auj { margin-top: .6rem; }
 .vro .vro__auj strong { color: var(--matiere-fonce); }
 .vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
@@ -1927,7 +1927,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 <span><i style="background:var(--vro-imagine)"></i>Imaginé d'après ce qu'on sait d'ailleurs</span>
 <small>Les hauteurs sont presque toujours estimées&nbsp;: seuls les plans au sol ont été retrouvés.</small>
 </p>
-<p class="vro__aide">Glisse pour tourner · Clic droit ou Maj pour déplacer · Molette pour zoomer</p>
+<p class="vro__aide">Glisse pour tourner · Clic droit ou Maj pour déplacer · Molette pour zoomer</p>
 <p class="vro__bulle" aria-hidden="true"></p>
 <p class="vro__chargement" aria-hidden="true">Construction de Lutèce…</p>
 <div class="vro__secours" hidden><p class="vro__secours-texte"></p></div>
@@ -1995,7 +1995,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 <div class="vro__contenu">
 <div class="vro__panneau vro__panneau--accueil" data-partie="accueil" id="vro-accueil">
 <div class="vro__fiche">
-<span class="vro__lieu">Lutèce · Vers l&#x27;an 200</span>
+<span class="vro__lieu">Lutèce · Vers l&#x27;an 200</span>
 <span class="vro__role">Une ville romaine au bord de la Seine</span>
 <p class="vro__detail">Tu survoles Lutèce vers l&#x27;an 200. C&#x27;est l&#x27;ancêtre de Paris. Avant la conquête de la Gaule par Jules César, de -58 à -51, un peuple gaulois vit dans la région&nbsp;: les Parisii. À la fin du 1er siècle avant notre ère, sous l&#x27;empereur Auguste, les Romains bâtissent une ville nouvelle sur la rive gauche de la Seine. Elle s&#x27;étage sur le flanc d&#x27;une colline, aujourd&#x27;hui la montagne Sainte-Geneviève.</p>
 <p class="vro__detail">Lutèce est une petite ville&nbsp;: environ 15&nbsp;000 habitants, selon les estimations. Elle a pourtant tout ce qu&#x27;on trouve dans une ville romaine&nbsp;: un forum, des thermes, un théâtre, un amphithéâtre et un aqueduc. C&#x27;est ainsi que Rome romanise la Gaule. Peu à peu, les Gaulois adoptent la langue, les lois et la façon de vivre des Romains.</p>
@@ -2006,7 +2006,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="forum" id="vro-forum">
 <div class="vro__fiche">
-<span class="vro__lieu">Forum · Coeur de la ville</span>
+<span class="vro__lieu">Forum · Coeur de la ville</span>
 <span class="vro__role">Le forum, centre de la vie publique</span>
 <p class="vro__detail">Le forum est une grande place rectangulaire de 90&nbsp;m sur 180&nbsp;m, bordée de galeries couvertes&nbsp;: les portiques. On y fait des affaires, on y discute, on y apprend les nouvelles. Des boutiques s&#x27;ouvrent sur son mur extérieur.</p>
 <p class="vro__detail">À l&#x27;ouest se dresse un temple du culte impérial&nbsp;: on y honore l&#x27;empereur comme un dieu. À l&#x27;est, une grande basilique sert de tribunal et de lieu de réunion pour les magistrats qui dirigent la ville.</p>
@@ -2017,7 +2017,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="cardo" id="vro-cardo">
 <div class="vro__fiche">
-<span class="vro__lieu">Rue · Axe nord-sud</span>
+<span class="vro__lieu">Rue · Axe nord-sud</span>
 <span class="vro__role">Le cardo, la grande rue</span>
 <p class="vro__detail">Le cardo maximus est la rue principale de Lutèce. Il traverse la ville du sud au nord. Les autres rues le croisent à angle droit ou le suivent&nbsp;: elles forment un quadrillage. Sous les rues passent des égouts.</p>
 <p class="vro__detail">Au sud, le cardo devient la route d&#x27;Orléans, qui s&#x27;appelle alors Cenabum. Au nord, il franchit la Seine par l&#x27;île de la Cité. Les routes romaines relient Lutèce au reste de l&#x27;Empire&nbsp;: les soldats, les marchands et les nouvelles circulent plus vite.</p>
@@ -2027,7 +2027,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="maisons" id="vro-maisons">
 <div class="vro__fiche">
-<span class="vro__lieu">Quartiers · Vie quotidienne</span>
+<span class="vro__lieu">Quartiers · Vie quotidienne</span>
 <span class="vro__role">Les maisons de Lutèce</span>
 <p class="vro__detail">La plupart des habitants vivent dans des maisons d&#x27;un ou deux étages, le long des rues. Au rez-de-chaussée, beaucoup ont une boutique ou un atelier. Les familles riches vivent dans une domus&nbsp;: une grande maison bâtie autour d&#x27;une cour, avec des murs peints et parfois des mosaïques.</p>
 <p class="vro__detail">Les Gaulois bâtissaient surtout en bois et en terre, avec des toits de chaume. À Lutèce, on construit de plus en plus à la romaine&nbsp;: des murs de pierre et des toits de tuiles. Les murs sont couverts d&#x27;un enduit de sable et de chaux, puis peints.</p>
@@ -2037,7 +2037,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="thermes-cluny" id="vro-thermes-cluny">
 <div class="vro__fiche">
-<span class="vro__lieu">Thermes · Bains publics</span>
+<span class="vro__lieu">Thermes · Bains publics</span>
 <span class="vro__role">Les thermes du Nord, à Cluny</span>
 <p class="vro__detail">Les thermes sont des bains publics. On y va presque chaque jour pour se laver, faire du sport et voir ses amis. Le baigneur passe d&#x27;une salle chaude, le caldarium, à une salle tiède, le tepidarium. Il termine par le bain froid du frigidarium.</p>
 <p class="vro__detail">Ces grands thermes occupent tout un îlot&nbsp;: environ un hectare. Au sud s&#x27;étend la palestre, une cour pour les exercices. Au nord se trouvent les salles de bain. Elles sont chauffées par l&#x27;hypocauste&nbsp;: de l&#x27;air chaud circule sous les planchers.</p>
@@ -2048,7 +2048,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="thermes" id="vro-thermes">
 <div class="vro__fiche">
-<span class="vro__lieu">Thermes · Bains publics</span>
+<span class="vro__lieu">Thermes · Bains publics</span>
 <span class="vro__role">Deux autres thermes</span>
 <p class="vro__detail">Lutèce compte au moins trois thermes, beaucoup pour une petite ville. Les thermes de l&#x27;Est, sous l&#x27;actuel Collège de France, datent de la fin du 1er siècle. Une partie sert à soigner les malades, l&#x27;autre à se laver.</p>
 <p class="vro__detail">Les thermes du Sud, rue Gay-Lussac, datent de la fin du 1er siècle ou du début du 2e. Leur palestre abrite une piscine de 80&nbsp;m². Leurs latrines publiques accueillent cinquante personnes à la fois&nbsp;: on s&#x27;y assoit côte à côte!</p>
@@ -2058,7 +2058,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="arenes" id="vro-arenes">
 <div class="vro__fiche">
-<span class="vro__lieu">Amphithéâtre · Spectacles</span>
+<span class="vro__lieu">Amphithéâtre · Spectacles</span>
 <span class="vro__role">Les arènes de Lutèce</span>
 <p class="vro__detail">Les arènes accueillent de 15&nbsp;000 à 17&nbsp;000 spectateurs&nbsp;: autant, ou même plus, que tous les habitants de la ville. On peut y voir des combats de gladiateurs, des chasses aux animaux et des pièces de théâtre.</p>
 <p class="vro__detail">C&#x27;est un monument mixte. D&#x27;un côté, des gradins entourent une arène en ellipse d&#x27;environ 52&nbsp;m de long. De l&#x27;autre, une scène de 41&nbsp;m de long sert au théâtre. Les arènes sont bâties vers la fin du 1er siècle, en dehors du quadrillage des rues, sur la pente de la colline.</p>
@@ -2069,7 +2069,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="theatre" id="vro-theatre">
 <div class="vro__fiche">
-<span class="vro__lieu">Théâtre · Spectacles</span>
+<span class="vro__lieu">Théâtre · Spectacles</span>
 <span class="vro__role">Le théâtre de la rue Racine</span>
 <p class="vro__detail">En plus des arènes, Lutèce a un théâtre de taille moyenne, dans la ville même. On y présente des pièces et des spectacles de musique et de danse.</p>
 <p class="vro__detail">Ses gradins forment un arc de cercle. Trois allées courbes les séparent en étages. Le théâtre se trouve au croisement de deux grandes rues, au nord-ouest du forum.</p>
@@ -2079,7 +2079,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="aqueduc" id="vro-aqueduc">
 <div class="vro__fiche">
-<span class="vro__lieu">Aqueduc · Eau courante</span>
+<span class="vro__lieu">Aqueduc · Eau courante</span>
 <span class="vro__role">L&#x27;aqueduc de Lutèce</span>
 <p class="vro__detail">L&#x27;aqueduc apporte l&#x27;eau de sources situées au sud, autour de Wissous. Il mesure 26&nbsp;km de long. L&#x27;eau coule toute seule grâce à une pente très douce, le plus souvent dans un canal de pierre enterré.</p>
 <p class="vro__detail">À Arcueil, pour franchir la vallée de la Bièvre, l&#x27;aqueduc passe sur un pont haut de 14&nbsp;m. Arrivée en ville, l&#x27;eau alimente les thermes.</p>
@@ -2090,7 +2090,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="seine" id="vro-seine">
 <div class="vro__fiche">
-<span class="vro__lieu">Fleuve · Transport</span>
+<span class="vro__lieu">Fleuve · Transport</span>
 <span class="vro__role">La Seine, une grande route</span>
 <p class="vro__detail">La Seine est une route très fréquentée. Des chalands, des bateaux à fond plat, transportent du blé, du vin, de la pierre, du bois et de la poterie. Il est plus facile de déplacer une lourde charge sur l&#x27;eau que sur une route.</p>
 <p class="vro__detail">Ses rives n&#x27;ont pas de quais de pierre, sauf au port. Au sud-est, une petite rivière se jette dans la Seine&nbsp;: la Bièvre.</p>
@@ -2100,7 +2100,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="port" id="vro-port">
 <div class="vro__fiche">
-<span class="vro__lieu">Port · Les nautes</span>
+<span class="vro__lieu">Port · Les nautes</span>
 <span class="vro__role">Le port et les nautes</span>
 <p class="vro__detail">Le port se trouve sur l&#x27;île de la Cité, au bord du petit bras de la Seine. Des entrepôts y gardent les marchandises. L&#x27;île est aussi un lieu de passage&nbsp;: le cardo y traverse le fleuve.</p>
 <p class="vro__detail">Les bateliers de la Seine, les nautes, forment une association riche et puissante. Ils contrôlent le transport des marchandises sur le fleuve.</p>
@@ -2111,7 +2111,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="pilier" id="vro-pilier">
 <div class="vro__fiche">
-<span class="vro__lieu">Monument · Dieux romains et gaulois</span>
+<span class="vro__lieu">Monument · Dieux romains et gaulois</span>
 <span class="vro__role">Le pilier des Nautes</span>
 <p class="vro__detail">Sous l&#x27;empereur Tibère, qui règne de 14 à 37, les nautes offrent un pilier sculpté de plus de 5&nbsp;m de haut. Son inscription, en latin, le dédie à Jupiter. On y voit des dieux romains, comme Jupiter, Vulcain, Castor et Pollux. À côté figurent des dieux gaulois, comme Ésus, Cernunnos et un taureau accompagné de trois grues.</p>
 <p class="vro__detail">C&#x27;est le plus ancien monument connu qui mentionne les nautes. Il montre bien la romanisation&nbsp;: les Gaulois écrivent en latin et honorent les dieux romains, sans oublier les leurs.</p>
@@ -2121,7 +2121,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="ponts" id="vro-ponts">
 <div class="vro__fiche">
-<span class="vro__lieu">Ponts · Traverser la Seine</span>
+<span class="vro__lieu">Ponts · Traverser la Seine</span>
 <span class="vro__role">Les ponts de l&#x27;île</span>
 <p class="vro__detail">Deux ponts relient l&#x27;île de la Cité aux rives. Au sud, le Petit-Pont mène à la ville. Au nord, le Grand-Pont mène à la rive droite, d&#x27;où part la route du nord de la Gaule. Les ponts remplacent un gué&nbsp;: un endroit où l&#x27;on peut traverser le fleuve à pied.</p>
 <p class="vro__detail">Au 4e siècle, l&#x27;empereur Julien décrit l&#x27;île&nbsp;: un mur l&#x27;entoure et des ponts de bois y mènent des deux côtés.</p>
@@ -2131,7 +2131,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="necropole" id="vro-necropole">
 <div class="vro__fiche">
-<span class="vro__lieu">Cimetière · Hors de la ville</span>
+<span class="vro__lieu">Cimetière · Hors de la ville</span>
 <span class="vro__role">La nécropole Saint-Jacques</span>
 <p class="vro__detail">Les Romains enterrent leurs morts hors de la ville&nbsp;: la loi l&#x27;exige. Les tombes s&#x27;alignent le long des routes, à la sortie de Lutèce, pour que les voyageurs se souviennent des défunts.</p>
 <p class="vro__detail">La nécropole Saint-Jacques borde la route d&#x27;Orléans, au sud. Elle a servi du 1er au 4e siècle. Les archéologues y ont trouvé environ 400 sépultures.</p>
@@ -2141,7 +2141,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="campagne" id="vro-campagne">
 <div class="vro__fiche">
-<span class="vro__lieu">Campagne · Nourrir la ville</span>
+<span class="vro__lieu">Campagne · Nourrir la ville</span>
 <span class="vro__role">La campagne autour de Lutèce</span>
 <p class="vro__detail">Autour de la ville, les paysans cultivent du blé et de l&#x27;orge, élèvent des animaux et plantent de la vigne. De grands domaines agricoles, les villas, appartiennent à de riches propriétaires.</p>
 <p class="vro__detail">La rive droite, basse et humide, est en partie couverte de marais. Elle est encore peu habitée.</p>
@@ -4218,7 +4218,7 @@ utilisée. Explore la maquette pour suivre l'eau, de la source jusqu'à la
 ville. Choisis une partie pour découvrir son rôle.</p>
 <section class="aqu" id="aqueduc-romain" data-reinitialiser aria-label="Maquette 3D d&#x27;un aqueduc romain">
 <style>
-.aqu { --aqu-repere: #22374F; --aqu-repere-texte: #FFFFFF; --aqu-choix: #D2952E; --aqu-choix-voile: rgba(210, 149, 46, .2); --aqu-eau: #2F7FC1; --aqu-eau-voile: rgba(47, 127, 193, .14); --aqu-siphon: #6A4FA3; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; }
+.aqu { --aqu-repere: #22374F; --aqu-repere-texte: #FFFFFF; --aqu-choix: #D2952E; --aqu-choix-voile: rgba(210, 149, 46, .2); --aqu-eau: #2F7FC1; --aqu-eau-voile: rgba(47, 127, 193, .14); --aqu-siphon: #6A4FA3; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; }
 html[data-sombre="on"] .aqu { --aqu-repere: #8FB4DC; --aqu-repere-texte: #10171F; --aqu-choix: #E5AC44; --aqu-choix-voile: rgba(229, 172, 68, .24); --aqu-eau: #7DBBEA; --aqu-eau-voile: rgba(125, 187, 234, .16); --aqu-siphon: #B9A2EC; }
 .aqu .aqu__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .aqu .aqu__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -4236,9 +4236,9 @@ html[data-sombre="on"] .aqu__scene { background: #3A3944; }
 .aqu .aqu__ancre { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: 0; pointer-events: none; transition: opacity .2s; will-change: transform; }
 .aqu .aqu__ancre.est-visible { opacity: 1; }
 .aqu .aqu__ancre.est-visible .aqu__repere { pointer-events: auto; }
-.aqu .aqu__repere { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: .38rem; margin: 0; font-family: var(--titre); font-weight: 650; font-size: .76rem; line-height: 1.2; color: #1F2328; background: rgba(255, 255, 255, .95); border: 1px solid rgba(31, 35, 40, .18); border-radius: 100px; padding: .16rem .66rem .16rem .18rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, .22); pointer-events: none; }
+.aqu .aqu__repere { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: .38rem; margin: 0; font-family: var(--titre); font-weight: 650; font-size: .76rem; line-height: 1.2; color: #1F2328; background: rgba(255, 255, 255, .95); border: 1px solid rgba(31, 35, 40, .18); border-radius: 0; padding: .16rem .66rem .16rem .18rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, .22); pointer-events: none; }
 .aqu .aqu__repere:hover .aqu__repere-nom { text-decoration: underline; }
-.aqu .aqu__repere.est-compact { padding: .16rem; gap: 0; }
+.aqu .aqu__repere.est-compact { padding: .16rem; gap: 0; border-radius: 50%; }
 .aqu .aqu__repere.est-compact .aqu__repere-nom { display: none; }
 .aqu .aqu__repere.est-choisi { background: var(--aqu-choix); border-color: var(--aqu-choix); color: #1A2530; }
 .aqu .aqu__repere.est-choisi .aqu__num { background: #1A2530; color: #fff; }
@@ -4258,19 +4258,19 @@ html[data-sombre="on"] .aqu__jauge-texte { fill: #FFE4CC; stroke: rgba(16, 20, 2
 /* Étiquette hors du cadre ou sans place : elle s'efface en fondu, sans bascule brusque. */
 .aqu .aqu__repere.est-hors, .aqu .aqu__repere.est-hors:hover { opacity: 0; pointer-events: none; }
 .aqu__outils { position: absolute; top: .65rem; left: .65rem; right: .65rem; display: flex; flex-wrap: wrap; gap: .3rem; pointer-events: none; }
-.aqu__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
+.aqu__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
 .aqu__outil:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__outil--rond { width: 2.05rem; padding: .32rem 0; font-size: .95rem; text-align: center; }
 .aqu__outil--droite { margin-left: auto; }
 .aqu:not(.est-plein-ecran) .aqu__outil[data-action="texte"] { display: none; }
-.aqu .aqu__bandeau { position: absolute; left: .65rem; top: 3.05rem; z-index: 2; margin: 0; padding: .3rem .85rem; border-radius: 100px; background: var(--aqu-choix); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .82rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); max-width: calc(100% - 1.3rem); pointer-events: none; }
+.aqu .aqu__bandeau { position: absolute; left: .65rem; top: 3.05rem; z-index: 2; margin: 0; padding: .3rem .85rem; border-radius: 0; background: var(--aqu-choix); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .82rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); max-width: calc(100% - 1.3rem); pointer-events: none; }
 .aqu .aqu__bandeau[hidden] { display: none; }
-.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: 0; pointer-events: none; opacity: 0; transition: opacity .12s; }
 .aqu .aqu__bulle.est-visible { opacity: 1; }
 .aqu .aqu__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E1DDD2; pointer-events: none; transition: opacity .4s; }
 html[data-sombre="on"] .aqu .aqu__chargement { color: #D9D6E2; background: #3A3944; }
 .aqu.est-construite .aqu__chargement { opacity: 0; visibility: hidden; }
-.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: 0; transition: opacity .5s; pointer-events: none; }
 .aqu.a-bouge .aqu__aide { opacity: 0; }
 .aqu .aqu__credit { position: absolute; left: .65rem; bottom: .55rem; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; color: rgba(31, 35, 40, .75); text-shadow: 0 0 3px rgba(255, 255, 255, .9); pointer-events: none; }
 html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-shadow: 0 0 3px rgba(0, 0, 0, .9); }
@@ -4281,14 +4281,14 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu.a-plan .aqu__scene { height: 70vh; height: clamp(18rem, 70cqw, 80vh); }
 .aqu.a-plan .aqu__secours { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .6rem; padding: .8rem; }
 .aqu.a-plan .aqu__secours-texte { align-self: center; }
-.aqu__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: var(--rayon); }
+.aqu__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: 0; }
 /* ------------------------------------------------------------ choix et texte */
 .aqu__cote { container-type: inline-size; }
 .aqu__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .aqu__groupe { display: grid; grid-template-columns: 9.5rem 1fr; align-items: start; gap: .4rem .75rem; }
 .aqu .aqu__groupe-nom { margin: 0; padding-top: .55rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .aqu__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
-.aqu__bouton { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.aqu__bouton { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .aqu__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .aqu__bouton[data-lieu] { padding-left: .3rem; }
@@ -4309,15 +4309,15 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu .aqu__sous-titre { display: block; margin: 1rem 0 .3rem; font-family: var(--titre); font-weight: 700; font-size: .86rem; color: var(--encre); }
 .aqu .aqu__puces { display: flex; flex-wrap: wrap; gap: .35rem; margin: .2rem 0 .4rem; padding: 0; list-style: none; }
 .aqu .aqu__puces > li { margin: 0; padding: 0; }
-.aqu__puce { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .22rem .7rem; cursor: pointer; }
+.aqu__puce { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .22rem .7rem; cursor: pointer; }
 .aqu__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__puce[data-lieu] { padding-left: .25rem; }
 .aqu__puce .aqu__num { width: 1.2rem; height: 1.2rem; font-size: .75rem; }
-.aqu .aqu__savais { margin: 1rem 0 0; padding: .8rem 1.1rem; border-left: 3px solid var(--aqu-choix); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .93rem; line-height: 1.55; }
+.aqu .aqu__savais { margin: 1rem 0 0; padding: .8rem 1.1rem; border-left: 3px solid var(--aqu-choix); background: var(--surface-2); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .aqu .aqu__savais strong { color: var(--encre); }
 .aqu .aqu__consignes { margin: .4rem 0 1rem; padding: 0; list-style: none; font-size: .95rem; line-height: 1.55; }
 .aqu .aqu__consignes > li { margin: .25rem 0; padding: .3rem 0 .3rem .75rem; border-left: 3px solid var(--aqu-eau-voile); list-style: none; }
-.aqu__appel { display: inline-flex; align-items: center; gap: .5rem; margin: .2rem 0; font-family: var(--titre); font-weight: 700; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 100px; padding: .55rem 1.15rem; cursor: pointer; }
+.aqu__appel { display: inline-flex; align-items: center; gap: .5rem; margin: .2rem 0; font-family: var(--titre); font-weight: 700; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 0; padding: .55rem 1.15rem; cursor: pointer; }
 .aqu__appel:hover { background: var(--matiere); }
 .aqu__retour { margin: 1.1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--matiere-fonce); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: .15em; }
 .aqu__etape-tete { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: .45rem; }
@@ -4326,9 +4326,9 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu__progres span { width: .55rem; height: .55rem; border-radius: 50%; background: var(--trait); }
 .aqu__progres span.est-fait { background: var(--matiere); }
 .aqu__progres span.est-actuel { background: var(--matiere-fonce); box-shadow: 0 0 0 2px var(--matiere-voile); }
-.aqu .aqu__question { margin: .9rem 0 0; padding: .75rem 1rem; border: 1px dashed var(--matiere); border-radius: var(--rayon); font-family: var(--titre); font-weight: 600; font-size: .92rem; line-height: 1.45; color: var(--matiere-fonce); }
+.aqu .aqu__question { margin: .9rem 0 0; padding: .75rem 1rem; border: 1px dashed var(--matiere); border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: .92rem; line-height: 1.45; color: var(--matiere-fonce); }
 .aqu__nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin-top: 1.1rem; }
-.aqu__nav button { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; }
+.aqu__nav button { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem 1rem; cursor: pointer; }
 .aqu__nav button:hover:not(:disabled) { background: var(--matiere-voile); }
 .aqu__nav button:disabled { opacity: .4; cursor: default; }
 .aqu__nav button.aqu__suivant, .aqu__nav button.aqu__terminer { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -4399,16 +4399,16 @@ html[data-sombre="on"] .aqu .aqu__role { color: var(--encre); }
 html[data-sombre="on"] .aqu__bouton--outil[aria-pressed="true"] { color: #10171F; }
 .aqu .aqu__role-texte { margin: 0 0 .8rem; font-family: var(--titre); font-weight: 600; font-size: .92rem; color: var(--encre-doux); }
 .aqu .aqu__chiffres { display: flex; flex-wrap: wrap; gap: .4rem; margin: .1rem 0 .9rem; padding: 0; list-style: none; }
-.aqu .aqu__chiffres > li { margin: 0; padding: .3rem .7rem; border-radius: var(--rayon); background: var(--aqu-eau-voile); font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
+.aqu .aqu__chiffres > li { margin: 0; padding: .3rem .7rem; border-radius: 0; background: var(--aqu-eau-voile); font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
 .aqu .aqu__chiffres > li::marker { content: none; }
-.aqu__agir { display: inline-flex; align-items: center; gap: .45rem; margin: .1rem 0 .8rem; font-family: var(--titre); font-weight: 700; font-size: .84rem; color: var(--aqu-eau); background: var(--surface); border: 1.5px solid var(--aqu-eau); border-radius: 100px; padding: .38rem .95rem; cursor: pointer; }
+.aqu__agir { display: inline-flex; align-items: center; gap: .45rem; margin: .1rem 0 .8rem; font-family: var(--titre); font-weight: 700; font-size: .84rem; color: var(--aqu-eau); background: var(--surface); border: 1.5px solid var(--aqu-eau); border-radius: 0; padding: .38rem .95rem; cursor: pointer; }
 .aqu__agir:hover { background: var(--aqu-eau-voile); }
 .aqu__agir[aria-pressed="true"] { color: #fff; background: var(--aqu-eau); }
 .aqu__agir[data-outil="siphon"] { color: var(--aqu-siphon); border-color: var(--aqu-siphon); }
 .aqu__agir[data-outil="siphon"][aria-pressed="true"] { color: #fff; background: var(--aqu-siphon); }
 html[data-sombre="on"] .aqu__agir[aria-pressed="true"] { color: #10171F; }
 .aqu .aqu__liste-siphon { margin: .2rem 0 .9rem; padding: 0; list-style: none; display: grid; gap: .45rem; }
-.aqu .aqu__liste-siphon > li { margin: 0; padding: .55rem .8rem; border-left: 3px solid var(--aqu-siphon); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .92rem; line-height: 1.5; }
+.aqu .aqu__liste-siphon > li { margin: 0; padding: .55rem .8rem; border-left: 3px solid var(--aqu-siphon); background: var(--surface-2); border-radius: 0; font-size: .92rem; line-height: 1.5; }
 .aqu .aqu__liste-siphon strong { display: block; font-family: var(--titre); color: var(--encre); }
 .aqu .aqu__nav-visite { display: none; }
 .aqu.est-visite .aqu__nav-visite { display: block; }
@@ -4417,7 +4417,7 @@ html[data-sombre="on"] .aqu__agir[aria-pressed="true"] { color: #10171F; }
   .aqu .aqu__ancre, .aqu .aqu__repere, .aqu .aqu__bulle { transition: none; }
 }
 </style>
-<div class="aqu__entete"><p class="aqu__titre" role="heading" aria-level="3">L&#x27;aqueduc romain, de la source à la ville</p><p class="aqu__consigne">Fais tourner la maquette · choisis une partie</p></div>
+<div class="aqu__entete"><p class="aqu__titre" role="heading" aria-level="3">L&#x27;aqueduc romain, de la source à la ville</p><p class="aqu__consigne">Fais tourner la maquette · choisis une partie</p></div>
 <div class="aqu__scene">
 <canvas class="aqu__toile" tabindex="0" role="img" aria-label="Maquette 3D d&#x27;un aqueduc romain inspiré de celui de Nîmes&nbsp;: la source et son bassin de captage, le canal enterré avec ses regards, un tunnel, un mur et des arcades, le pont du Gard à trois rangs d&#x27;arches, puis le bassin de répartition à l&#x27;entrée de la ville, d&#x27;où des tuyaux de plomb mènent l&#x27;eau aux fontaines publiques, aux thermes et aux maisons riches. Les égouts évacuent l&#x27;eau vers un ruisseau. Utilise les boutons des parties pour lire les explications."></canvas>
 <svg class="aqu__traits" aria-hidden="true" focusable="false"></svg>
@@ -4429,7 +4429,7 @@ html[data-sombre="on"] .aqu__agir[aria-pressed="true"] { color: #10171F; }
 <button type="button" class="aqu__outil aqu__outil--droite" data-action="texte" aria-expanded="true">Masquer le texte</button>
 </div>
 <p class="aqu__bandeau" hidden></p>
-<p class="aqu__aide">Glisse pour tourner · Clic droit ou Maj pour déplacer · Molette pour zoomer</p>
+<p class="aqu__aide">Glisse pour tourner · Clic droit ou Maj pour déplacer · Molette pour zoomer</p>
 <p class="aqu__bulle" aria-hidden="true"></p>
 <p class="aqu__chargement" aria-hidden="true">Construction de l&#x27;aqueduc…</p>
 <div class="aqu__secours" hidden><p class="aqu__secours-texte"></p></div>
@@ -7618,7 +7618,7 @@ toutes les décisions passent par toi.</p>
   </div>
 </footer>
 
-<script src="/page.js?v=68daf21c" defer></script>
+<script src="/page.js?v=c2cbb146" defer></script>
 
 </body>
 </html>
