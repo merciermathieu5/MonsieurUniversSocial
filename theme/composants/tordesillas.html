@@ -1,6 +1,6 @@
 <section class="tds" id="tordesillas" data-mode="royaumes" data-reinitialiser aria-label="Carte interactive : le partage du monde par le traité de Tordesillas">
 <style>
-.tds { --tds-espagne: #A3161C; --tds-portugal: #0B6B1E; --tds-autre: #4B3B7A; --tds-neutre: #67747E; --tds-ok: #22557F; --tds-hors: #B4461B; --tds-mer: #DCE6EE; --tds-terre: #FAF8F3; --tds-cote: #8DA2B5; --tds-halo: #FAF8F3; --tds-zone-espagne: #F2E0DD; --tds-zone-portugal: #DDEBE0; --tds-langue-espagnol: #E9B9BB; --tds-langue-portugais: #A9D5B0; --tds-langue-autre: #D3CCE6; --tds-france: #2457A6; --tds-angleterre: #8A6100; --tds-possession-espagne: #E9B9BB; --tds-possession-portugal: #A9D5B0; --tds-possession-france: #B3CBEA; --tds-possession-angleterre: #EFD38A; --tds-possession-autres: #B5BDC4; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: tds / inline-size; }
+.tds { --tds-espagne: #A3161C; --tds-portugal: #0B6B1E; --tds-autre: #4B3B7A; --tds-neutre: #67747E; --tds-ok: #22557F; --tds-hors: #B4461B; --tds-mer: #DCE6EE; --tds-terre: #FAF8F3; --tds-cote: #8DA2B5; --tds-halo: #FAF8F3; --tds-zone-espagne: #F2E0DD; --tds-zone-portugal: #DDEBE0; --tds-langue-espagnol: #E9B9BB; --tds-langue-portugais: #A9D5B0; --tds-langue-autre: #D3CCE6; --tds-france: #2457A6; --tds-angleterre: #8A6100; --tds-possession-espagne: #E9B9BB; --tds-possession-portugal: #A9D5B0; --tds-possession-france: #B3CBEA; --tds-possession-angleterre: #EFD38A; --tds-possession-autres: #B5BDC4; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: tds / inline-size; }
 html[data-sombre="on"] .tds { --tds-espagne: #F08A8E; --tds-portugal: #74C98A; --tds-autre: #B9A8F0; --tds-neutre: #8B98A3; --tds-ok: #8FB4DC; --tds-hors: #F2A06B; --tds-mer: #13202D; --tds-terre: #313E4C; --tds-cote: #56708D; --tds-halo: #18222D; --tds-zone-espagne: #35232A; --tds-zone-portugal: #1B3129; --tds-langue-espagnol: #6A3236; --tds-langue-portugais: #2E5A39; --tds-langue-autre: #403A60; --tds-france: #8DB0EE; --tds-angleterre: #E5BC5C; --tds-possession-espagne: #6A3236; --tds-possession-portugal: #2E5A39; --tds-possession-france: #2B4672; --tds-possession-angleterre: #5F4C1C; --tds-possession-autres: #4E5965; }
 .tds .tds__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .tds .tds__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -79,17 +79,17 @@ html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 /* Les boutons forment une barre au-dessus de la carte, jamais par-dessus : posés sur la carte,
    ils cachaient le nord de l'Europe (l'Angleterre et le nord de la France). */
 .tds .tds__modes { display: flex; gap: .3rem; flex-wrap: wrap; padding: .55rem .65rem; background: var(--surface); border-bottom: 1px solid var(--trait); }
-.tds__mode { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.tds__mode { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .tds__mode:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tds__mode[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
-.tds .tds__union { position: absolute; bottom: .65rem; right: .65rem; z-index: 1; max-width: 15rem; margin: 0; padding: .4rem .75rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-left: 3px solid var(--signal); border-radius: var(--rayon); }
+.tds .tds__union { position: absolute; bottom: .65rem; right: .65rem; z-index: 1; max-width: 15rem; margin: 0; padding: .4rem .75rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.35; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-left: 3px solid var(--signal); border-radius: 0; }
 .tds .tds__union[hidden] { display: none; }
-.tds .tds__vue-entiere { position: absolute; top: .65rem; right: .65rem; z-index: 2; display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.tds .tds__vue-entiere { position: absolute; top: .65rem; right: .65rem; z-index: 2; display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .tds .tds__vue-entiere:hover { background: var(--matiere-voile); }
 .tds .tds__vue-entiere:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .tds .tds__vue-entiere[hidden] { display: none; }
 .tds .tds__vue-entiere svg { width: .8rem; height: .8rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.tds .tds__aide-zoom { display: none; position: absolute; bottom: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .25rem .6rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .02em; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); pointer-events: none; }
+.tds .tds__aide-zoom { display: none; position: absolute; bottom: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .25rem .6rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .02em; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; pointer-events: none; }
 .tds.est-plein-ecran .tds__aide-zoom { display: block; }
 .tds.est-plein-ecran.est-zoome .tds__svg { cursor: grab; }
 .tds.est-plein-ecran.est-glisse .tds__svg { cursor: grabbing; }
@@ -98,10 +98,10 @@ html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 .tds__cle { display: inline-flex; align-items: center; gap: .4rem; }
 .tds__icone { width: .95rem; height: .95rem; flex: none; overflow: visible; }
 .tds__icone .tds__forme { stroke-width: 1px; }
-.tds__icone--terre { width: 1.1rem; height: .8rem; border-radius: 2px; }
+.tds__icone--terre { width: 1.1rem; height: .8rem; border-radius: 0; }
 .tds__cles { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; }
 /* En mode possessions, les clés de couleur sont des boutons : elles ouvrent la description. */
-.tds .tds__cle--bouton { margin: -.2rem -.45rem; padding: .2rem .45rem; font: inherit; color: inherit; text-align: left; background: none; border: 1px solid transparent; border-radius: 100px; cursor: pointer; }
+.tds .tds__cle--bouton { margin: -.2rem -.45rem; padding: .2rem .45rem; font: inherit; color: inherit; text-align: left; background: none; border: 1px solid transparent; border-radius: 0; cursor: pointer; }
 .tds .tds__cle--bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tds .tds__cle--bouton[aria-pressed="true"] { color: var(--encre); background: var(--surface-2); border-color: var(--encre-pale); }
 .tds .tds__cle--bouton:focus-visible { outline: 2px solid var(--matiere); outline-offset: 1px; }
@@ -112,10 +112,10 @@ html[data-sombre="on"] .tds .tds__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-pressed="true"] { color: #10171F; }
 .tds__glissiere { --pouce: 1.15rem; position: relative; flex: 1; min-width: 0; }
 .tds__curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 1.6rem; margin: 0; background: transparent; cursor: pointer; }
-.tds__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 4px; }
-.tds__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
-.tds__curseur::-moz-range-track { height: .4rem; border-radius: 1rem; background: var(--trait); }
-.tds__curseur::-moz-range-progress { height: .4rem; border-radius: 1rem; background: var(--matiere); }
+.tds__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 0; }
+.tds__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 0; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
+.tds__curseur::-moz-range-track { height: .4rem; border-radius: 0; background: var(--trait); }
+.tds__curseur::-moz-range-progress { height: .4rem; border-radius: 0; background: var(--matiere); }
 .tds__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .tds__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .tds__axe { position: relative; height: 1.2rem; }
@@ -132,7 +132,7 @@ html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-press
 .tds__lecture { border-top: 1px solid var(--trait); background: var(--surface); container: lecture / inline-size; }
 .tds__lecture-interieur { display: flex; flex-direction: column; }
 .tds .tds__onglets { display: flex; gap: .2rem; padding: .55rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.tds__onglet { min-width: 0; max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .8rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: var(--rayon) var(--rayon) 0 0; background: transparent; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
+.tds__onglet { min-width: 0; max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .8rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: 0; background: transparent; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
 .tds__onglet:hover { color: var(--matiere-fonce); }
 .tds__onglet[aria-selected="true"] { color: var(--matiere-fonce); background: var(--surface); border-color: var(--trait); box-shadow: inset 0 3px 0 var(--matiere); }
 .tds__onglet[data-onglet="lieu"][aria-selected="true"] { box-shadow: inset 0 3px 0 var(--signal); }
@@ -147,12 +147,12 @@ html[data-sombre="on"] .tds__jouer, html[data-sombre="on"] .tds__mode[aria-press
 .tds .tds__intertitre { margin: 0 0 .55rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .tds .tds__paragraphe { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
 .tds .tds__paragraphe--note { font-size: .88rem; color: var(--encre-doux); }
-.tds__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
+.tds__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .tds__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .tds__bouton:disabled { opacity: .45; cursor: default; }
 .tds__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .tds__bouton:hover:not(:disabled), html[data-sombre="on"] .tds__bouton--plein { color: #10171F; }
-.tds .tds__badge { display: inline-block; margin: 0 0 .65rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; background: var(--tds-neutre); }
+.tds .tds__badge { display: inline-block; margin: 0 0 .65rem; padding: .22rem .75rem; border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; background: var(--tds-neutre); }
 .tds .tds__badge[data-couleur="espagne"] { background: var(--tds-espagne); }
 .tds .tds__badge[data-couleur="portugal"] { background: var(--tds-portugal); }
 .tds .tds__badge[data-couleur="autre"] { background: var(--tds-autre); }
@@ -164,16 +164,16 @@ html[data-sombre="on"] .tds .tds__badge[data-couleur="autochtones"] { color: var
 .tds .tds__infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem 1.2rem; margin: 0 0 .75rem; }
 .tds .tds__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .tds .tds__infos dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .88rem; line-height: 1.35; }
-.tds .tds__verdict { margin: 0 0 .75rem; padding: .55rem .8rem; border-left: 3px solid var(--tds-neutre); border-radius: 0 var(--rayon) var(--rayon) 0; background: var(--surface-2); font-family: var(--titre); font-size: .86rem; line-height: 1.45; }
-.tds .tds__verdict[data-verdict="ok"] { border-left-color: var(--tds-ok); }
-.tds .tds__verdict[data-verdict="hors"] { border-left-color: var(--tds-hors); }
-.tds .tds__verdict[data-verdict="exclu"] { border-left-color: var(--tds-autre); }
+.tds .tds__verdict { margin: 0 0 .75rem; padding: .55rem .8rem; border-top: 3px solid var(--tds-neutre); border-radius: 0; background: var(--surface-2); font-family: var(--titre); font-size: .86rem; line-height: 1.45; }
+.tds .tds__verdict[data-verdict="ok"] { border-top-color: var(--tds-ok); }
+.tds .tds__verdict[data-verdict="hors"] { border-top-color: var(--tds-hors); }
+.tds .tds__verdict[data-verdict="exclu"] { border-top-color: var(--tds-autre); }
 .tds .tds__liste { border-top: 1px solid var(--trait); }
 .tds .tds__liste > summary { padding: .75rem 1.2rem; cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
 .tds .tds__groupes { display: grid; gap: .7rem; padding: 0 1.2rem 1.1rem; }
 .tds .tds__groupe-nom { display: block; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .tds__puces { display: flex; flex-wrap: wrap; gap: .35rem; }
-.tds__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.tds__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .tds__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tds__puce[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .tds__puce[aria-pressed="true"] { color: #10171F; }

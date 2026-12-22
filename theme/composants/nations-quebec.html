@@ -1,6 +1,6 @@
 <section class="nat" id="nations-quebec" data-reinitialiser aria-label="Carte des onze nations autochtones du Québec">
 <style>
-.nat { --nat-terre: #E6E1D2; --nat-qc: #F1ECDF; --nat-voisin: #DDD8CB; --nat-mer: #A9CBE6; --nat-lac: #A9CBE6; --nat-lac-trait: #7DA7CB; --nat-riviere: #8DB6D8; --nat-eau-nom: #2D5F8A; --nat-frontiere: #9B9384; --nat-halo: #FBFBF8; --nat-lieu: #2A3440; --nat-trait: #FFFFFF; --nat-ecole: #B3002D; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: nat / inline-size; }
+.nat { --nat-terre: #E6E1D2; --nat-qc: #F1ECDF; --nat-voisin: #DDD8CB; --nat-mer: #A9CBE6; --nat-lac: #A9CBE6; --nat-lac-trait: #7DA7CB; --nat-riviere: #8DB6D8; --nat-eau-nom: #2D5F8A; --nat-frontiere: #9B9384; --nat-halo: #FBFBF8; --nat-lieu: #2A3440; --nat-trait: #FFFFFF; --nat-ecole: #B3002D; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: nat / inline-size; }
 html[data-sombre="on"] .nat { --nat-terre: #333D47; --nat-qc: #3B4651; --nat-voisin: #2B343D; --nat-mer: #1B3550; --nat-lac: #1F3D5A; --nat-lac-trait: #31597C; --nat-riviere: #3F6688; --nat-eau-nom: #9CC7EC; --nat-frontiere: #7C766B; --nat-halo: #18222D; --nat-lieu: #E7E2D6; --nat-trait: #10171F; --nat-ecole: #FF7A93; }
 .nat .nat__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .nat .nat__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -28,7 +28,7 @@ html[data-sombre="on"] .nat .nat__consigne { color: var(--encre-pale); }
 .nat__etiquette--choisie { font-weight: 700; fill: var(--encre); }
 .nat__ville { fill: var(--nat-lieu); stroke: var(--nat-halo); stroke-width: 1.2px; vector-effect: non-scaling-stroke; pointer-events: none; }
 .nat .nat__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.nat .nat__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.nat .nat__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .nat .nat__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .nat .nat__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nat .nat__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -41,10 +41,10 @@ html[data-sombre="on"] .nat .nat__consigne { color: var(--encre-pale); }
 .nat ul > li::marker, .nat ol > li::marker { content: none; }
 .nat .nat__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .nat .nat__couches > li { margin: 0; padding: 0; }
-.nat .nat__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.nat .nat__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .nat .nat__couche:hover { background: var(--matiere-voile); }
 .nat .nat__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.nat .nat__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.nat .nat__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .nat .nat__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .nat .nat__couche[aria-pressed="true"] .nat__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .nat .nat__couche[aria-pressed="true"] .nat__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
@@ -55,7 +55,7 @@ html[data-sombre="on"] .nat .nat__couche[aria-pressed="true"] .nat__couche-case:
 .nat .nat__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nat .nat__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .nat .nat__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); }
-.nat .nat__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.nat .nat__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .nat .nat__chiffres > div { min-width: 0; }
 .nat .nat__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .nat .nat__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -63,7 +63,7 @@ html[data-sombre="on"] .nat .nat__couche[aria-pressed="true"] .nat__couche-case:
 .nat .nat__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nat .nat__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .nat .nat__liste > li { margin: 0; padding: 0; }
-.nat .nat__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.nat .nat__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .nat .nat__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .nat .nat__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nat .nat__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
@@ -71,8 +71,8 @@ html[data-sombre="on"] .nat .nat__couche[aria-pressed="true"] .nat__couche-case:
 .nat .nat__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .nat .nat__toutes { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
 .nat .nat__toutes > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
-.nat .nat__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
-.nat .nat__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.nat .nat__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 0; }
+.nat .nat__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .nat .nat__retour:hover { background: var(--matiere-voile); }
 .nat .nat__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nat .nat__actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .85rem; }

@@ -1,6 +1,6 @@
 <section class="lec" id="declaration-independance" aria-label="Le texte de la Déclaration d'indépendance des États-Unis">
 <style>
-.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.lec { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .lec .lec__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lec .lec__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lec .lec__entete { background: var(--matiere-voile); }
@@ -8,7 +8,7 @@ html[data-sombre="on"] .lec .lec__titre { color: var(--encre); }
 .lec__reglages { display: flex; align-items: center; gap: .4rem; }
 .lec__reglages span { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-right: .3rem; }
 html[data-sombre="on"] .lec__reglages span { color: var(--encre-pale); }
-.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 100px; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
+.lec__zoom { font-family: var(--titre); font-weight: 700; font-size: .88rem; line-height: 1; color: var(--matiere-fonce); background: #fff; border: 0; border-radius: 0; width: 2.1rem; height: 2.1rem; cursor: pointer; transition: transform .12s, background .12s; }
 .lec__zoom:hover:not(:disabled) { transform: translateY(-1px); background: var(--signal); }
 .lec__zoom:disabled { opacity: .45; cursor: default; }
 .lec__taille { font-family: var(--donnee); font-size: .75rem; color: rgba(255,255,255,.8); min-width: 3.1rem; text-align: center; }

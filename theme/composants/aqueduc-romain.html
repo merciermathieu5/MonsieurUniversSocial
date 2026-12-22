@@ -1,6 +1,6 @@
 <section class="aqu" id="aqueduc-romain" data-reinitialiser aria-label="Maquette 3D d&#x27;un aqueduc romain">
 <style>
-.aqu { --aqu-repere: #22374F; --aqu-repere-texte: #FFFFFF; --aqu-choix: #D2952E; --aqu-choix-voile: rgba(210, 149, 46, .2); --aqu-eau: #2F7FC1; --aqu-eau-voile: rgba(47, 127, 193, .14); --aqu-siphon: #6A4FA3; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; }
+.aqu { --aqu-repere: #22374F; --aqu-repere-texte: #FFFFFF; --aqu-choix: #D2952E; --aqu-choix-voile: rgba(210, 149, 46, .2); --aqu-eau: #2F7FC1; --aqu-eau-voile: rgba(47, 127, 193, .14); --aqu-siphon: #6A4FA3; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; }
 html[data-sombre="on"] .aqu { --aqu-repere: #8FB4DC; --aqu-repere-texte: #10171F; --aqu-choix: #E5AC44; --aqu-choix-voile: rgba(229, 172, 68, .24); --aqu-eau: #7DBBEA; --aqu-eau-voile: rgba(125, 187, 234, .16); --aqu-siphon: #B9A2EC; }
 .aqu .aqu__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .aqu .aqu__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -18,9 +18,9 @@ html[data-sombre="on"] .aqu__scene { background: #3A3944; }
 .aqu .aqu__ancre { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: 0; pointer-events: none; transition: opacity .2s; will-change: transform; }
 .aqu .aqu__ancre.est-visible { opacity: 1; }
 .aqu .aqu__ancre.est-visible .aqu__repere { pointer-events: auto; }
-.aqu .aqu__repere { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: .38rem; margin: 0; font-family: var(--titre); font-weight: 650; font-size: .76rem; line-height: 1.2; color: #1F2328; background: rgba(255, 255, 255, .95); border: 1px solid rgba(31, 35, 40, .18); border-radius: 100px; padding: .16rem .66rem .16rem .18rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, .22); pointer-events: none; }
+.aqu .aqu__repere { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: .38rem; margin: 0; font-family: var(--titre); font-weight: 650; font-size: .76rem; line-height: 1.2; color: #1F2328; background: rgba(255, 255, 255, .95); border: 1px solid rgba(31, 35, 40, .18); border-radius: 0; padding: .16rem .66rem .16rem .18rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, .22); pointer-events: none; }
 .aqu .aqu__repere:hover .aqu__repere-nom { text-decoration: underline; }
-.aqu .aqu__repere.est-compact { padding: .16rem; gap: 0; }
+.aqu .aqu__repere.est-compact { padding: .16rem; gap: 0; border-radius: 50%; }
 .aqu .aqu__repere.est-compact .aqu__repere-nom { display: none; }
 .aqu .aqu__repere.est-choisi { background: var(--aqu-choix); border-color: var(--aqu-choix); color: #1A2530; }
 .aqu .aqu__repere.est-choisi .aqu__num { background: #1A2530; color: #fff; }
@@ -40,19 +40,19 @@ html[data-sombre="on"] .aqu__jauge-texte { fill: #FFE4CC; stroke: rgba(16, 20, 2
 /* Étiquette hors du cadre ou sans place : elle s'efface en fondu, sans bascule brusque. */
 .aqu .aqu__repere.est-hors, .aqu .aqu__repere.est-hors:hover { opacity: 0; pointer-events: none; }
 .aqu__outils { position: absolute; top: .65rem; left: .65rem; right: .65rem; display: flex; flex-wrap: wrap; gap: .3rem; pointer-events: none; }
-.aqu__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
+.aqu__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
 .aqu__outil:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__outil--rond { width: 2.05rem; padding: .32rem 0; font-size: .95rem; text-align: center; }
 .aqu__outil--droite { margin-left: auto; }
 .aqu:not(.est-plein-ecran) .aqu__outil[data-action="texte"] { display: none; }
-.aqu .aqu__bandeau { position: absolute; left: .65rem; top: 3.05rem; z-index: 2; margin: 0; padding: .3rem .85rem; border-radius: 100px; background: var(--aqu-choix); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .82rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); max-width: calc(100% - 1.3rem); pointer-events: none; }
+.aqu .aqu__bandeau { position: absolute; left: .65rem; top: 3.05rem; z-index: 2; margin: 0; padding: .3rem .85rem; border-radius: 0; background: var(--aqu-choix); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .82rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); max-width: calc(100% - 1.3rem); pointer-events: none; }
 .aqu .aqu__bandeau[hidden] { display: none; }
-.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: 0; pointer-events: none; opacity: 0; transition: opacity .12s; }
 .aqu .aqu__bulle.est-visible { opacity: 1; }
 .aqu .aqu__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E1DDD2; pointer-events: none; transition: opacity .4s; }
 html[data-sombre="on"] .aqu .aqu__chargement { color: #D9D6E2; background: #3A3944; }
 .aqu.est-construite .aqu__chargement { opacity: 0; visibility: hidden; }
-.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: 0; transition: opacity .5s; pointer-events: none; }
 .aqu.a-bouge .aqu__aide { opacity: 0; }
 .aqu .aqu__credit { position: absolute; left: .65rem; bottom: .55rem; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; color: rgba(31, 35, 40, .75); text-shadow: 0 0 3px rgba(255, 255, 255, .9); pointer-events: none; }
 html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-shadow: 0 0 3px rgba(0, 0, 0, .9); }
@@ -63,14 +63,14 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu.a-plan .aqu__scene { height: 70vh; height: clamp(18rem, 70cqw, 80vh); }
 .aqu.a-plan .aqu__secours { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .6rem; padding: .8rem; }
 .aqu.a-plan .aqu__secours-texte { align-self: center; }
-.aqu__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: var(--rayon); }
+.aqu__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: 0; }
 /* ------------------------------------------------------------ choix et texte */
 .aqu__cote { container-type: inline-size; }
 .aqu__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .aqu__groupe { display: grid; grid-template-columns: 9.5rem 1fr; align-items: start; gap: .4rem .75rem; }
 .aqu .aqu__groupe-nom { margin: 0; padding-top: .55rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .aqu__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
-.aqu__bouton { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.aqu__bouton { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .aqu__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .aqu__bouton[data-lieu] { padding-left: .3rem; }
@@ -91,15 +91,15 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu .aqu__sous-titre { display: block; margin: 1rem 0 .3rem; font-family: var(--titre); font-weight: 700; font-size: .86rem; color: var(--encre); }
 .aqu .aqu__puces { display: flex; flex-wrap: wrap; gap: .35rem; margin: .2rem 0 .4rem; padding: 0; list-style: none; }
 .aqu .aqu__puces > li { margin: 0; padding: 0; }
-.aqu__puce { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .22rem .7rem; cursor: pointer; }
+.aqu__puce { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .22rem .7rem; cursor: pointer; }
 .aqu__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__puce[data-lieu] { padding-left: .25rem; }
 .aqu__puce .aqu__num { width: 1.2rem; height: 1.2rem; font-size: .75rem; }
-.aqu .aqu__savais { margin: 1rem 0 0; padding: .8rem 1.1rem; border-left: 3px solid var(--aqu-choix); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .93rem; line-height: 1.55; }
+.aqu .aqu__savais { margin: 1rem 0 0; padding: .8rem 1.1rem; border-left: 3px solid var(--aqu-choix); background: var(--surface-2); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .aqu .aqu__savais strong { color: var(--encre); }
 .aqu .aqu__consignes { margin: .4rem 0 1rem; padding: 0; list-style: none; font-size: .95rem; line-height: 1.55; }
 .aqu .aqu__consignes > li { margin: .25rem 0; padding: .3rem 0 .3rem .75rem; border-left: 3px solid var(--aqu-eau-voile); list-style: none; }
-.aqu__appel { display: inline-flex; align-items: center; gap: .5rem; margin: .2rem 0; font-family: var(--titre); font-weight: 700; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 100px; padding: .55rem 1.15rem; cursor: pointer; }
+.aqu__appel { display: inline-flex; align-items: center; gap: .5rem; margin: .2rem 0; font-family: var(--titre); font-weight: 700; font-size: .9rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 0; padding: .55rem 1.15rem; cursor: pointer; }
 .aqu__appel:hover { background: var(--matiere); }
 .aqu__retour { margin: 1.1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--matiere-fonce); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: .15em; }
 .aqu__etape-tete { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: .45rem; }
@@ -108,9 +108,9 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu__progres span { width: .55rem; height: .55rem; border-radius: 50%; background: var(--trait); }
 .aqu__progres span.est-fait { background: var(--matiere); }
 .aqu__progres span.est-actuel { background: var(--matiere-fonce); box-shadow: 0 0 0 2px var(--matiere-voile); }
-.aqu .aqu__question { margin: .9rem 0 0; padding: .75rem 1rem; border: 1px dashed var(--matiere); border-radius: var(--rayon); font-family: var(--titre); font-weight: 600; font-size: .92rem; line-height: 1.45; color: var(--matiere-fonce); }
+.aqu .aqu__question { margin: .9rem 0 0; padding: .75rem 1rem; border: 1px dashed var(--matiere); border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: .92rem; line-height: 1.45; color: var(--matiere-fonce); }
 .aqu__nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin-top: 1.1rem; }
-.aqu__nav button { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; }
+.aqu__nav button { font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem 1rem; cursor: pointer; }
 .aqu__nav button:hover:not(:disabled) { background: var(--matiere-voile); }
 .aqu__nav button:disabled { opacity: .4; cursor: default; }
 .aqu__nav button.aqu__suivant, .aqu__nav button.aqu__terminer { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -181,16 +181,16 @@ html[data-sombre="on"] .aqu .aqu__role { color: var(--encre); }
 html[data-sombre="on"] .aqu__bouton--outil[aria-pressed="true"] { color: #10171F; }
 .aqu .aqu__role-texte { margin: 0 0 .8rem; font-family: var(--titre); font-weight: 600; font-size: .92rem; color: var(--encre-doux); }
 .aqu .aqu__chiffres { display: flex; flex-wrap: wrap; gap: .4rem; margin: .1rem 0 .9rem; padding: 0; list-style: none; }
-.aqu .aqu__chiffres > li { margin: 0; padding: .3rem .7rem; border-radius: var(--rayon); background: var(--aqu-eau-voile); font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
+.aqu .aqu__chiffres > li { margin: 0; padding: .3rem .7rem; border-radius: 0; background: var(--aqu-eau-voile); font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
 .aqu .aqu__chiffres > li::marker { content: none; }
-.aqu__agir { display: inline-flex; align-items: center; gap: .45rem; margin: .1rem 0 .8rem; font-family: var(--titre); font-weight: 700; font-size: .84rem; color: var(--aqu-eau); background: var(--surface); border: 1.5px solid var(--aqu-eau); border-radius: 100px; padding: .38rem .95rem; cursor: pointer; }
+.aqu__agir { display: inline-flex; align-items: center; gap: .45rem; margin: .1rem 0 .8rem; font-family: var(--titre); font-weight: 700; font-size: .84rem; color: var(--aqu-eau); background: var(--surface); border: 1.5px solid var(--aqu-eau); border-radius: 0; padding: .38rem .95rem; cursor: pointer; }
 .aqu__agir:hover { background: var(--aqu-eau-voile); }
 .aqu__agir[aria-pressed="true"] { color: #fff; background: var(--aqu-eau); }
 .aqu__agir[data-outil="siphon"] { color: var(--aqu-siphon); border-color: var(--aqu-siphon); }
 .aqu__agir[data-outil="siphon"][aria-pressed="true"] { color: #fff; background: var(--aqu-siphon); }
 html[data-sombre="on"] .aqu__agir[aria-pressed="true"] { color: #10171F; }
 .aqu .aqu__liste-siphon { margin: .2rem 0 .9rem; padding: 0; list-style: none; display: grid; gap: .45rem; }
-.aqu .aqu__liste-siphon > li { margin: 0; padding: .55rem .8rem; border-left: 3px solid var(--aqu-siphon); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .92rem; line-height: 1.5; }
+.aqu .aqu__liste-siphon > li { margin: 0; padding: .55rem .8rem; border-left: 3px solid var(--aqu-siphon); background: var(--surface-2); border-radius: 0; font-size: .92rem; line-height: 1.5; }
 .aqu .aqu__liste-siphon strong { display: block; font-family: var(--titre); color: var(--encre); }
 .aqu .aqu__nav-visite { display: none; }
 .aqu.est-visite .aqu__nav-visite { display: block; }

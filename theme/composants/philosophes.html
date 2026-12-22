@@ -1,12 +1,12 @@
 <section class="lum" id="philosophes" aria-label="Les philosophes des Lumières">
 <style>
-.lum { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.lum { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .lum .lum__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lum .lum__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .lum__galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .7rem; padding: 1rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
-.lum__vignette { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); cursor: pointer; overflow: hidden; transition: transform .15s, box-shadow .15s, border-color .15s; font-family: var(--titre); }
+.lum__vignette { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); cursor: pointer; overflow: hidden; transition: transform .15s, box-shadow .15s, border-color .15s; font-family: var(--titre); }
 .lum__vignette:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,37,48,.16); }
 .lum__vignette.est-actif { border-color: var(--matiere); box-shadow: 0 0 0 2px var(--matiere); }
 .lum__portrait { width: 100%; aspect-ratio: 1 / 1; max-height: 29vh; object-fit: cover; object-position: center 18%; display: block; background: var(--matiere-voile); }
@@ -18,7 +18,7 @@ html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum__panneau { padding: 1.4rem 1.6rem 1.2rem; }
 .lum__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 3px solid var(--matiere); padding-bottom: .7rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .lum__nom { margin: 0; font-family: var(--titre); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
-.lum__service { font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; padding: .28rem .8rem; border-radius: 100px; white-space: nowrap; }
+.lum__service { font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; padding: .28rem .8rem; border-radius: 0; white-space: nowrap; }
 .lum__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .8rem 1.4rem; margin-bottom: 1.1rem; }
 .lum__grille dt { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
 .lum__grille dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .92rem; line-height: 1.35; }
@@ -27,18 +27,18 @@ html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum .lum__idees { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0 0; padding: 0; }
 .lum .lum__idees li::marker { content: ""; }
 .lum .lum__idees li::before { content: none; }
-.lum .lum__idees li { list-style: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; background: var(--matiere-voile); color: var(--matiere-fonce); padding: .38rem .8rem; border-radius: 100px; }
+.lum .lum__idees li { list-style: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; background: var(--matiere-voile); color: var(--matiere-fonce); padding: .38rem .8rem; border-radius: 0; }
 .lum__pied { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.4rem; border-top: 1px solid var(--trait); background: var(--surface-2); flex-wrap: wrap; }
-.lum__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
+.lum__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
 .lum__bouton:hover { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .lum__bouton--defi { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 .lum__bouton--defi:hover { background: var(--matiere); }
 .lum__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
 .lum__defi { display: none; padding: 1.4rem 1.6rem 1.2rem; }
 .lum__defi.est-visible { display: block; }
-.lum__indice { margin: 0 0 1.1rem; padding: 1rem 1.2rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: 1.05rem; line-height: 1.6; }
+.lum__indice { margin: 0 0 1.1rem; padding: 1rem 1.2rem; background: var(--matiere-voile); border-radius: 0; font-size: 1.05rem; line-height: 1.6; }
 .lum__choix { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .6rem; margin-bottom: 1rem; }
-.lum__choix button { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .7rem .9rem; cursor: pointer; text-align: left; transition: background .15s, border-color .15s; }
+.lum__choix button { font-family: var(--titre); font-weight: 600; font-size: .9rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .7rem .9rem; cursor: pointer; text-align: left; transition: background .15s, border-color .15s; }
 .lum__choix button:hover:not(:disabled) { border-color: var(--matiere); background: var(--matiere-voile); }
 .lum__choix button:disabled { cursor: default; opacity: .55; }
 .lum__choix button.est-juste { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; opacity: 1; }

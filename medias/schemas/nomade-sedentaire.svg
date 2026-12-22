@@ -6,8 +6,8 @@
     .ns-cle { font-size: 14px; font-weight: 600; fill: var(--schema-cle); }
     .ns-v { font-size: 15px; fill: var(--encre); }
   </style>
-  <rect x="286" y="8" width="340" height="46" rx="4" fill="var(--bloc-pale)"/>
-  <rect x="642" y="8" width="350" height="46" rx="4" fill="var(--bloc)"/>
+  <rect x="286" y="8" width="340" height="46" fill="var(--bloc-pale)"/>
+  <rect x="642" y="8" width="350" height="46" fill="var(--bloc)"/>
   <text class="ns-t ns-col" x="456" y="39" text-anchor="middle" fill="var(--bloc-pale-texte)">Le nomade</text>
   <text class="ns-t ns-col" x="817" y="39" text-anchor="middle" fill="var(--bloc-texte)">Le sédentaire</text>
 

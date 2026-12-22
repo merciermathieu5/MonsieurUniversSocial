@@ -1,6 +1,6 @@
 <section class="fam" id="foret-amazonienne" data-reinitialiser data-volet="territoire" aria-label="Carte interactive de la forêt amazonienne : son territoire, les pays qui se la partagent, ses cours d'eau et sa biodiversité">
 <style>
-.fam { --fam-mer: #A9CBE6; --fam-terre: #E4DFD1; --fam-pays: #F1ECDF; --fam-trait: #A49B8A; --fam-foret: #6FA567; --fam-foret-pale: #C5DCBC; --fam-halo: #FBFBF8; --fam-eau-nom: #2D5F8A; --fam-fleuve: #4F8DC0; --fam-fleuve-aut: #9DB4C7; --fam-blanche: #C49A55; --fam-noire: #3E2A1E; --fam-claire: #1FA2B4; --fam-neutre: #7FA7C8; --fam-c1: #E4EFD6; --fam-c2: #BCD89E; --fam-c3: #88BA6C; --fam-c4: #4E9046; --fam-c5: #1F5E2B; --fam-qc: #B3002D; --fam-repere: #7A3E12; --fam-ciel: #EAF2EC; --fam-ciel-haut: #BFDDEE; --fam-ciel-bas: #F6F1DB; --fam-loin: #B9D0AE; --fam-loin-tronc: #AEBFA6; --fam-mi: #6C9D62; --fam-mi-clair: #8FBA7C; --fam-mi-tronc: #6E5B45; --fam-pres: #2B6A3D; --fam-pres-clair: #4C9151; --fam-pres-tronc: #46352A; --fam-ombre: #0C2A1C; --fam-sol: #6E5038; --fam-sol-haut: #4A3626; --fam-eau-haut: #86BBCB; --fam-eau-bas: #2C6C8A; --fam-regle: #4C5A52; --fam-espece: #7A3E12; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: fam / inline-size; }
+.fam { --fam-mer: #A9CBE6; --fam-terre: #E4DFD1; --fam-pays: #F1ECDF; --fam-trait: #A49B8A; --fam-foret: #6FA567; --fam-foret-pale: #C5DCBC; --fam-halo: #FBFBF8; --fam-eau-nom: #2D5F8A; --fam-fleuve: #4F8DC0; --fam-fleuve-aut: #9DB4C7; --fam-blanche: #C49A55; --fam-noire: #3E2A1E; --fam-claire: #1FA2B4; --fam-neutre: #7FA7C8; --fam-c1: #E4EFD6; --fam-c2: #BCD89E; --fam-c3: #88BA6C; --fam-c4: #4E9046; --fam-c5: #1F5E2B; --fam-qc: #B3002D; --fam-repere: #7A3E12; --fam-ciel: #EAF2EC; --fam-ciel-haut: #BFDDEE; --fam-ciel-bas: #F6F1DB; --fam-loin: #B9D0AE; --fam-loin-tronc: #AEBFA6; --fam-mi: #6C9D62; --fam-mi-clair: #8FBA7C; --fam-mi-tronc: #6E5B45; --fam-pres: #2B6A3D; --fam-pres-clair: #4C9151; --fam-pres-tronc: #46352A; --fam-ombre: #0C2A1C; --fam-sol: #6E5038; --fam-sol-haut: #4A3626; --fam-eau-haut: #86BBCB; --fam-eau-bas: #2C6C8A; --fam-regle: #4C5A52; --fam-espece: #7A3E12; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: fam / inline-size; }
 html[data-sombre="on"] .fam { --fam-mer: #1B3550; --fam-terre: #262F38; --fam-pays: #333D47; --fam-trait: #5E6A75; --fam-foret: #3F7A47; --fam-foret-pale: #2C4535; --fam-halo: #18222D; --fam-eau-nom: #9CC7EC; --fam-fleuve: #5E9ED0; --fam-fleuve-aut: #44596B; --fam-blanche: #E2BF86; --fam-noire: #A0703F; --fam-claire: #4FD0DC; --fam-neutre: #6E93B3; --fam-c1: #2B3B2E; --fam-c2: #3B5A3A; --fam-c3: #4E7E47; --fam-c4: #6DA45C; --fam-c5: #A3D88A; --fam-qc: #FF7A93; --fam-repere: #F0A46B; --fam-ciel: #152330; --fam-ciel-haut: #0F1B2A; --fam-ciel-bas: #24404A; --fam-loin: #2F4D40; --fam-loin-tronc: #2A4238; --fam-mi: #2E5E3B; --fam-mi-clair: #417A4B; --fam-mi-tronc: #56463A; --fam-pres: #153A24; --fam-pres-clair: #25553A; --fam-pres-tronc: #241B14; --fam-ombre: #02100A; --fam-sol: #3B2C20; --fam-sol-haut: #261C14; --fam-eau-haut: #2E6680; --fam-eau-bas: #0F2C40; --fam-regle: #A9B8AE; --fam-espece: #F0A46B; }
 .fam .fam__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .fam .fam__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -12,7 +12,7 @@ html[data-sombre="on"] .fam .fam__consigne { color: var(--encre-pale); }
 .fam ul > li::marker, .fam ol > li::marker { content: none; }
 .fam .fam__volets { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: .55rem 1.2rem; list-style: none; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .fam .fam__volets > li { margin: 0; padding: 0; }
-.fam .fam__volet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .34rem .95rem; cursor: pointer; }
+.fam .fam__volet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .34rem .95rem; cursor: pointer; }
 .fam .fam__volet:hover { background: var(--matiere-voile); }
 .fam .fam__volet:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .fam .fam__volet[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -77,7 +77,7 @@ html[data-sombre="on"] .fam .fam__volet[aria-pressed="true"] { color: #10171F; b
 .fam__etiquette--qc { font-weight: 700; fill: var(--fam-qc); }
 .fam__etiquette--choisie { font-weight: 700; fill: var(--encre); }
 .fam .fam__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.fam .fam__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.fam .fam__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .fam .fam__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .fam .fam__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .fam .fam__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -90,31 +90,31 @@ html[data-sombre="on"] .fam .fam__volet[aria-pressed="true"] { color: #10171F; b
 .fam .fam__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .fam .fam__couches, .fam .fam__segments { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .fam .fam__couches > li, .fam .fam__segments > li { margin: 0; padding: 0; }
-.fam .fam__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.fam .fam__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .fam .fam__couche:hover { background: var(--matiere-voile); }
 .fam .fam__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.fam .fam__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.fam .fam__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .fam .fam__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .fam .fam__couche[aria-pressed="true"] .fam__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .fam .fam__couche[aria-pressed="true"] .fam__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 html[data-sombre="on"] .fam .fam__couche[aria-pressed="true"] .fam__couche-case::after { border-color: #10171F; }
-.fam .fam__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .85rem; cursor: pointer; }
+.fam .fam__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .85rem; cursor: pointer; }
 .fam .fam__segment:hover { background: var(--matiere-voile); }
 .fam .fam__segment:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .fam .fam__segment[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .fam .fam__segment[aria-pressed="true"] { color: #10171F; background: var(--matiere); border-color: var(--matiere); }
 .fam .fam__cles { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .5rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .75rem; color: var(--encre-doux); }
 .fam .fam__cles > li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
-.fam .fam__puce { width: .95rem; height: .95rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.15); }
-.fam .fam__puce--trait { height: .3rem; border: 0; border-radius: 2px; }
+.fam .fam__puce { width: .95rem; height: .95rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.15); }
+.fam .fam__puce--trait { height: .3rem; border: 0; border-radius: 0; }
 .fam:not(.avec-types) .fam__cles--types { display: none; }
 .fam .fam__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .fam .fam__vue { padding: 1rem 1.2rem 1rem; }
 .fam .fam__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
 .fam .fam__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .fam .fam__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
-.fam .fam__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
-.fam .fam__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.fam .fam__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.18); }
+.fam .fam__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .fam .fam__chiffres > div { min-width: 0; }
 .fam .fam__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .fam .fam__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -122,16 +122,16 @@ html[data-sombre="on"] .fam .fam__segment[aria-pressed="true"] { color: #10171F;
 .fam .fam__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .fam .fam__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .fam .fam__liste > li { margin: 0; padding: 0; }
-.fam .fam__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.fam .fam__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .fam .fam__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .fam .fam__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .fam .fam__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .fam .fam__choisir-num { flex: none; width: 1.35rem; height: 1.35rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-family: var(--donnee); font-size: .75rem; font-weight: 700; color: var(--surface); background: var(--fam-repere); }
 .fam .fam__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
 .fam .fam__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
-.fam .fam__barre-val { flex: none; width: 4.5rem; height: .45rem; border-radius: 100px; background: var(--surface-2); overflow: hidden; }
-.fam .fam__barre-val > span { display: block; height: 100%; border-radius: 100px; background: var(--fam-c4); }
-.fam .fam__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.fam .fam__barre-val { flex: none; width: 4.5rem; height: .45rem; border-radius: 0; background: var(--surface-2); overflow: hidden; }
+.fam .fam__barre-val > span { display: block; height: 100%; border-radius: 0; background: var(--fam-c4); }
+.fam .fam__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .fam .fam__retour:hover { background: var(--matiere-voile); }
 .fam .fam__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .fam .fam__actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .85rem; }

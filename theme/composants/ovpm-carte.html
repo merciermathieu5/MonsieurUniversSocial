@@ -1,16 +1,16 @@
 <section class="ovm" id="ovpm-carte" data-reinitialiser aria-label="Carte de douze villes de l'Organisation des villes du patrimoine mondial">
 <style>
-.ovm { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; }
+.ovm { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; }
 .ovm .ovm__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .ovm .ovm__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .ovm .ovm__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .ovm__carte { position: relative; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
 .ovm__vues { position: absolute; top: .65rem; left: .65rem; display: flex; gap: .3rem; flex-wrap: wrap; z-index: 1; }
-.ovm__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.ovm__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .ovm__vue:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .ovm__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .ovm__svg { display: block; width: 100%; height: auto; }
-.ovm__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.ovm__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .ovm__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .ovm:not(.est-plein-ecran) .ovm__replier { display: none; }
 .ovm.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
@@ -50,7 +50,7 @@
 .ovm__icone { width: 1.15rem; height: 1.15rem; flex: none; }
 .ovm__groupe-tete { display: flex; align-items: center; gap: .5rem; min-width: 15.5rem; margin-right: .35rem; }
 .ovm .ovm__groupe-nom { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
-.ovm__ville { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.ovm__ville { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .ovm__ville:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .ovm__ville[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .ovm__contenu { padding: 1.3rem 1.4rem 1.4rem; }
@@ -59,13 +59,13 @@
 .ovm__panneau + .ovm__panneau { margin-top: 1.2rem; }
 .ovm.est-pret .ovm__panneau + .ovm__panneau { margin-top: 0; }
 .ovm__colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
-.ovm__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.ovm__fiche--patrimoine { border-left-color: var(--encre-pale); }
-.ovm__fiche--accueil { border-left-color: var(--trait); }
+.ovm__fiche { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .95rem 1.15rem; }
+.ovm__fiche--patrimoine { border-top-color: var(--encre-pale); }
+.ovm__fiche--accueil { border-top-color: var(--trait); }
 .ovm .ovm__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .ovm .ovm__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .ovm .ovm__detail { display: block; margin: 0; font-size: .97rem; line-height: 1.6; }
-.ovm .ovm__unesco { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.ovm .ovm__unesco { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .ovm .ovm__unesco strong { color: var(--matiere-fonce); }
 .ovm .ovm__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .02em; color: var(--encre-pale); }
 html[data-sombre="on"] .ovm .ovm__entete { background: var(--matiere-voile); }

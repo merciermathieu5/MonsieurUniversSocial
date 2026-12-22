@@ -27,7 +27,7 @@
     <circle cx="784" cy="72" r="21"/><circle cx="838" cy="72" r="22"/>
   </g>
   <text class="do-t do-e" x="8" y="124" fill="var(--schema-cle)">En doré : les épis et les bêtes que l'on choisit de conserver.</text>
-  <rect x="8" y="142" width="884" height="168" rx="4" fill="var(--bloc-pale)"/>
+  <rect x="8" y="142" width="884" height="168" fill="var(--bloc-pale)"/>
   <text class="do-t do-p" x="32" y="176">À chaque récolte, les cultivateurs mettent de côté les graines des plus beaux épis pour les semer</text>
   <text class="do-t do-p" x="32" y="200">l'année suivante. Les éleveurs, de leur côté, gardent les bêtes les plus dociles et les plus productives,</text>
   <text class="do-t do-p" x="32" y="224">et écartent les autres. Répété pendant des siècles, ce tri modifie peu à peu les espèces : les épis</text>

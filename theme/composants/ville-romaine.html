@@ -1,6 +1,6 @@
 <section class="vro" id="ville-romaine" data-reinitialiser aria-label="Maquette interactive de Lutèce vers l'an 200">
 <style>
-.vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
+.vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
 .vro .vro__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .vro .vro__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
@@ -10,29 +10,29 @@
 .vro__toile:active { cursor: grabbing; }
 .vro__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .vro__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 0; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .vro .vro__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .vro .vro__repere:hover { background: #fff; text-decoration: underline; }
 .vro .vro__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .vro .vro__repere.est-choisi::after { background: var(--matiere-fonce); }
 .vro__outils { position: absolute; top: .65rem; left: .65rem; right: .65rem; display: flex; flex-wrap: wrap; gap: .3rem; pointer-events: none; }
-.vro__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.vro__outil { pointer-events: auto; font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .vro__outil:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .vro__outil--rond { width: 2.05rem; padding: .32rem 0; font-size: .95rem; text-align: center; }
 .vro__outil[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .vro__outil--droite { margin-left: auto; }
 .vro__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .vro:not(.est-plein-ecran) .vro__outil[data-action="texte"] { display: none; }
-.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: 0; pointer-events: none; opacity: 0; transition: opacity .12s; }
 .vro .vro__bulle.est-visible { opacity: 1; }
 .vro .vro__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .vro.est-construite .vro__chargement { opacity: 0; visibility: hidden; }
-.vro__legende { position: absolute; left: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .55rem .75rem; display: grid; gap: .25rem; background: rgba(255,255,255,.95); color: #1F2328; border-radius: var(--rayon); box-shadow: 0 1px 4px rgba(0,0,0,.2); font-family: var(--titre); font-size: .76rem; line-height: 1.3; }
+.vro__legende { position: absolute; left: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .55rem .75rem; display: grid; gap: .25rem; background: rgba(255,255,255,.95); color: #1F2328; border-radius: 0; box-shadow: 0 1px 4px rgba(0,0,0,.2); font-family: var(--titre); font-size: .76rem; line-height: 1.3; }
 .vro__legende[hidden] { display: none; }
 .vro__legende span { display: flex; align-items: center; gap: .45rem; }
-.vro__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
+.vro__legende i { width: .85rem; height: .85rem; border-radius: 0; flex: none; }
 .vro__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
-.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: 0; transition: opacity .5s; pointer-events: none; }
 .vro.a-bouge .vro__aide { opacity: 0; }
 .vro__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .vro__secours[hidden] { display: none; }
@@ -42,9 +42,9 @@
 .vro.a-plan .vro__scene { height: 80vh; height: clamp(20rem, 100cqw, 80vh); }
 .vro.a-plan .vro__secours { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .6rem; padding: .8rem; }
 .vro.a-plan .vro__secours-texte { align-self: center; }
-.vro__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: var(--rayon); }
+.vro__plan { display: block; width: 100%; flex: 1 1 auto; min-height: 0; border-radius: 0; }
 .vro__visite { display: flex; align-items: center; gap: .6rem 1rem; flex-wrap: wrap; padding: .75rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--matiere-voile); }
-.vro__lancer, .vro__prec, .vro__suiv, .vro__quitter { font-family: var(--titre); font-weight: 600; font-size: .84rem; border-radius: 100px; padding: .42rem 1rem; cursor: pointer; }
+.vro__lancer, .vro__prec, .vro__suiv, .vro__quitter { font-family: var(--titre); font-weight: 600; font-size: .84rem; border-radius: 0; padding: .42rem 1rem; cursor: pointer; }
 .vro__lancer, .vro__suiv { color: #fff; background: var(--matiere); border: 1px solid var(--matiere); }
 .vro__lancer:hover, .vro__suiv:hover { background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .vro__prec, .vro__quitter { color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); }
@@ -63,7 +63,7 @@
 .vro__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
 .vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
-.vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .vro__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .vro__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .vro__contenu { padding: 1.3rem 1.4rem 1.4rem; }
@@ -71,12 +71,12 @@
 .vro.est-pret .vro__panneau.est-visible { display: block; }
 .vro__panneau + .vro__panneau { margin-top: 1.2rem; }
 .vro.est-pret .vro__panneau + .vro__panneau { margin-top: 0; }
-.vro__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
+.vro__fiche { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .95rem 1.15rem; }
 .vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .vro .vro__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .vro .vro__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .vro .vro__detail + .vro__detail { margin-top: .6rem; }
-.vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .vro .vro__auj + .vro__auj { margin-top: .6rem; }
 .vro .vro__auj strong { color: var(--matiere-fonce); }
 .vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }

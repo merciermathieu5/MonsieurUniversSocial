@@ -2,7 +2,7 @@
 <style>
 .exa { --exa-mer: #D5E3EE; --exa-terre: #F4EEDF; --exa-ctx: #E2E2DB; --exa-cote: #8BA5BD; --exa-fleuve: #5B8CBE; --exa-lac: #B2CFE7; --exa-front: #C8B999;
   --exa-niger: #A8661A; --exa-nil: #0E7A72; --exa-congo: #B1262F; --exa-attenue: #B3AA99; --exa-halo: #FBF8F1; --exa-repere: #4B4A45;
-  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: exa / inline-size; }
+  margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: exa / inline-size; }
 html[data-sombre="on"] .exa { --exa-mer: #142231; --exa-terre: #2E3843; --exa-ctx: #222A33; --exa-cote: #577391; --exa-fleuve: #5F8FC2; --exa-lac: #22415E; --exa-front: #4F5964;
   --exa-niger: #E8A54A; --exa-nil: #4FC5B8; --exa-congo: #F27C70; --exa-attenue: #66717D; --exa-halo: #18212B; --exa-repere: #C9CED4; }
 .exa [data-g="niger"] { --exa-g: var(--exa-niger); }
@@ -50,9 +50,9 @@ html[data-sombre="on"] .exa .exa__consigne { color: var(--encre-pale); }
 .exa__marqueur { fill: var(--exa-halo); stroke: var(--exa-g); stroke-width: 2px; vector-effect: non-scaling-stroke; cursor: pointer; }
 .exa__marqueur.est-actif { fill: var(--exa-g); }
 .exa__marque-nom { font-family: var(--titre); font-weight: 700; font-size: calc(var(--k) * 12.5px); fill: var(--encre); paint-order: stroke; stroke: var(--exa-halo); stroke-width: calc(var(--k) * 3.6px); stroke-linejoin: round; pointer-events: none; }
-.exa__bulle { position: absolute; z-index: 3; pointer-events: none; max-width: 15rem; padding: .3rem .55rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--trait); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); opacity: 0; transform: translate(-50%, calc(-100% - 10px)); transition: opacity .15s ease; }
+.exa__bulle { position: absolute; z-index: 3; pointer-events: none; max-width: 15rem; padding: .3rem .55rem; border-radius: 0; background: var(--surface); border: 1px solid var(--trait); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre); opacity: 0; transform: translate(-50%, calc(-100% - 10px)); transition: opacity .15s ease; }
 .exa__bulle.est-visible { opacity: 1; }
-.exa .exa__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.exa .exa__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .exa .exa__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .exa:not(.est-plein-ecran) .exa__replier { display: none; }
 .exa__temps { display: grid; grid-template-columns: auto minmax(0, 1fr) 8.6rem; align-items: center; gap: .3rem 1rem; padding: .7rem 1.2rem .8rem; border-top: 1px solid var(--trait); background: var(--surface); }
@@ -75,21 +75,21 @@ html[data-sombre="on"] .exa__marques i.est-passe { background: var(--matiere); }
 .exa__lecture { border-top: 1px solid var(--trait); background: var(--surface); }
 .exa__lecture-interieur { display: flex; flex-direction: column; min-height: 0; }
 .exa__choix { padding: .9rem 1.2rem .8rem; border-bottom: 1px solid var(--trait); background: var(--fond-creux, var(--surface-2)); display: grid; gap: .55rem; }
-.exa .exa__ensemble { justify-self: start; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .32rem .9rem; border-radius: 100px; border: 1px solid var(--trait); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__ensemble { justify-self: start; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .32rem .9rem; border-radius: 0; border: 1px solid var(--trait); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__ensemble[aria-pressed="true"] { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .exa .exa__ensemble[aria-pressed="true"] { background: var(--matiere); border-color: var(--matiere); color: var(--fond); }
 .exa__groupe { display: grid; gap: .3rem; }
 .exa .exa__groupe-nom { display: flex; align-items: center; gap: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); }
-.exa__trait { display: inline-block; width: 1.4rem; height: 3px; border-radius: 2px; background: var(--exa-g); }
+.exa__trait { display: inline-block; width: 1.4rem; height: 3px; border-radius: 0; background: var(--exa-g); }
 .exa__boutons { display: flex; flex-wrap: wrap; gap: .35rem; }
-.exa .exa__bouton { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; padding: .3rem .75rem .3rem .65rem; border-radius: 100px; border: 1px solid var(--trait); border-left: 4px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__bouton { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; padding: .3rem .75rem .3rem .65rem; border-radius: 0; border: 1px solid var(--trait); border-left: 4px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__bouton:hover { background: var(--matiere-voile); }
 .exa .exa__bouton[aria-pressed="true"] { background: var(--exa-g); border-color: var(--exa-g); color: #fff; }
 html[data-sombre="on"] .exa .exa__bouton[aria-pressed="true"] { color: #10161C; }
 .exa__vue { padding: 1.1rem 1.2rem 1.3rem; }
 .exa .exa__intro { font-size: 1rem; line-height: 1.6; color: var(--encre); }
 .exa__blocs { display: grid; gap: .7rem; margin-top: 1rem; }
-.exa__bloc { padding: .7rem .9rem; border-radius: var(--rayon); background: var(--matiere-voile); }
+.exa__bloc { padding: .7rem .9rem; border-radius: 0; background: var(--matiere-voile); }
 .exa .exa__bloc-titre { display: block; font-family: var(--titre); font-weight: 700; font-size: .86rem; color: var(--matiere-fonce); margin-bottom: .15rem; }
 html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa .exa__bloc p { font-size: .92rem; line-height: 1.55; color: var(--encre); }
@@ -101,11 +101,11 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa__infos div { padding-left: .7rem; border-left: 3px solid var(--exa-g); }
 .exa__infos dt { font-family: var(--titre); font-weight: 700; font-size: .8rem; color: var(--encre); }
 .exa__infos dd { margin: .05rem 0 0; font-size: .92rem; line-height: 1.5; color: var(--encre); }
-.exa .exa__suivre { margin-top: .9rem; display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .38rem .95rem; border-radius: 100px; border: 1px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
+.exa .exa__suivre { margin-top: .9rem; display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .82rem; padding: .38rem .95rem; border-radius: 0; border: 1px solid var(--exa-g); background: var(--surface); color: var(--encre); cursor: pointer; }
 .exa .exa__suivre svg { width: .7rem; height: .7rem; fill: var(--exa-g); }
 .exa .exa__suivre:hover { background: var(--matiere-voile); }
-.exa__voyage { margin-top: .6rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
-.exa .exa__voyage-titre { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; text-align: left; padding: .55rem .8rem; border: 0; border-radius: var(--rayon); background: none; cursor: pointer; font-family: var(--titre); font-weight: 700; font-size: .9rem; line-height: 1.3; color: var(--encre); }
+.exa__voyage { margin-top: .6rem; border: 1px solid var(--trait); border-radius: 0; }
+.exa .exa__voyage-titre { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; text-align: left; padding: .55rem .8rem; border: 0; border-radius: 0; background: none; cursor: pointer; font-family: var(--titre); font-weight: 700; font-size: .9rem; line-height: 1.3; color: var(--encre); }
 .exa .exa__voyage-titre:hover { background: var(--matiere-voile); }
 .exa .exa__voyage-titre::after { content: ""; flex: none; width: .5rem; height: .5rem; border-right: 2px solid var(--exa-g); border-bottom: 2px solid var(--exa-g); transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s ease; }
 .exa .exa__voyage-titre[aria-expanded="true"]::after { transform: rotate(-135deg) translate(-2px, -2px); }
@@ -113,7 +113,7 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa__voyage .exa__etapes[hidden] { display: none; }
 .exa__etapes { display: grid; gap: .1rem; border-left: 2px solid var(--trait); margin-left: .3rem; }
 .exa__voyage[data-pointille="1"] .exa__etapes { border-left-style: dashed; }
-.exa .exa__etape { position: relative; display: block; width: 100%; text-align: left; font-family: var(--corps); font-size: 1rem; line-height: 1.5; padding: .35rem .5rem .4rem 1rem; border: 0; border-radius: 0 6px 6px 0; background: none; color: var(--encre); cursor: pointer; }
+.exa .exa__etape { position: relative; display: block; width: 100%; text-align: left; font-family: var(--corps); font-size: 1rem; line-height: 1.5; padding: .35rem .5rem .4rem 1rem; border: 0; border-radius: 0; background: none; color: var(--encre); cursor: pointer; }
 .exa .exa__etape::before { content: ""; position: absolute; left: -.42rem; top: .7rem; width: .62rem; height: .62rem; border-radius: 50%; background: var(--surface); border: 2px solid var(--exa-g); }
 .exa .exa__etape:hover { background: var(--matiere-voile); }
 .exa .exa__etape[aria-current="true"] { background: var(--matiere-voile); }
@@ -121,7 +121,7 @@ html[data-sombre="on"] .exa .exa__bloc-titre { color: var(--encre); }
 .exa .exa__date { display: block; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
 .exa .exa__lieu { display: block; font-family: var(--titre); font-weight: 700; font-size: .86rem; line-height: 1.3; }
 .exa .exa__texte { display: block; font-size: .9rem; line-height: 1.5; color: var(--encre); }
-.exa__change { margin-top: 1.1rem; padding: .7rem .9rem; border-radius: var(--rayon); background: var(--matiere-voile); }
+.exa__change { margin-top: 1.1rem; padding: .7rem .9rem; border-radius: 0; background: var(--matiere-voile); }
 .exa .exa__change p { font-size: .92rem; line-height: 1.55; }
 .exa .exa__source { margin: 0; padding: .6rem 1.2rem .85rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.55; color: var(--encre-pale); border-top: 1px solid var(--trait); }
 .exa .exa__source span { display: block; }

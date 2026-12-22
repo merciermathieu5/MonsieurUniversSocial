@@ -1,6 +1,6 @@
 <section class="gal" id="galapagos-iles" data-reinitialiser aria-label="Carte interactive : les îles Galápagos, île par île, avec leurs espèces, leurs sites de visite et la réserve marine">
 <style>
-.gal { --gal-hors: #EEF3F6; --gal-terre: #ECE7DC; --gal-terre-trait: #C9C0AE; --gal-eau: #A9CBE3; --gal-eau-nom: #2D5F8A; --gal-halo: #FBFBF8; --gal-encre-carte: #2F3A44; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: gal / inline-size; }
+.gal { --gal-hors: #EEF3F6; --gal-terre: #ECE7DC; --gal-terre-trait: #C9C0AE; --gal-eau: #A9CBE3; --gal-eau-nom: #2D5F8A; --gal-halo: #FBFBF8; --gal-encre-carte: #2F3A44; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: gal / inline-size; }
 html[data-sombre="on"] .gal { --gal-hors: #1B2732; --gal-terre: #36414C; --gal-terre-trait: #56626E; --gal-eau: #1C3A55; --gal-eau-nom: #9CC7EC; --gal-halo: #18222D; --gal-encre-carte: #E3DED3; }
 .gal .gal__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .gal .gal__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -23,7 +23,7 @@ html[data-sombre="on"] .gal .gal__consigne { color: var(--encre-pale); }
 .gal__etiquette--eau { font-style: italic; font-weight: 500; fill: var(--gal-eau-nom); }
 .gal__etiquette--pale { font-style: italic; fill: var(--encre-pale); }
 .gal .gal__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.gal .gal__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.gal .gal__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .gal .gal__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .gal .gal__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .gal .gal__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -38,16 +38,16 @@ html[data-sombre="on"] .gal .gal__consigne { color: var(--encre-pale); }
 .gal ul > li::marker, .gal ol > li::marker { content: none; }
 .gal .gal__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .gal .gal__couches > li { margin: 0; padding: 0; }
-.gal .gal__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.gal .gal__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .gal .gal__couche:hover { background: var(--matiere-voile); }
 .gal .gal__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.gal .gal__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.gal .gal__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .gal .gal__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .gal .gal__couche[aria-pressed="true"] .gal__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .gal .gal__couche[aria-pressed="true"] .gal__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 html[data-sombre="on"] .gal .gal__couche[aria-pressed="true"] .gal__couche-case::after { border-color: #10171F; }
 .gal .gal__segments { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; list-style: none; }
-.gal .gal__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .85rem; cursor: pointer; }
+.gal .gal__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .85rem; cursor: pointer; }
 .gal .gal__segment:hover { background: var(--matiere-voile); }
 .gal .gal__segment:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .gal .gal__segment[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -57,8 +57,8 @@ html[data-sombre="on"] .gal .gal__segment[aria-pressed="true"] { color: #10171F;
 .gal .gal__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
 .gal .gal__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .gal .gal__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
-.gal .gal__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
-.gal .gal__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.gal .gal__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.18); }
+.gal .gal__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .gal .gal__chiffres > div { min-width: 0; }
 .gal .gal__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .gal .gal__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -69,13 +69,13 @@ html[data-sombre="on"] .gal .gal__segment[aria-pressed="true"] { color: #10171F;
 .gal .gal__points { margin: 0 0 .9rem; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .35rem; }
 .gal .gal__points > li { margin: 0; padding: 0 0 0 1rem; position: relative; font-size: .92rem; line-height: 1.5; }
 .gal .gal__points > li::before { content: "" !important; display: block !important; position: absolute; left: .1rem; top: .62em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--matiere); }
-.gal .gal__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.gal .gal__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .gal .gal__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .gal .gal__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .gal .gal__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .gal .gal__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
 .gal .gal__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
-.gal .gal__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.gal .gal__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .gal .gal__retour:hover { background: var(--matiere-voile); }
 .gal .gal__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .gal .gal__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
@@ -136,7 +136,7 @@ html[data-sombre="on"] .gal { --gal-ile: #4A4A42; --gal-ile-hab: #8C7445; --gal-
 .gal__etiquette--ile { font-weight: 700; fill: var(--encre); }
 .gal__cles { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .45rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .76rem; color: var(--encre-doux); }
 .gal__cles > li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
-.gal__puce { width: 1rem; height: 1rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.2); }
+.gal__puce { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.2); }
 </style>
 <div class="gal__entete">
 <p class="gal__titre" role="heading" aria-level="3">Les Galápagos, île par île</p>

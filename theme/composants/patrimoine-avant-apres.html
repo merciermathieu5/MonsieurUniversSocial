@@ -1,12 +1,12 @@
 <section class="pav" id="patrimoine-avant-apres" data-reinitialiser aria-label="Conserver, restaurer, reconstituer : quatre lieux de Québec avant et après">
 <style>
-.pav { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.pav { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .pav .pav__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
 .pav .pav__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .pav .pav__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 10rem; text-align: right; line-height: 1.35; }
 .pav__barre { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .pav__vues { display: flex; flex-wrap: wrap; gap: .4rem; }
-.pav__vue, .pav__replier, .pav__choix { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.pav__vue, .pav__replier, .pav__choix { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .pav__vue:hover, .pav__replier:hover, .pav__choix:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .pav__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .pav__vue-fait { display: inline-block; width: .5rem; height: .5rem; margin-left: .45rem; border-radius: 50%; background: currentColor; opacity: 0; vertical-align: .1em; }
@@ -17,7 +17,7 @@
 .pav__scene { --pav-pos: 50%; position: relative; width: min(100%, calc(72vh * var(--pav-rapport, 1.33))); aspect-ratio: var(--pav-ratio, 4 / 3); overflow: hidden; background: var(--surface-2); cursor: ew-resize; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
 .pav__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; }
 .pav__image--avant { clip-path: inset(0 calc(100% - var(--pav-pos)) 0 0); }
-.pav__repere { position: absolute; top: .7rem; z-index: 2; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(18,26,34,.78); padding: .3rem .6rem; border-radius: var(--rayon); pointer-events: none; transition: opacity .2s; }
+.pav__repere { position: absolute; top: .7rem; z-index: 2; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(18,26,34,.78); padding: .3rem .6rem; border-radius: 0; pointer-events: none; transition: opacity .2s; }
 .pav__repere--avant { left: .7rem; }
 .pav__repere--apres { right: .7rem; }
 .pav__scene.est-a-gauche .pav__repere--avant, .pav__scene.est-a-droite .pav__repere--apres { opacity: 0; }
@@ -28,7 +28,7 @@
 .pav__poignee svg { display: block; width: 1.4rem; height: 1.4rem; }
 .pav__curseur:focus-visible ~ .pav__trait .pav__poignee { outline: 3px solid var(--signal); outline-offset: 2px; }
 .pav .pav__absent { display: none; position: absolute; inset: 0; z-index: 3; margin: 0; padding: 1.5rem; place-items: center; align-content: center; gap: .5rem; text-align: center; background: var(--surface-2); font-family: var(--titre); font-size: .92rem; color: var(--encre-doux); }
-.pav .pav__absent code { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: var(--rayon); }
+.pav .pav__absent code { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: 0; }
 .pav__scene.est-absent { cursor: auto; }
 .pav__scene.est-absent .pav__absent { display: grid; }
 .pav__scene.est-absent .pav__trait, .pav__scene.est-absent .pav__repere { display: none; }
@@ -40,7 +40,7 @@
 .pav__verdict { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; }
 .pav .pav__question { margin: 0 .3rem 0 0; font-family: var(--titre); font-weight: 700; font-size: .86rem; color: var(--encre); }
 .pav__choix[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
-.pav .pav__retour { margin: 0; padding: .65rem .85rem; border-radius: var(--rayon); background: var(--surface-2); border-left: 3px solid var(--trait); font-family: var(--titre); font-size: .88rem; line-height: 1.5; color: var(--encre); }
+.pav .pav__retour { margin: 0; padding: .65rem .85rem; border-radius: 0; background: var(--surface-2); border-left: 3px solid var(--trait); font-family: var(--titre); font-size: .88rem; line-height: 1.5; color: var(--encre); }
 .pav .pav__retour:empty { display: none; }
 .pav .pav__retour.est-juste { border-left-color: #2E8B57; }
 .pav .pav__retour.est-faux { border-left-color: #C0392B; }

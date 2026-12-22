@@ -12,23 +12,23 @@
 
   <path d="M149 64V290" stroke="var(--schema-trait)" stroke-width="1" fill="none"/>
 
-  <rect x="150" y="72" width="595" height="30" rx="3" fill="var(--schema-cle)"/>
+  <rect x="150" y="72" width="595" height="30" fill="var(--schema-cle)"/>
   <text class="fq-t fq-n" x="135" y="92" text-anchor="end">1871</text>
   <text class="fq-t fq-v" x="757" y="92">118 086</text>
 
-  <rect x="150" y="118" width="780" height="30" rx="3" fill="var(--schema-accent)"/>
+  <rect x="150" y="118" width="780" height="30" fill="var(--schema-accent)"/>
   <text class="fq-t fq-n" x="135" y="138" text-anchor="end">1941</text>
   <text class="fq-t fq-v" x="942" y="138">154 669</text>
 
-  <rect x="150" y="164" width="309" height="30" rx="3" fill="var(--schema-cle)"/>
+  <rect x="150" y="164" width="309" height="30" fill="var(--schema-cle)"/>
   <text class="fq-t fq-n" x="135" y="184" text-anchor="end">1971</text>
   <text class="fq-t fq-v" x="471" y="184">61 257</text>
 
-  <rect x="150" y="210" width="162" height="30" rx="3" fill="var(--schema-cle)"/>
+  <rect x="150" y="210" width="162" height="30" fill="var(--schema-cle)"/>
   <text class="fq-t fq-n" x="135" y="230" text-anchor="end">2001</text>
   <text class="fq-t fq-v" x="324" y="230">32 139</text>
 
-  <rect x="150" y="256" width="148" height="30" rx="3" fill="var(--schema-cle)"/>
+  <rect x="150" y="256" width="148" height="30" fill="var(--schema-cle)"/>
   <text class="fq-t fq-n" x="135" y="276" text-anchor="end">2021</text>
   <text class="fq-t fq-v" x="310" y="276">29 380</text>
 </svg>

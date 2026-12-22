@@ -1,18 +1,18 @@
 <section class="tnm" id="tenochtitlan-mexico" data-reinitialiser aria-label="Tenochtitlan en 1518 et Mexico aujourd'hui">
 <style>
-.tnm { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.tnm { clear: both; margin: 1.6rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .tnm .tnm__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
 .tnm .tnm__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .tnm .tnm__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); flex: 1 1 10rem; text-align: right; line-height: 1.35; }
 .tnm__vues { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.tnm__vue { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.tnm__vue { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .tnm__vue:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .tnm__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .tnm .tnm__figure { margin: 0; }
 .tnm__scene { --tnm-pos: 50%; position: relative; aspect-ratio: var(--tnm-ratio, 2 / 1); max-width: calc(72vh * var(--tnm-rapport, 2)); margin: 0 auto; overflow: hidden; background: var(--surface-2); cursor: ew-resize; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
 .tnm__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; }
 .tnm__image--avant { clip-path: inset(0 calc(100% - var(--tnm-pos)) 0 0); }
-.tnm__repere { position: absolute; top: .7rem; z-index: 2; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(18,26,34,.78); padding: .3rem .6rem; border-radius: var(--rayon); pointer-events: none; transition: opacity .2s; }
+.tnm__repere { position: absolute; top: .7rem; z-index: 2; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(18,26,34,.78); padding: .3rem .6rem; border-radius: 0; pointer-events: none; transition: opacity .2s; }
 .tnm__repere--avant { left: .7rem; }
 .tnm__repere--apres { right: .7rem; }
 .tnm__scene.est-a-gauche .tnm__repere--avant, .tnm__scene.est-a-droite .tnm__repere--apres { opacity: 0; }
@@ -23,7 +23,7 @@
 .tnm__poignee svg { display: block; width: 1.4rem; height: 1.4rem; }
 .tnm__curseur:focus-visible ~ .tnm__trait .tnm__poignee { outline: 3px solid var(--signal); outline-offset: 2px; }
 .tnm .tnm__absent { display: none; position: absolute; inset: 0; z-index: 3; margin: 0; padding: 1.5rem; place-items: center; align-content: center; gap: .5rem; text-align: center; background: var(--surface-2); font-family: var(--titre); font-size: .92rem; color: var(--encre-doux); }
-.tnm .tnm__absent code { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: var(--rayon); }
+.tnm .tnm__absent code { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); background: var(--fond-creux); padding: .2rem .5rem; border-radius: 0; }
 .tnm__scene.est-absent { cursor: auto; }
 .tnm__scene.est-absent .tnm__absent { display: grid; }
 .tnm__scene.est-absent .tnm__trait, .tnm__scene.est-absent .tnm__repere { display: none; }

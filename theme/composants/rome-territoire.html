@@ -1,6 +1,6 @@
 <section class="rom" id="rome-territoire" data-reinitialiser aria-label="Carte interactive : l'évolution du territoire romain, de -509 à 476">
 <style>
-.rom { --rom-rome: #9B2C2C; --rom-orient: #5B3E8A; --rom-gain: #B7791F; --rom-royaume: #7A828C; --rom-mer: #DCE6EE; --rom-terre: #FAF8F3; --rom-cote: #8DA2B5; --rom-fleuve: #6F95B8; --rom-halo: #FAF8F3; --rom-prov: #FFF8EF; --rom-prov-halo: rgba(84, 22, 22, .72); --rom-limite: rgba(255, 246, 236, .78); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: rom / inline-size; }
+.rom { --rom-rome: #9B2C2C; --rom-orient: #5B3E8A; --rom-gain: #B7791F; --rom-royaume: #7A828C; --rom-mer: #DCE6EE; --rom-terre: #FAF8F3; --rom-cote: #8DA2B5; --rom-fleuve: #6F95B8; --rom-halo: #FAF8F3; --rom-prov: #FFF8EF; --rom-prov-halo: rgba(84, 22, 22, .72); --rom-limite: rgba(255, 246, 236, .78); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: rom / inline-size; }
 html[data-sombre="on"] .rom { --rom-rome: #E8857A; --rom-orient: #B9A8F0; --rom-gain: #F2C46B; --rom-royaume: #8B98A3; --rom-mer: #13202D; --rom-terre: #313E4C; --rom-cote: #56708D; --rom-fleuve: #5C83A8; --rom-halo: #18222D; --rom-prov: #1C1512; --rom-prov-halo: rgba(250, 214, 206, .8); --rom-limite: rgba(40, 18, 14, .62); }
 .rom .rom__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .rom .rom__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -51,14 +51,14 @@ html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
 @keyframes rom-voile { from { opacity: 1; } to { opacity: 0; } }
 @keyframes rom-gain { 0% { opacity: 0; stroke-width: 6px; } 40% { opacity: 1; stroke-width: 4.5px; } 100% { opacity: 1; stroke-width: 2px; } }
 @keyframes rom-apparait { from { opacity: 0; } to { opacity: 1; } }
-.rom .rom__bouton-carte { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.rom .rom__bouton-carte { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .rom .rom__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .rom .rom__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .rom .rom__replier { right: .65rem; }
 .rom:not(.est-plein-ecran) .rom__replier { display: none; }
 .rom .rom__barre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; padding: .55rem 1.2rem; border-bottom: 1px solid var(--trait); }
 .rom .rom__legende { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; margin: 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .78rem; line-height: 1.3; color: var(--encre-doux); }
-.rom .rom__provinces { flex: none; font-family: var(--titre); font-weight: 600; font-size: .76rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .26rem .75rem; cursor: pointer; }
+.rom .rom__provinces { flex: none; font-family: var(--titre); font-weight: 600; font-size: .76rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .26rem .75rem; cursor: pointer; }
 .rom .rom__provinces:hover { background: var(--matiere-voile); }
 .rom .rom__provinces:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .rom .rom__provinces[hidden] { display: none; }
@@ -76,10 +76,10 @@ html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
 html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__glissiere { --pouce: 1.15rem; position: relative; flex: 1; min-width: 0; }
 .rom .rom__curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 1.6rem; margin: 0; background: transparent; cursor: pointer; }
-.rom .rom__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 4px; }
-.rom__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
-.rom__curseur::-moz-range-track { height: .4rem; border-radius: 1rem; background: var(--trait); }
-.rom__curseur::-moz-range-progress { height: .4rem; border-radius: 1rem; background: var(--matiere); }
+.rom .rom__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 0; }
+.rom__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 0; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
+.rom__curseur::-moz-range-track { height: .4rem; border-radius: 0; background: var(--trait); }
+.rom__curseur::-moz-range-progress { height: .4rem; border-radius: 0; background: var(--matiere); }
 .rom__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom .rom__axe { position: relative; height: 1.3rem; margin: 0; padding: 0; list-style: none; }
@@ -108,13 +108,13 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__provliste[hidden] { display: none; }
 .rom .rom__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .rom .rom__provliste > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
-.rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
+.rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 0; }
 .rom .rom__provliste-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: .15rem .8rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .82rem; line-height: 1.3; }
 .rom .rom__provliste-items > li { margin: 0; padding: .12rem 0; }
 .rom .rom__provliste-items i { font-size: .75rem; color: var(--encre-pale); }
 .rom .rom__pilote { display: flex; align-items: center; justify-content: space-between; gap: .4rem; margin-top: auto; padding: .65rem 1rem .8rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
 .rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
+.rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .rom .rom__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .rom .rom__bouton:disabled { opacity: .45; cursor: default; }
 .rom .rom__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }

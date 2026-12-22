@@ -1,13 +1,13 @@
 <section class="cme" id="cites-carte" data-reinitialiser aria-label="Carte interactive des cités-États de Mésopotamie et des villes de l'Égypte ancienne">
 <style>
-.cme { --k: 1; --km: 1; --cme-mer: #C7DCEE; --cme-mer-survol: #B4D0E9; --cme-mer-choisie: #8FBBE2; --cme-terre: #F4EEE2; --cme-cote: #7C9FC0; --cme-fleuve: #2A68A3; --cme-fleuve-fort: #123F6B; --cme-eau-texte: #1D5687; --cme-halo: #F4EEE2; --cme-meso: #A13D29; --cme-egypte: #8A5D0C; --cme-region: #6B6356; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; }
+.cme { --k: 1; --km: 1; --cme-mer: #C7DCEE; --cme-mer-survol: #B4D0E9; --cme-mer-choisie: #8FBBE2; --cme-terre: #F4EEE2; --cme-cote: #7C9FC0; --cme-fleuve: #2A68A3; --cme-fleuve-fort: #123F6B; --cme-eau-texte: #1D5687; --cme-halo: #F4EEE2; --cme-meso: #A13D29; --cme-egypte: #8A5D0C; --cme-region: #6B6356; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; }
 html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --cme-mer-choisie: #2D5F8E; --cme-terre: #2C3642; --cme-cote: #4E6E8E; --cme-fleuve: #6AAAE4; --cme-fleuve-fort: #B4D9F7; --cme-eau-texte: #A2CDF1; --cme-halo: #2C3642; --cme-meso: #F2917A; --cme-egypte: #E5AC44; --cme-region: #ABA496; }
 .cme .cme__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cme .cme__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .cme .cme__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .cme__carte { position: relative; background: var(--cme-mer); border-bottom: 1px solid var(--trait); }
 .cme__vues { position: absolute; top: .65rem; left: .65rem; display: flex; gap: .3rem; flex-wrap: wrap; z-index: 1; max-width: calc(100% - 1.3rem); }
-.cme__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cme__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .cme__vue:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cme__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .cme__svg { display: block; width: 100%; height: auto; }
@@ -40,6 +40,7 @@ html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --c
 .cme__point { cursor: pointer; }
 .cme__point--reduit { pointer-events: none; }
 .cme__forme, .cme__halo { transform-box: fill-box; transform-origin: center; transform: scale(var(--km)); }
+.cme__icone .cme__forme { transform: none; }
 .cme__forme { stroke: var(--surface); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 .cme__forme--meso { fill: var(--cme-meso); }
 .cme__forme--egypte { fill: var(--cme-egypte); }
@@ -60,7 +61,7 @@ html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --c
 .cme__vague { fill: none; stroke: var(--cme-fleuve); stroke-width: 2.6; stroke-linecap: round; }
 .cme__groupe-tete { display: flex; align-items: center; gap: .5rem; min-height: 2.15rem; }
 .cme .cme__groupe-nom { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
-.cme__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.cme__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .cme__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cme__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .cme__contenu { padding: 1.3rem 1.4rem 1.4rem; }
@@ -69,14 +70,14 @@ html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --c
 .cme__panneau + .cme__panneau { margin-top: 1.2rem; }
 .cme.est-pret .cme__panneau + .cme__panneau { margin-top: 0; }
 .cme__colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
-.cme__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.cme__fiche--meso { border-left-color: var(--cme-meso); }
-.cme__fiche--egypte { border-left-color: var(--cme-egypte); }
-.cme__fiche--eau { border-left-color: var(--cme-fleuve); }
+.cme__fiche { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .95rem 1.15rem; }
+.cme__fiche--meso { border-top-color: var(--cme-meso); }
+.cme__fiche--egypte { border-top-color: var(--cme-egypte); }
+.cme__fiche--eau { border-top-color: var(--cme-fleuve); }
 .cme .cme__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .cme .cme__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .cme .cme__detail { display: block; margin: 0; font-size: .97rem; line-height: 1.6; }
-.cme .cme__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.cme .cme__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .cme .cme__auj strong { color: var(--matiere-fonce); }
 .cme .cme__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 html[data-sombre="on"] .cme .cme__entete { background: var(--matiere-voile); }
@@ -84,7 +85,7 @@ html[data-sombre="on"] .cme .cme__titre { color: var(--encre); }
 html[data-sombre="on"] .cme .cme__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .cme__vue[aria-pressed="true"], html[data-sombre="on"] .cme__bouton[aria-pressed="true"] { color: #10171F; }
 html[data-sombre="on"] .cme .cme__role, html[data-sombre="on"] .cme .cme__auj strong { color: var(--encre); }
-.cme__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cme__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .cme__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cme:not(.est-plein-ecran) .cme__replier { display: none; }
 .cme.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }

@@ -1,6 +1,6 @@
 <section class="nam" id="nations-amazonie" data-reinitialiser data-volet="peuples" aria-label="Carte interactive des peuples autochtones de l'Amazonie et du territoire des Uru-Eu-Wau-Wau">
 <style>
-.nam { --nam-mer: #A9CBE6; --nam-terre: #E4DFD1; --nam-pays: #F1ECDF; --nam-trait: #A49B8A; --nam-foret: #CFE1C4; --nam-ti: #C8794A; --nam-ti-trait: #8F4A22; --nam-fleuve: #6FA3CC; --nam-halo: #FBFBF8; --nam-eau-nom: #2D5F8A; --nam-point: #8A2F12; --nam-parc: #2E7D46; --nam-route: #6B5D4F; --nam-uru: #B5562A; --nam-voisine: #DDB79C; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: nam / inline-size; }
+.nam { --nam-mer: #A9CBE6; --nam-terre: #E4DFD1; --nam-pays: #F1ECDF; --nam-trait: #A49B8A; --nam-foret: #CFE1C4; --nam-ti: #C8794A; --nam-ti-trait: #8F4A22; --nam-fleuve: #6FA3CC; --nam-halo: #FBFBF8; --nam-eau-nom: #2D5F8A; --nam-point: #8A2F12; --nam-parc: #2E7D46; --nam-route: #6B5D4F; --nam-uru: #B5562A; --nam-voisine: #DDB79C; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: nam / inline-size; }
 html[data-sombre="on"] .nam { --nam-mer: #1B3550; --nam-terre: #262F38; --nam-pays: #333D47; --nam-trait: #5E6A75; --nam-foret: #2C4535; --nam-ti: #D9874F; --nam-ti-trait: #F0A46B; --nam-fleuve: #3E79A8; --nam-halo: #18222D; --nam-eau-nom: #9CC7EC; --nam-point: #F0A46B; --nam-parc: #6CC08A; --nam-route: #C9BBA8; --nam-uru: #E58A55; --nam-voisine: #6B4F3C; }
 .nam .nam__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .nam .nam__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -12,7 +12,7 @@ html[data-sombre="on"] .nam .nam__consigne { color: var(--encre-pale); }
 .nam ul > li::marker, .nam ol > li::marker { content: none; }
 .nam .nam__volets { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: .55rem 1.2rem; list-style: none; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .nam .nam__volets > li { margin: 0; padding: 0; }
-.nam .nam__volet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .34rem .95rem; cursor: pointer; }
+.nam .nam__volet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .34rem .95rem; cursor: pointer; }
 .nam .nam__volet:hover { background: var(--matiere-voile); }
 .nam .nam__volet:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__volet[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -64,7 +64,7 @@ html[data-sombre="on"] .nam.avec-familles .nam__peuple { fill: var(--fs); }
 .nam__etiquette--uru { font-family: var(--donnee) !important; font-weight: 700; letter-spacing: .06em; fill: var(--nam-ti-trait); }
 .nam__etiquette--parc { font-style: italic; font-weight: 600; fill: var(--nam-parc); }
 .nam .nam__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.nam .nam__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.nam .nam__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .nam .nam__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .nam .nam__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__bouton-carte[aria-disabled="true"], .nam .nam__bouton-carte[aria-disabled="true"]:hover { opacity: .45; cursor: default; color: var(--encre-doux); background: var(--surface); }
@@ -78,22 +78,22 @@ html[data-sombre="on"] .nam.avec-familles .nam__peuple { fill: var(--fs); }
 .nam .nam__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__couches, .nam .nam__onglets { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .nam .nam__couches > li, .nam .nam__onglets > li { margin: 0; padding: 0; }
-.nam .nam__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.nam .nam__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .nam .nam__couche:hover { background: var(--matiere-voile); }
 .nam .nam__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.nam .nam__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.nam .nam__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .nam .nam__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .nam .nam__couche[aria-pressed="true"] .nam__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .nam .nam__couche[aria-pressed="true"] .nam__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 html[data-sombre="on"] .nam .nam__couche[aria-pressed="true"] .nam__couche-case::after { border-color: #10171F; }
-.nam .nam__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .85rem; cursor: pointer; }
+.nam .nam__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .85rem; cursor: pointer; }
 .nam .nam__onglet:hover { background: var(--matiere-voile); }
 .nam .nam__onglet:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__onglet[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .nam .nam__onglet[aria-pressed="true"] { color: #10171F; background: var(--matiere); border-color: var(--matiere); }
 .nam .nam__cles { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin: .5rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .75rem; color: var(--encre-doux); }
 .nam .nam__cles > li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
-.nam .nam__puce { width: .9rem; height: .9rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.15); }
+.nam .nam__puce { width: .9rem; height: .9rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.15); }
 .nam .nam__puce--rond { border-radius: 50%; background: var(--f); }
 html[data-sombre="on"] .nam .nam__puce--rond { background: var(--fs); }
 .nam .nam__puce--tirets { background: transparent; border: 1.5px dashed var(--nam-ti-trait); }
@@ -105,7 +105,7 @@ html[data-sombre="on"] .nam .nam__puce--rond { background: var(--fs); }
 .nam .nam__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .nam .nam__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); background: var(--f); }
 html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
-.nam .nam__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.nam .nam__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .nam .nam__chiffres > div { min-width: 0; }
 .nam .nam__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -113,18 +113,18 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 .nam .nam__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .nam .nam__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .nam .nam__liste > li { margin: 0; padding: 0; }
-.nam .nam__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.nam .nam__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .nam .nam__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .nam .nam__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .nam .nam__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
 .nam .nam__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
-.nam .nam__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.nam .nam__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .nam .nam__retour:hover { background: var(--matiere-voile); }
 .nam .nam__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .nam .nam__actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .85rem; }
 .nam .nam__note { margin: 0 0 .85rem; font-size: .86rem; line-height: 1.5; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
-.nam .nam__question { margin: 0 0 .85rem; font-size: .9rem; line-height: 1.5; color: var(--encre); background: var(--matiere-voile); border-radius: var(--rayon); padding: .55rem .75rem; }
+.nam .nam__question { margin: 0 0 .85rem; font-size: .9rem; line-height: 1.5; color: var(--encre); background: var(--matiere-voile); border-radius: 0; padding: .55rem .75rem; }
 .nam .nam__chrono { margin: 0 0 .9rem; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .55rem; border-left: 2px solid var(--trait); }
 .nam .nam__chrono > li { margin: 0; padding: 0 0 0 .9rem; position: relative; font-size: .92rem; line-height: 1.5; }
 .nam .nam__chrono > li::after { content: ""; position: absolute; left: -.38rem; top: .38rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--surface); border: 2px solid var(--nam-uru); }

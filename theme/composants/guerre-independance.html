@@ -1,6 +1,6 @@
 <section class="chr" id="guerre-independance" aria-label="Les événements de la guerre d'indépendance américaine">
 <style>
-.chr { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.chr { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .chr .chr__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .chr .chr__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .chr .chr__entete { background: var(--matiere-voile); }
@@ -9,7 +9,7 @@ html[data-sombre="on"] .chr .chr__titre { color: var(--encre); }
 html[data-sombre="on"] .chr__consigne { color: var(--encre-pale); }
 
 .chr__filtres { display: flex; gap: .45rem; flex-wrap: wrap; padding: .85rem 1.4rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
-.chr__filtre { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--encre-doux); background: transparent; border: 1px solid var(--trait); border-radius: 100px; padding: .35rem .95rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.chr__filtre { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--encre-doux); background: transparent; border: 1px solid var(--trait); border-radius: 0; padding: .35rem .95rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 .chr__filtre:hover { border-color: var(--matiere); color: var(--matiere-fonce); }
 .chr__filtre.est-actif { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 
@@ -31,7 +31,7 @@ html[data-sombre="on"] .chr__consigne { color: var(--encre-pale); }
 
 .chr__pastille { position: absolute; left: 5.165rem; top: .78rem; width: .77rem; height: .77rem; border-radius: 50%; background: var(--surface); border: 2.5px solid var(--matiere); box-sizing: border-box; }
 
-.chr__carte { background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); overflow: hidden; transition: border-color .15s, box-shadow .15s; }
+.chr__carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 0; overflow: hidden; transition: border-color .15s, box-shadow .15s; }
 .chr__carte:hover { border-color: var(--matiere); box-shadow: 0 3px 12px rgba(26,37,48,.08); }
 
 .chr__bouton { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; text-align: left; background: none; border: 0; padding: .5rem 1rem; cursor: pointer; font-family: var(--titre); }
