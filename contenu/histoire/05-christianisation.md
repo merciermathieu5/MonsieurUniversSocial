@@ -21,7 +21,7 @@ concepts:
   - science
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "05-christianisation/notre-dame-paris.jpg"
 ---
 
 ## Mise en contexte

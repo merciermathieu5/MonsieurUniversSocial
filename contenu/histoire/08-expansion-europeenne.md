@@ -20,7 +20,7 @@ concepts:
   - technologie
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "08-expansion-europeenne/planisphere-cantino.jpg"
 ---
 
 ## Mise en contexte

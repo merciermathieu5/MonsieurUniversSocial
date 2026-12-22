@@ -276,6 +276,22 @@ def composer_credit(source: dict) -> str:
             f'Licence&nbsp;: {source["licence"]}.</span></details>')
 
 
+def proportion_image(src: str):
+    """Largeur divisée par hauteur, ou None si l'image ne peut être lue.
+
+    Pillow est obligatoire : sans ces proportions, les galeries et les images
+    à côté du texte perdent leur mise en page. Mieux vaut arrêter ici."""
+    try:
+        from PIL import Image
+    except ImportError:
+        raise SystemExit("Pillow manque : pip install -r requirements.txt")
+    try:
+        with Image.open(MEDIAS / src.split("medias/")[-1]) as image:
+            return round(image.width / image.height, 3)
+    except OSError:
+        return None
+
+
 def habiller_images(html: str, credits: dict) -> str:
     """Transforme chaque image isolée en figure légendée et créditée.
 
@@ -312,14 +328,20 @@ def habiller_images(html: str, credits: dict) -> str:
             f'<span>Image à récupérer</span><em>{legende}</em>'
             '<code>python outils\\images.py</code></div>'
         )
-        return (f'<figure class="illustration illustration--{cadrage}">{corps}'
+        # La proportion de l'image, connue d'avance : la page réserve la bonne
+        # place avant même le téléchargement, et les galeries s'ajustent.
+        proportion = proportion_image(src) if existe else None
+        style = f' style="--r:{proportion}"' if proportion else ""
+        if proportion and proportion > 3.2:
+            cadrage += " illustration--panorama"
+        return (f'<figure class="illustration illustration--{cadrage}"{style}>{corps}'
                 f'<figcaption><span class="figure-legende">{legende}</span>'
                 f'{credit}</figcaption></figure>')
 
     return IMAGE.sub(remplacer, html)
 
 
-FIGURE = re.compile(r'<figure class="illustration[^"]*">.*?</figure>', re.DOTALL)
+FIGURE = re.compile(r'<figure class="illustration[^"]*"[^>]*>.*?</figure>', re.DOTALL)
 ANCRAGE_QUESTIONS = re.compile(r'<aside class="encadre encadre--questions')
 GALERIE_FIXE = re.compile(r'<div class="galerie galerie--fixe">.*?</div>\s*<!-- /galerie -->', re.DOTALL)
 
@@ -464,6 +486,13 @@ def lire_fiche(chemin: Path, credits: dict) -> dict:
     donnees["resume"] = " ".join(resume.split())
 
     donnees["vide"] = "À REMPLIR" in corps
+
+    # Photo d'entête, facultative : outils/vignettes.py en tire les formats
+    # légers. Sans elle, la fiche garde son bandeau uni.
+    photo = donnees.get("image_entete") or ""
+    donnees["photo"] = bool(photo) and (MEDIAS / "vignettes" / f"{chemin.stem}.jpg").exists()
+    donnees["photo_credit"] = (composer_credit(credits.get(photo.split("/")[-1], {}))
+                               if donnees["photo"] else "")
     return donnees
 
 
@@ -497,6 +526,13 @@ def charger_tout(config: dict) -> dict:
         sections[cle] = dict(meta, cle=cle, fiches=fiches, parcours=parcours,
                              crans_max=crans_max)
     return sections
+
+
+def abreger(texte: str, limite: int = 150) -> str:
+    """Raccourcit un résumé sans jamais couper un mot en deux."""
+    if len(texte) <= limite:
+        return texte
+    return texte[:limite].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
 
 
 def grouper(section: dict) -> list:
@@ -572,6 +608,7 @@ def construire(servir: bool = False, brouillon: bool = False,
                       autoescape=select_autoescape(["html"]),
                       trim_blocks=True, lstrip_blocks=True)
     env.filters["glisser"] = glisser
+    env.filters["abreger"] = abreger
 
     contexte = {"site": config, "sections": sections}
 
@@ -647,6 +684,7 @@ def construire(servir: bool = False, brouillon: bool = False,
 
     shutil.copy2(THEME / "style.css", sortie / "style.css")
     shutil.copy2(THEME / "page.js", sortie / "page.js")
+    shutil.copy2(THEME / "habillage.css", sortie / "habillage.css")
     # Les interfaces d'administration. Elles vivent dans theme/ pour survivre
     # au grand ménage du début de construction, et se publient telles
     # quelles : sans jeton GitHub, elles ne donnent accès à rien.

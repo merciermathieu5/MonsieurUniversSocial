@@ -18,7 +18,7 @@ concepts:
   - nationalisme
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "11-expansion-monde-industriel/canal-suez.jpg"
 ---
 
 ## Mise en contexte

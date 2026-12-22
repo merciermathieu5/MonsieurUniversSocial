@@ -21,7 +21,7 @@ concepts:
   - ségrégation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "12-libertes-droits-civils/martin-luther-king.jpg"
 ---
 
 ## Mise en contexte

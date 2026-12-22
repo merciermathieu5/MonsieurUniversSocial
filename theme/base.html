@@ -18,23 +18,40 @@
 {% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ base }}/style.css?v={{ v }}">
+<link rel="stylesheet" href="{{ base }}/habillage.css?v={{ v }}">
 </head>
-<body>
+<body data-accueil="a" class="page--{% if fiche %}fiche{% elif section %}section{% elif page %}libre{% else %}accueil{% endif %}">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="{{ base }}/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
       {% for cle, s in sections.items() %}
+      <div class="menu menu--{{ s.couleur }}">
       <a href="{{ base }}/{{ cle }}/"
          class="matieres__lien matieres__lien--{{ s.couleur }}{% if section and section.cle == cle %} est-actif{% endif %}"
          {% if section and section.cle == cle %}aria-current="page"{% endif %}>{{ s.court }}</a>
+      {# Le menu ouvre toutes les fiches de la matière, depuis n'importe quelle page. #}
+      <div class="menu__volet" data-couleur="{{ s.couleur }}"><div class="menu__interieur">
+        {% for g in s.groupes %}
+        <div class="menu__groupe groupe--{{ g.cle }}">
+          <p>{{ g.titre }}</p>
+          <ul>
+            {% for f in s.fiches if f.groupe == g.cle %}
+            <li><a href="{{ base }}/{{ f.url }}"{% if fiche and f.nom == fiche.nom %} aria-current="page"{% endif %}>{% if f.photo %}<img src="{{ base }}/medias/vignettes/{{ f.nom }}-mini.jpg" alt="" loading="lazy">{% endif %}<span class="menu__rang">{{ f.position or '' }}</span><span class="menu__nom">{{ f.court or f.titre }}</span></a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+      </div></div>
+      </div>
       {% endfor %}
       <a href="{{ base }}/ressources{{ ext }}"
          class="matieres__lien matieres__lien--ressources{% if page and page.nom == 'ressources' %} est-actif{% endif %}"

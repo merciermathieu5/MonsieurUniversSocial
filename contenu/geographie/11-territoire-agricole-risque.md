@@ -22,7 +22,7 @@ concepts:
   - ruralité
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "11-territoire-agricole-risque/bassins-crevettes.jpg"
 ---
 
 ## Mise en contexte

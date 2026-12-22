@@ -20,7 +20,7 @@ concepts:
   - Réforme
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "07-vision-de-lhomme/dome-florence.jpg"
 ---
 
 ## Mise en contexte

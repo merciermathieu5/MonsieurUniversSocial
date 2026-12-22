@@ -22,7 +22,7 @@ concepts:
   - urbanisation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "02-metropole/centre-ville-mont-royal.jpg"
 ---
 
 ## Mise en contexte

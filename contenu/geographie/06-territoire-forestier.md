@@ -20,7 +20,7 @@ concepts:
   - sylviculture
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "06-territoire-forestier/amazonie-vue-aerienne.jpg"
 ---
 
 ## Mise en contexte

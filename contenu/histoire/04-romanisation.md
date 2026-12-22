@@ -21,7 +21,7 @@ concepts:
   - territoire
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "04-romanisation/pont-du-gard.jpg"
 ---
 ## Mise en contexte
 

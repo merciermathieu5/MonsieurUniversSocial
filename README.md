@@ -27,7 +27,8 @@ Cloudflare Pages publie.
 ```
 contenu/histoire/       13 fiches, une par réalité sociale
 contenu/geographie/     14 fiches, une par territoire
-theme/                  gabarits HTML et feuille de style
+theme/                  gabarits HTML et feuilles de style : style.css (base)
+                        et habillage.css (couleurs, accueil, mise en page)
 medias/                 images, un sous-dossier par fiche
 medias/sources.yml      registre des images et de leurs crédits
 outils/images.py        téléchargement des images depuis Wikimedia Commons
@@ -36,6 +37,8 @@ medias/credits.yml      crédits récoltés par images.py ; ce fichier est cré�
                         mises à jour du site : une image téléchargée une fois
                         ne se retélécharge jamais
 outils/extraire.py      récupération du contenu de l'ancien Google Site
+outils/vignettes.py     petites photos des menus et des cartes, à relancer
+                        quand le champ image_entete d'une fiche change
 outils/liens.py         vérification des liens internes
 site.yml                titre du site, menus, regroupements
 build.py                le générateur

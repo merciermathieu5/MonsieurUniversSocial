@@ -21,7 +21,7 @@ concepts:
   - ruralité
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "10-territoire-agricole-national/champ-mais.jpg"
 ---
 
 ## Mise en contexte
