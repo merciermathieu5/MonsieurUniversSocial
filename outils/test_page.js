@@ -71,7 +71,7 @@ verifier("une seule section visible", visibles === 1, visibles + " visibles");
 const barre = document.querySelector(".diapo-barre");
 verifier("barre affichée", !!barre);
 const position = barre.querySelector(".diapo-position");
-verifier("compteur renseigné", position.textContent.trim() === "1 / 11", position.textContent);
+verifier("compteur renseigné", position.textContent.trim() === "1 / 12", position.textContent);
 verifier("titre de section affiché", barre.querySelector(".diapo-titre").textContent.length > 3);
 verifier("bouton Quitter présent", !!barre.querySelector('[data-d="quitter"]'));
 verifier("bouton de thème présent", barre.querySelector('[data-d="theme"]').textContent === "Sombre");
@@ -93,15 +93,15 @@ document.dispatchEvent(new window.KeyboardEvent("keydown", { key: "-", bubbles: 
 verifier("touche - fonctionne aussi", racine.style.getPropertyValue("--echelle").trim() === "1.7",
   racine.style.getPropertyValue("--echelle"));
 barre.querySelector('[data-d="suiv"]').dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
-verifier("flèche suivante avance", position.textContent.trim() === "2 / 11", position.textContent);
+verifier("flèche suivante avance", position.textContent.trim() === "2 / 12", position.textContent);
 barre.querySelector('[data-d="prec"]').dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
-verifier("flèche précédente recule", position.textContent.trim() === "1 / 11", position.textContent);
+verifier("flèche précédente recule", position.textContent.trim() === "1 / 12", position.textContent);
 barre.querySelector('[data-d="theme"]').dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
 verifier("bascule de thème depuis la barre", racine.dataset.sombre === "on");
 verifier("libellé passe à Clair", barre.querySelector('[data-d="theme"]').textContent === "Clair");
 barre.querySelector('[data-d="theme"]').dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
 document.dispatchEvent(new window.KeyboardEvent("keydown", { key: "ArrowRight", bubbles: true }));
-verifier("flèche clavier avance aussi", position.textContent.trim() === "2 / 11", position.textContent);
+verifier("flèche clavier avance aussi", position.textContent.trim() === "2 / 12", position.textContent);
 barre.querySelector('[data-d="quitter"]').dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
 const revenus = Array.from(document.querySelectorAll(".texte > h2"))
   .filter(h => h.style.display !== "none").length;

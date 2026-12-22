@@ -61,11 +61,9 @@ html[data-sombre="on"] .matieres__lien.est-actif { color: #FFF; }
   /* Le titre dispose de toute la ligne : seul le repère « 10 / 11 » la partage. */
   .entete--fiche h1 { grid-column: 1 / -1; grid-row: 1; padding-right: 9.5rem; } .entete--fiche .repere-ligne { grid-column: 1; margin: 0; font-size: .98rem; }
   .entete--fiche .entete__bas { display: contents; }
-  .entete--fiche .entete__etiquettes { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .3rem; }
   .entete--fiche .actions { grid-column: 2; grid-row: 2; flex-wrap: nowrap; }
   .entete--fiche .mascotte { height: 12.5rem; right: 1.6rem; bottom: auto; top: .5rem; }
 }
-.pastilles li { font-weight: 600; font-size: .82rem; background: rgba(255,255,255,.2); }
 .declencheur { background: #fff; color: var(--matiere-fonce); border: 0; font-weight: 700; padding: .4rem .85rem; }
 .declencheur:hover { background: var(--signal); } .declencheur[aria-pressed="true"] { background: var(--signal); color: #1E2A3E; }
 .frise { background: var(--matiere-fonce); display: grid; grid-template-columns: minmax(0,1fr) auto; }
@@ -325,9 +323,6 @@ body[data-classe="on"] .declencheur--parcours { display: none; }
 .entete .declencheur, html[data-sombre="on"] .entete .declencheur { background: none; color: #fff; border: 0; border-bottom: 2px solid rgba(255,255,255,.45); padding: .2rem 0 .25rem; box-shadow: none; }
 .entete .declencheur:hover, html[data-sombre="on"] .entete .declencheur:hover { background: none; color: #fff; border-bottom-color: var(--signal); transform: none; }
 .entete .declencheur[aria-pressed="true"], .entete .declencheur[aria-expanded="true"], html[data-sombre="on"] .entete .declencheur[aria-pressed="true"] { background: none; color: #F7D586; border-bottom-color: var(--signal); }
-/* Concepts : une ligne de mots séparés par un filet, pas des pilules. */
-.pastilles { gap: .15rem 0; margin-left: -.75rem; overflow: hidden; } .pastilles li, .pastilles--cas li { background: none; padding: 0 .75rem; margin-left: -1px; border-left: 1px solid rgba(255,255,255,.5); line-height: 1.35; }
-.pastilles--cas li { color: #F7D586; }
 .entete .documents { gap: .3rem 1.4rem; } .entete .documents a, .entete .documents a:hover, html[data-sombre="on"] .entete .documents a { background: none; color: #fff; padding: .1rem 0 .15rem; border-bottom: 2px solid rgba(255,255,255,.45); } .entete .documents a:hover { border-bottom-color: var(--signal); }
 /* Titres de section : le numéro est un onglet pleine hauteur. */
 .texte h2, .texte > h2:first-child { padding-top: 0; padding-bottom: 0; padding-left: 0; align-items: center; border-top: 3px solid var(--matiere); }
@@ -337,3 +332,5 @@ body[data-classe="on"] .texte h2, body[data-classe="on"] .texte > h2:first-child
 body[data-diapo="on"] .texte { padding-top: 0; }
 /* Encadrés : un filet franc au-dessus, aucun contour. */
 .encadre { border: 0; border-top: 4px solid var(--matiere); } .encadre--note { border-top-color: #C08A1E; } .encadre--activite { border-left: 0; }
+/* Téléphone : le chiffre de la première section a la couleur de l'entête; un espace les sépare. */
+@media (max-width: 62rem) { .fiche .colonnes { padding-top: .8rem; } .fiche .texte { padding-top: 0; } .fiche .texte > h2:first-child { margin-top: 0; } body[data-classe="on"] .fiche .texte > h2:first-child { margin-top: -2.5rem; } }

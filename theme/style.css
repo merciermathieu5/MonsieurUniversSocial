@@ -159,18 +159,11 @@ html:has(body[data-classe="on"]) { scroll-padding-top: 1rem; }
   margin: 0 0 .9rem; font-family: var(--titre); font-weight: 500;
   font-size: 1.02rem; color: rgba(255,255,255,.88);
 }
+.repere-cas { color: #F7D586; }
 .entete__bas {
   display: flex; align-items: flex-end; justify-content: space-between;
   gap: 1.5rem; flex-wrap: wrap;
 }
-.entete__etiquettes { display: grid; gap: .4rem; }
-.pastilles { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
-.pastilles li {
-  font-family: var(--titre); font-weight: 500; font-size: .78rem;
-  background: rgba(255,255,255,.14); color: #fff;
-  padding: .18rem .6rem; border-radius: 0;
-}
-.pastilles--cas li { background: rgba(210,149,46,.28); }
 .chapeau { font-size: 1.22rem; color: rgba(255,255,255,.82); max-width: var(--lecture); margin: 0; }
 
 .reperes {
@@ -390,12 +383,11 @@ body[data-sommaire="ouvert"] .sommaire__fleche { transform: rotate(180deg); }
   font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); margin-right: .85rem;
 }
 .sommaire ol a:hover { color: var(--matiere); }
-.concepts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .32rem; }
-.concepts li {
-  font-family: var(--titre); font-size: .78rem; font-weight: 500;
-  background: var(--matiere-voile); color: var(--matiere-fonce);
-  padding: .22rem .6rem; border-radius: 0;
-}
+/* Liste des concepts du programme, à la fin des fiches qui ne les définissent pas dans le texte. */
+.texte .concepts { list-style: none; margin: .4rem 0 0 -1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 0; overflow: hidden; }
+.texte .concepts > li { font-family: var(--titre); font-size: 1.05rem; font-weight: 600; line-height: 1.35; color: var(--matiere-fonce); margin: 0 0 0 -1px; padding: 0 1rem; border-left: 1px solid var(--matiere); }
+.texte .concepts > li::before, .texte .concepts > li::marker { content: none; }
+html[data-sombre="on"] .texte .concepts > li { color: var(--encre); }
 
 /* ------------------------------------------------------------- le contenu */
 

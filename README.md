@@ -165,7 +165,11 @@ education.gouv.qc.ca ne répondent plus.
 
 ## Les concepts
 
-Les concepts affichés dans l'entête de chaque fiche d'histoire sont ceux
+Une fiche qui a une section « Concepts à l'étude » définit ses concepts dans le
+texte. Sinon, `build.py` pose la liste du champ `concepts` à la fin de la fiche,
+avant les sources. L'entête ne les montre plus.
+
+Les concepts du champ `concepts` de chaque fiche d'histoire sont ceux
 prescrits par la Progression des apprentissages, Histoire et éducation à la
 citoyenneté, premier cycle, version du 20 août 2010, relevés section par
 section dans le document du ministère. Uniquement ceux-là.
