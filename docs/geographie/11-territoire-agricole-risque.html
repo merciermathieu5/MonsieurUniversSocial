@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=7851985e">
-<link rel="stylesheet" href="/habillage.css?v=7851985e">
+<link rel="stylesheet" href="/style.css?v=56558a5f">
+<link rel="stylesheet" href="/habillage.css?v=56558a5f">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -452,7 +452,7 @@ terres sont habituellement inondées sous 30 centimètres à 3 mètres d'eau.</p
 html[data-sombre="on"] .bgm { --bgm-hors: #1B2732; --bgm-terre: #36414C; --bgm-terre-trait: #56626E; --bgm-eau: #1C3A55; --bgm-eau-nom: #9CC7EC; --bgm-halo: #18222D; --bgm-encre-carte: #E3DED3; }
 .bgm .bgm__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .bgm .bgm__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.bgm .bgm__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.bgm .bgm__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .bgm .bgm__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .bgm .bgm__titre { color: var(--encre); }
 html[data-sombre="on"] .bgm .bgm__consigne { color: var(--encre-pale); }
@@ -479,7 +479,7 @@ html[data-sombre="on"] .bgm .bgm__consigne { color: var(--encre-pale); }
 .bgm .bgm__replier { position: absolute; top: .55rem; right: .55rem; z-index: 2; }
 .bgm:not(.est-plein-ecran) .bgm__replier { display: none; }
 .bgm .bgm__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); }
-.bgm .bgm__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bgm .bgm__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bgm .bgm__barre-titre + .bgm__couches, .bgm .bgm__barre > * + .bgm__barre-titre { margin-top: 0; }
 .bgm .bgm__barre > .bgm__bloc + .bgm__bloc { margin-top: .55rem; }
 .bgm ul > li::before, .bgm ol > li::before { content: none; display: none; }
@@ -503,15 +503,15 @@ html[data-sombre="on"] .bgm .bgm__segment[aria-pressed="true"] { color: #10171F;
 .bgm .bgm__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .bgm .bgm__vue { padding: 1rem 1.2rem 1rem; }
 .bgm .bgm__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.bgm .bgm__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bgm .bgm__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bgm .bgm__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .bgm .bgm__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
 .bgm .bgm__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
 .bgm .bgm__chiffres > div { min-width: 0; }
-.bgm .bgm__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.bgm .bgm__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .bgm .bgm__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .bgm .bgm__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
-.bgm .bgm__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bgm .bgm__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bgm .bgm__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .bgm .bgm__liste > li { margin: 0; padding: 0; }
 .bgm .bgm__points { margin: 0 0 .9rem; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .35rem; }
@@ -522,14 +522,14 @@ html[data-sombre="on"] .bgm .bgm__segment[aria-pressed="true"] { color: #10171F;
 .bgm .bgm__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .bgm .bgm__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .bgm .bgm__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
-.bgm .bgm__choisir-val { flex: none; font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
+.bgm .bgm__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .bgm .bgm__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
 .bgm .bgm__retour:hover { background: var(--matiere-voile); }
 .bgm .bgm__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .bgm .bgm__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 .bgm .bgm__note { margin: 0 0 .85rem; font-size: .86rem; line-height: 1.5; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .bgm .bgm__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.bgm .bgm__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.bgm .bgm__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container bgm (min-width: 46rem) {
   .bgm .bgm__corps { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
   .bgm .bgm__visuel { border-right: 1px solid var(--trait); }
@@ -537,7 +537,7 @@ html[data-sombre="on"] .bgm .bgm__segment[aria-pressed="true"] { color: #10171F;
 }
 @container bgm (max-width: 30rem) {
   .bgm .bgm__barre, .bgm .bgm__vue, .bgm .bgm__source { padding-left: .8rem; padding-right: .8rem; }
-  .bgm .bgm__couche, .bgm .bgm__segment { font-size: .74rem; }
+  .bgm .bgm__couche, .bgm .bgm__segment { font-size: .75rem; }
 }
 .bgm.est-plein-ecran, .texte section.bgm.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
 .bgm.est-plein-ecran > .bgm__entete { flex: none; }
@@ -610,13 +610,13 @@ html[data-sombre="on"] .bgm { --bgm-pays: #26303A; --bgm-bgd: #34433A; --bgm-bgd
 .bgm__pas { width: 1.9rem; height: 1.9rem; flex: none; padding: 0; font-family: var(--titre); font-weight: 700; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 50%; cursor: pointer; }
 .bgm__pas:hover { background: var(--matiere-voile); }
 .bgm__pas:focus-visible, .bgm__mois-fond:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.bgm__cles { display: flex; flex-wrap: wrap; gap: .3rem .8rem; margin: .45rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .74rem; color: var(--encre-doux); }
+.bgm__cles { display: flex; flex-wrap: wrap; gap: .3rem .8rem; margin: .45rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .75rem; color: var(--encre-doux); }
 .bgm__cles > li { display: inline-flex; align-items: center; gap: .3rem; margin: 0; padding: 0; }
 .bgm__puce { width: .95rem; height: .95rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.15); }
 .bgm__puce--trait { height: .25rem; border: 0; border-radius: 2px; }
 .bgm__jauge { display: grid; grid-template-columns: 4.2rem 1fr 3rem; align-items: center; gap: .25rem .5rem; margin: 0 0 .9rem; font-family: var(--titre); font-size: .82rem; }
 .bgm__jauge-barre { height: .7rem; border-radius: 3px; background: var(--bgm-crue); }
-.bgm__jauge-val { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); text-align: right; }
+.bgm__jauge-val { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); text-align: right; }
 .texte .bgm.est-plein-ecran svg.bgm__graphe, .bgm.est-plein-ecran svg.bgm__graphe { max-height: 30vh; }
 @media (max-width: 40rem) { .texte .bgm.est-plein-ecran svg.bgm__graphe, .bgm.est-plein-ecran svg.bgm__graphe { max-height: 17vh; } .bgm.est-plein-ecran .bgm__cles, .bgm.est-plein-ecran .bgm__ligne-bas { display: none; } }
 .bgm__ligne-bas { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
@@ -629,7 +629,7 @@ html[data-sombre="on"] .bgm { --bgm-pays: #26303A; --bgm-bgd: #34433A; --bgm-bgd
 <div class="bgm__visuel">
 <div class="bgm__carte">
 <svg class="bgm__svg" viewBox="0 0 1000 978" role="img" aria-labelledby="bangladesh-mousson-svg-titre">
-<title id="bangladesh-mousson-svg-titre">Carte du Bangladesh et de ses voisinsCarte du Bangladesh et de ses voisins : les fleuves, dont l'épaisseur suit le débit du mois, puis les vents de la mousson.nbsp;: les fleuves, dont l'épaisseur suit le débit du mois, ainsi que les vents de la mousson.</title>
+<title id="bangladesh-mousson-svg-titre">Carte du Bangladesh et de ses voisins : les fleuves, dont l'épaisseur suit le débit du mois, ainsi que les vents de la mousson.</title>
 <rect class="bgm__fond" x="-3000" y="-3000" width="7000" height="7000"/>
 <path class="bgm__pays" d=""/>
 <path class="bgm__colline" d="" data-lieu="meghalaya"/>
@@ -842,7 +842,7 @@ html[data-sombre="on"] .bgm { --bgm-pays: #26303A; --bgm-bgd: #34433A; --bgm-bgd
       var a = pointCarte(r.left - 4, r.top - 4), b2 = pointCarte(r.right + 4, r.bottom + 4);
       places.push([a.x, a.y, b2.x, b2.y]);
     });
-    function poser(x, y, texte, classe, px, opt) {
+    function poser(x, y, texte, classe, px, opt) { px = Math.max(px, 12);
       opt = opt || {};
       var lignes = typo(texte).split("\n"), t = px * u, larg = 0;
       lignes.forEach(function (l) { larg = Math.max(larg, l.length * t * (opt.chasse || .56)); });
@@ -890,7 +890,7 @@ html[data-sombre="on"] .bgm { --bgm-pays: #26303A; --bgm-bgd: #34433A; --bgm-bgd
   function saison(m) { for (var i = 0; i < SAISON.length; i++) { if (SAISON[i].m.indexOf(m) >= 0) { return SAISON[i]; } } return SAISON[0]; }
   var CRUES = [["1988", 61], ["1998", 68], ["2004", 38], ["2007", 42], ["2017", 42], ["2020", 37]];
   var LIEUX = {
-    dacca: { t: "Dacca", s: "Capitale", p: ["La capitale et la plus grande ville du Bangladesh est construite au cœur du delta, sur des terres basses entourées de rivières."] },
+    dacca: { t: "Dacca", s: "Capitale", p: ["La capitale et la plus grande ville du Bangladesh est construite au coeur du delta, sur des terres basses entourées de rivières."] },
     bahadurabad: { t: "Bahadurabad", s: "Station de mesure du Brahmapoutre", p: ["C'est ici que l'on mesure le débit du Brahmapoutre à son entrée dans le delta. La courbe orange du graphique vient de cette station.", "En moyenne, le fleuve y roule environ 4\u00a0200\u00a0m³ d'eau par seconde en février et près de 49\u00a0000\u00a0m³ par seconde en juillet : presque 12 fois plus."] },
     haors: { t: "Les haors", s: "Cuvettes du nord-est", p: ["Les haors sont de vastes cuvettes au pied des collines du Meghalaya. En saison sèche, on y cultive le boro. Pendant la mousson, elles deviennent des lacs.", "Les pluies très fortes sur les collines provoquent des crues éclair qui peuvent noyer le boro juste avant la récolte, dès la mi-avril."] },
     khulna: { t: "Khulna", s: "La côte", p: ["Au sud-ouest, le delta rejoint le golfe du Bengale. Pendant la mousson, les vents poussent la mer vers la terre : les marées hautes inondent les terres basses de la côte, de juin à septembre."] },
@@ -1402,18 +1402,18 @@ dans National Geographic.</p>
 .mat { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .mat .mat__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .mat .mat__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.mat__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.mat__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .mat__onglets { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .mat__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .mat__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .mat__onglet.est-actif { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .mat__panneau { display: none; padding: 1.3rem 1.4rem 1.4rem; }
 .mat__panneau.est-visible { display: block; }
-.mat__qui { margin: 0 0 1rem; font-family: var(--donnee); font-size: .68rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); }
+.mat__qui { margin: 0 0 1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); }
 .mat__colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
 .mat__cote { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
 .mat__cote--limite { border-left-color: var(--encre-pale); }
-.mat__quoi { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.mat__quoi { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .mat__texte { display: block; margin: 0; font-size: .95rem; line-height: 1.6; }
 .mat__bilan { margin: 1.1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.6; }
 .mat__bilan strong { color: var(--matiere-fonce); }
@@ -1618,7 +1618,7 @@ créer 10 millions d'emplois.</p>
 .smv { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: smv / inline-size; }
 .smv .smv__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .smv .smv__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.smv .smv__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.smv .smv__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .smv .smv__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .smv .smv__titre { color: var(--encre); }
 html[data-sombre="on"] .smv .smv__consigne { color: var(--encre-pale); }
@@ -1643,7 +1643,7 @@ html[data-sombre="on"] .smv .smv__consigne { color: var(--encre-pale); }
 .smv:not(.est-plein-ecran) .smv__replier { display: none; }
 .smv .smv__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; align-items: flex-start; }
 .smv .smv__groupe { min-width: 0; }
-.smv .smv__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.smv .smv__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__puces { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: 0; list-style: none; }
 .smv .smv__puces > li { margin: 0; padding: 0; }
 .smv .smv__puce { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; font-variant-numeric: tabular-nums; }
@@ -1662,15 +1662,15 @@ html[data-sombre="on"] .smv .smv__couche[aria-pressed="true"] .smv__couche-case:
 .smv .smv__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .smv .smv__vue { padding: 1rem 1.2rem 1rem; }
 .smv .smv__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.smv .smv__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.smv .smv__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .smv .smv__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
 .smv .smv__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
 .smv .smv__chiffres > div { min-width: 0; }
-.smv .smv__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.smv .smv__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .smv .smv__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
-.smv .smv__rubrique { display: block; margin: .2rem 0 .4rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.smv .smv__rubrique { display: block; margin: .2rem 0 .4rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .smv .smv__liste > li { margin: 0; padding: 0; }
 .smv .smv__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
@@ -1678,14 +1678,14 @@ html[data-sombre="on"] .smv .smv__couche[aria-pressed="true"] .smv__couche-case:
 .smv .smv__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .smv .smv__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
-.smv .smv__choisir-val { flex: none; font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
+.smv .smv__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .smv .smv__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
 .smv .smv__retour:hover { background: var(--matiere-voile); }
 .smv .smv__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 .smv .smv__note { margin: 0 0 .85rem; font-size: .86rem; line-height: 1.5; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .smv .smv__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.smv .smv__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.smv .smv__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container smv (min-width: 46rem) {
   .smv .smv__corps { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
   .smv .smv__visuel { border-right: 1px solid var(--trait); }
@@ -1697,7 +1697,7 @@ html[data-sombre="on"] .smv .smv__couche[aria-pressed="true"] .smv__couche-case:
 }
 @container smv (max-width: 30rem) {
   .smv .smv__barre, .smv .smv__vue, .smv .smv__source { padding-left: .8rem; padding-right: .8rem; }
-  .smv .smv__puce { font-size: .74rem; padding: .26rem .65rem; }
+  .smv .smv__puce { font-size: .75rem; padding: .26rem .65rem; }
   .smv .smv__couche { padding-left: .4rem; }
 }
 .smv.est-plein-ecran, .texte section.smv.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
@@ -1973,7 +1973,7 @@ html[data-sombre="on"] .smv__etiquette--mer { fill: #9CC7EC; }
       places.push([a.x, a.y, b2.x, b2.y]);
     });
     function reserver(r) { places.push(r); }
-    function poser(x, y, texte, classe, px, opt) {
+    function poser(x, y, texte, classe, px, opt) { px = Math.max(px, 12);
       opt = opt || {};
       var lignes = typo(texte).split("\n"), t = px * u, larg = 0;
       lignes.forEach(function (l) { larg = Math.max(larg, l.length * t * (opt.chasse || .56)); });
@@ -2236,7 +2236,7 @@ peut rendre interactive avec Scratch et Makey Makey ou Micro:bit.</p>
   </div>
 </footer>
 
-<script src="/page.js?v=7851985e" defer></script>
+<script src="/page.js?v=56558a5f" defer></script>
 
 </body>
 </html>

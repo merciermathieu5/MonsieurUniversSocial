@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=7851985e">
-<link rel="stylesheet" href="/habillage.css?v=7851985e">
+<link rel="stylesheet" href="/style.css?v=56558a5f">
+<link rel="stylesheet" href="/habillage.css?v=56558a5f">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -415,7 +415,7 @@ l'empire de connaître une période de prospérité jusqu'au 2e siècle de notre
 html[data-sombre="on"] .rom { --rom-rome: #E8857A; --rom-orient: #B9A8F0; --rom-gain: #F2C46B; --rom-royaume: #8B98A3; --rom-mer: #13202D; --rom-terre: #313E4C; --rom-cote: #56708D; --rom-fleuve: #5C83A8; --rom-halo: #18222D; --rom-prov: #1C1512; --rom-prov-halo: rgba(250, 214, 206, .8); --rom-limite: rgba(40, 18, 14, .62); }
 .rom .rom__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .rom .rom__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.rom .rom__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.rom .rom__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .rom .rom__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .rom .rom__titre { color: var(--encre); }
 html[data-sombre="on"] .rom .rom__consigne { color: var(--encre-pale); }
@@ -440,12 +440,12 @@ html[data-sombre="on"] .rom .rom__consigne { color: var(--encre-pale); }
 .rom__limites { fill: none; stroke: var(--rom-limite); stroke-width: 1px; stroke-dasharray: 4 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .rom__fleuve { fill: none; stroke: var(--rom-fleuve); stroke-width: 1.2px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .rom__etiquette { font-family: var(--titre); font-weight: 600; font-size: calc(var(--k) * 12px); fill: var(--encre); paint-order: stroke; stroke: var(--rom-halo); stroke-width: calc(var(--k) * 3.2px); stroke-linejoin: round; pointer-events: none; }
-.rom__etiquette--fleuve { font-style: italic; font-weight: 500; fill: var(--rom-fleuve); font-size: calc(var(--k) * 11px); }
+.rom__etiquette--fleuve { font-style: italic; font-weight: 500; fill: var(--rom-fleuve); font-size: calc(var(--k) * 12px); }
 html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
-.rom__etiquette--mer { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 10.5px); letter-spacing: .16em; text-transform: uppercase; fill: var(--encre-doux); stroke: none; }
+.rom__etiquette--mer { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 12px); letter-spacing: .16em; text-transform: uppercase; fill: var(--encre-doux); stroke: none; }
 .rom__etiquette--nostrum { font-style: italic; font-weight: 600; font-size: calc(var(--k) * 12px); fill: var(--rom-rome); stroke: none; }
-.rom__etiquette--royaume { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 10px); letter-spacing: .1em; text-transform: uppercase; fill: var(--encre-doux); }
-.rom__etiquette--province { font-weight: 600; font-size: calc(var(--k) * 9px); letter-spacing: .01em; fill: var(--rom-prov); stroke: var(--rom-prov-halo); stroke-width: calc(var(--k) * 2.6px); }
+.rom__etiquette--royaume { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 12px); letter-spacing: .1em; text-transform: uppercase; fill: var(--encre-doux); }
+.rom__etiquette--province { font-weight: 600; font-size: calc(var(--k) * 12px); letter-spacing: .01em; fill: var(--rom-prov); stroke: var(--rom-prov-halo); stroke-width: calc(var(--k) * 2.6px); }
 .rom__etiquette--italie { font-style: italic; }
 .rom__point { fill: var(--encre); stroke: var(--rom-halo); stroke-width: calc(var(--k) * 1.2px); }
 .rom__rome-point { fill: var(--surface); stroke: var(--rom-rome); stroke-width: calc(var(--k) * 2.2px); }
@@ -494,7 +494,7 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom .rom__axe { position: relative; height: 1.3rem; margin: 0; padding: 0; list-style: none; }
-.rom .rom__grad { position: absolute; top: 0; transform: translateX(-50%); margin: 0; padding: .45rem 0 0; font-family: var(--donnee); font-size: .64rem; line-height: 1; color: transparent; white-space: nowrap; font-variant-numeric: tabular-nums; cursor: pointer; }
+.rom .rom__grad { position: absolute; top: 0; transform: translateX(-50%); margin: 0; padding: .45rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1; color: transparent; white-space: nowrap; font-variant-numeric: tabular-nums; cursor: pointer; }
 .rom .rom__grad::after { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: .28rem; background: var(--encre-pale); opacity: .7; }
 .rom .rom__grad.est-nomme { color: var(--encre-pale); }
 .rom .rom__grad.est-nomme::after { height: .36rem; opacity: 1; }
@@ -510,9 +510,9 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .rom .rom__vue { padding: 1rem 1.2rem .5rem; }
 .rom .rom__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.rom .rom__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.rom .rom__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .rom .rom__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
-.rom .rom__rubrique { display: block; margin: 0 0 .2rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.rom .rom__rubrique { display: block; margin: 0 0 .2rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .rom .rom__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
 .rom .rom__paragraphe--note { font-size: .86rem; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .rom .rom__provliste { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
@@ -522,15 +522,15 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
 .rom .rom__provliste-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: .15rem .8rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .82rem; line-height: 1.3; }
 .rom .rom__provliste-items > li { margin: 0; padding: .12rem 0; }
-.rom .rom__provliste-items i { font-size: .74rem; color: var(--encre-pale); }
+.rom .rom__provliste-items i { font-size: .75rem; color: var(--encre-pale); }
 .rom .rom__pilote { display: flex; align-items: center; justify-content: space-between; gap: .4rem; margin-top: auto; padding: .65rem 1rem .8rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
-.rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .rom .rom__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .rom .rom__bouton:disabled { opacity: .45; cursor: default; }
 .rom .rom__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre="on"] .rom .rom__bouton--plein { color: #10171F; }
-.rom .rom__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.rom .rom__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container rom (min-width: 46rem) {
   .rom .rom__corps { grid-template-columns: minmax(0, 2.1fr) minmax(17rem, 1fr); }
   .rom .rom__visuel { border-right: 1px solid var(--trait); }
@@ -541,10 +541,10 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
   .rom .rom__temps { gap: .6rem; }
   .rom .rom__pilote { padding-left: .6rem; padding-right: .6rem; }
   .rom .rom__etat { display: none; }
-  .rom .rom__grad { font-size: .58rem; }
+  .rom .rom__grad { font-size: .75rem; }
   .rom .rom__annee { min-width: 3rem; font-size: 1.1rem; }
-  .rom .rom__legende { font-size: .72rem; gap: .3rem .8rem; }
-  .rom .rom__bouton-carte { top: .45rem; font-size: .72rem; padding: .25rem .65rem; }
+  .rom .rom__legende { font-size: .75rem; gap: .3rem .8rem; }
+  .rom .rom__bouton-carte { top: .45rem; font-size: .75rem; padding: .25rem .65rem; }
 }
 /* Plein écran : la carte remplit l'écran, le récit se range dans un panneau qu'on replie. */
 .rom.est-plein-ecran, .texte section.rom.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
@@ -605,6 +605,7 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
 <path class="rom__perte" d=""/>
 </g>
 <g class="rom__fleuves"><path class="rom__fleuve" d="M342 206l6 4M341 206l-4 1M346 225l2-2-1-3 1-1-1-2 3-6-2-1M334 230l0-1 4-2 8-2M326 178l2-3 1-3 1-2 1-3-1 0-2-5 2-2-1 0-1-4-2-2-6 1-5-6 1 0-1-1 0-2-3-1-3-3-1-3-3-3 1-1-1 0 0-3-2-1-1-2-2-1 1-1-1 0 1-1-2-1 2-1-1-2 0-2-2 0 0-2-2 0-3-3-5-2-2 1-6-1-3 2-6 0"/><path class="rom__fleuve" d="M478 198l6 5 5 2 14-1 2-1 5 0 1 3-2 6-1 1-2 4 1 2 1 2-1 4 2 3-3 2 1 2 0 7-4 4 3 3 0 2 2 2-1 3 3 1-1 0 0 2-1 1 1 0 6 3 7 0 1-1 2 2 4 1 2 2-1 2 1 1 2 2 3 0 0 2 2 2 10-4 4 1 1 2 6 1 3 4 2-4 3-2 5 4-1 1-2-1-1 2 0 2 3 2 0 2 6 3 0 1-3 1 0 3 8-1M582 290l14 3 5-1 4 1 5 0 7 2 6-1 6-6 3-2 13-2 3 1 4 0 8-4 3-3-2-2 1-2-4-4 1-2 1-7 2-4 3-2 2 4 7 1M325 197l5 4 5-1 5-3 5 1 3-4 3 0 4-2 2-3 5-1 1-1 7-4 14-1 2-3 4-1 0-2 5 1 0 1 3 1M478 198l-1-2-3-1-4 1-3 0-2-2-2-3-6 0-6-1-2 0-3 4-4 1-3-1-4 1-6-3-4 0-1-2-7-3-6-2-4-2 0-1-1-1-3 0-2-2-3 0"/><path class="rom__fleuve" d="M744 730l-1 2 1 4-1 4 2 5-3 3-3 6-1 3-3 4-1-1-2-2-1 0-3 3-1 2M744 730l0-5 0-5 0-1 1-4-2-5 1-2-1-2-5-4 0-3-1-3 3-5 2-1-1-1 1-3 0-3-2-1-7 3-2-4-2 1 0-2-3-3 0-3-2 0 0-2-1 0-6-12-3-1 0-1-2-1-3-3 1-8-1-1 0-4-1-2-1-4 2-3 0-4 1-5 6-9-1-4 2-5-1-2 1-3-1-3 0-2"/><path class="rom__fleuve" d="M881 499l3 2 1-1-1 0 1-1 4 1 0-2 1 2 1-2 2 1 2-2 3 1 3 5 1-1 1 1 1-2 1 1-1 2 1 1 0 2 1 2 1-1 1 2-1 2 4 0 0 2-1 1 4 4 2 1 1-1 3 2 1 0 3 1 2 0 2 1 2 4 1-1 0 2 2 0 2 2 0 2 2 3-1 6 2 6 0 4 2 4 1 6 4 4 2-1 1 2 3 0 2 2M953 568l4 1M957 569l0-1 1 1 1 2 8 1 8 6 4-2 9 0 2-1 1 1M844 402l0-1-1-4M838 404l-2 3 1 2 5 2 2 0 3 2 2 0M847 423l0 1-1 1 1 0 0 1-1 0 0 1-2 0 1 1-4 1-2 2-3 1M889 372l-3 5-7 1-7-1-5 1 0 1 2 3-1 3-2 1-11-3-2 1-8 1-8 4 4 5 2 1 0 2M844 402l-6 2M849 413l1 1-1 2 2 0 1 1-1 2-2 1-2 3M836 432l-2 1-4 0-2 3 0 5 2 0 1 5"/><path class="rom__fleuve" d="M850 411l6-2 3 3 5 0 1 2 3 2-1 2 2 1 0 5 10 0 6 2 9 0 2 3-1 4 4 0 3 2 0 1 1 0 1 1 1 4M905 441l1 2 1 0 0 3 3 1 2 1-1 1 2 0 1 1-2 0-1 3 3 1 1 2 2 0 3 6 1 5-1 2M920 469l0 1 1 1-2 1 1 6 1 1 0 2 1 0 0 1 3 4-1 2 1 3 2 2 0 4 1 0 1 7 3 3 5 1 3 2-1 4 0 1-2 4 2 5 1 1 2 4 3 1 0 2 1 0 3 2 1-1 0 1 1 2 3 0-1 2 3 1 0 1 2 0 0 1 2 0 3 1M963 542l5-3 2 2 8 2 1 2-1 3 0 2 3 2 1 4 3-1 0 1 1 4 4 7 0 8"/><path class="rom__fleuve" d="M328 231l-6 5-7 0-9 5-3-7M290 239l-5 2 0 5-3 5-5-5-1 2-5-1-3 2 0 3 1 1-2 4 2 10-2 3 1 3-2 2-1 7 2 4 2 1-4 3 0 4M265 294l-3 0-1 2 1 0-2 2 1 2M265 294l0 1 1 2"/><path class="rom__fleuve" d="M316 269l-3 2-1 3-5-2M316 269l1-3-1-2 4-3 7 0 5 1 1 3 9-3 6 2 0-1 2 0 1 1 1-1 1 1 1-2 2 1 1 2 6 1 2 1 2-1 0-2 5 0 6 0 2 3 3 1 3-2 5 0 1-1 3 1 4 0"/><path class="rom__fleuve" d="M391 293l0 4 3 2 0 3 4 4-2 7 1 1-4 3 2 4 2 2 1 2 2 1 1 2-2 3-1 5-4 2"/></g>
+<defs><linearGradient id="rome-territoire-fg"><stop offset="0" style="stop-color:var(--rom-mer)"/><stop offset="1" style="stop-color:var(--rom-mer);stop-opacity:0"/></linearGradient><linearGradient id="rome-territoire-fd"><stop offset="0" style="stop-color:var(--rom-mer);stop-opacity:0"/><stop offset="1" style="stop-color:var(--rom-mer)"/></linearGradient></defs><g aria-hidden="true" pointer-events="none"><rect x="-19" y="-23" width="92" height="787" fill="url(#rome-territoire-fg)"/><rect x="927" y="-23" width="92" height="787" fill="url(#rome-territoire-fd)"/></g>
 <g class="rom__etiquettes"></g>
 <g class="rom__rome"><circle class="rom__rome-onde" cx="398.2" cy="334.0" r="5"/><circle class="rom__rome-point" cx="398.2" cy="334.0" r="4"/></g>
 </svg>
@@ -764,7 +765,7 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
     }
     /* Les noms de provinces peuvent glisser un peu autour de leur point s'il manque de place. */
     var DECALAGES = [[0, 0], [0, -.4], [0, .4], [-.22, 0], [.22, 0], [-.18, -.35], [.18, -.35], [-.18, .35], [.18, .35]];
-    function poser(x, y, contenu, classe, ancre, taille, force, chasse, glisser) {
+    function poser(x, y, contenu, classe, ancre, taille, force, chasse, glisser) { taille = Math.max(taille, 12);
       var lignes = typo(contenu).split("\n");
       var r = boite(x, y, lignes, taille, ancre, chasse);
       if (!force && !libre(r)) {
@@ -1097,7 +1098,7 @@ enfants et les esclaves, puis vérifie ce que tu retiens avec le quiz.</p>
 .cls .cls__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cls .cls__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
-.cls__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.cls__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .cls__onglets { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .cls__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-bottom: none; border-radius: var(--rayon) var(--rayon) 0 0; padding: .5rem .95rem; cursor: pointer; transition: background .15s, color .15s; }
 .cls__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -1108,7 +1109,7 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__sous { margin: 1.2rem 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .cls__cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .8rem; margin-bottom: 1rem; }
 .cls__carte { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .85rem 1.05rem; }
-.cls__etiquette { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
+.cls__etiquette { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
 .cls__carte p { margin: 0; font-size: .95rem; line-height: 1.55; }
 .cls__reveler { width: 100%; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: var(--matiere-fonce); background: var(--matiere-voile); border: 1px dashed var(--matiere); border-radius: var(--rayon); padding: .8rem 1.05rem; cursor: pointer; transition: background .15s; }
 .cls__reveler:hover { background: var(--surface-2); }
@@ -1124,7 +1125,7 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls__etape:last-child { padding-bottom: 0; }
 .cls__etape::before { content: ""; position: absolute; left: -.42rem; top: .25rem; width: .72rem; height: .72rem; border-radius: 50%; background: var(--matiere); border: 2px solid var(--surface); }
 .cls__moment { display: block; font-family: var(--titre); font-weight: 700; font-size: .95rem; }
-.cls__age { display: inline-block; font-family: var(--donnee); font-size: .7rem; color: var(--signal); margin-bottom: .2rem; }
+.cls__age { display: inline-block; font-family: var(--donnee); font-size: .82rem; font-weight: 600; color: var(--matiere-fonce); margin-bottom: .2rem; }
 .cls__etape p { margin: 0; font-size: .93rem; line-height: 1.55; }
 .cls .cls__puces { display: flex; flex-wrap: wrap; gap: .5rem; margin: .3rem 0 1rem; padding: 0; list-style: none; }
 .cls li { list-style: none; }
@@ -1132,12 +1133,12 @@ html[data-sombre="on"] .cls .cls__titre { color: var(--encre); }
 .cls li::before { content: none; }
 .cls .cls__puces > li { position: static; margin: 0; }
 .cls .cls__puces > li::before { content: none; display: none; }
-.cls__puce { font-family: var(--donnee); font-size: .74rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 100px; padding: .3rem .8rem; }
+.cls__puce { font-family: var(--donnee); font-size: .75rem; background: var(--matiere-voile); color: var(--matiere-fonce); border-radius: 100px; padding: .3rem .8rem; }
 .cls__voies { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; }
 .cls__voie { background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .95rem 1.05rem; text-align: left; }
 .cls__romain { display: block; font-family: var(--donnee); font-size: 1rem; color: var(--signal); margin-bottom: .25rem; }
 .cls__question { margin: 0 0 1rem; font-family: var(--titre); font-weight: 700; font-size: 1.08rem; line-height: 1.45; }
-.cls__compteur { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); display: block; margin-bottom: .5rem; }
+.cls__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); display: block; margin-bottom: .5rem; }
 .cls__options { display: grid; gap: .55rem; margin-bottom: 1rem; }
 .cls__option { text-align: left; font-size: .98rem; line-height: 1.45; color: var(--encre); background: var(--surface-2); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .7rem 1rem; cursor: pointer; transition: border-color .15s, background .15s; }
 .cls__option:hover:not(:disabled) { border-color: var(--matiere); }
@@ -1160,6 +1161,7 @@ html[data-sombre="on"] .cls__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 @media (max-width: 40rem) { .cls__panneau { padding: 1.1rem 1rem 1rem; } .cls__onglets { padding: .7rem .8rem 0; } }
 @media print { .cls__panneau { display: block; page-break-inside: avoid; } .cls__cache { display: block; } .cls__reveler, .cls__onglets, .cls__nav { display: none; } }
+html[data-sombre="on"] .cls__age { color: var(--encre); }
 </style>
 <header class="cls__entete">
 <p class="cls__titre" role="heading" aria-level="3">Les classes sociales romaines</p>
@@ -1177,7 +1179,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <button class="cls__onglet" role="tab" aria-selected="false" data-cls-onglet="quiz">Quiz</button>
 </div>
 <div class="cls__panneau est-visible" data-cls-panneau="citoyennete" role="tabpanel">
-<p class="cls__intro">Les <strong>patriciens</strong> et les <strong>plébéiens</strong> sont les seuls à avoir le statut de <strong>citoyen romain</strong>. La citoyenneté romaine procure des avantages importants durant la période de l'Empire.</p>
+<p class="cls__intro">Les <strong>patriciens</strong> et les <strong>plébéiens</strong> ont le statut de <strong>citoyen romain</strong>. Certains affranchis l'obtiennent aussi, avec moins de droits. La citoyenneté romaine procure des avantages importants durant la période de l'Empire.</p>
 <div class="cls__cartes">
 <div class="cls__carte">
 <span class="cls__etiquette">Privilèges</span>
@@ -1222,7 +1224,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <p class="cls__retenir">Mêmes <strong>droits</strong> de citoyenneté, mais pas le même <strong>pouvoir</strong> ni la même <strong>richesse</strong>.</p>
 </div>
 <div class="cls__panneau" data-cls-panneau="libres" role="tabpanel">
-<p class="cls__intro">Les gens libres sont <strong>tous les habitants qui ne sont pas des esclaves</strong>. Il est donc possible d'être une personne libre sans être un citoyen. Seuls les patriciens et les plébéiens sont à la fois citoyens et libres.</p>
+<p class="cls__intro">Les gens libres sont <strong>tous les habitants qui ne sont pas des esclaves</strong>. Il est donc possible d'être une personne libre sans être un citoyen. C'est le cas des pérégrins et de certains affranchis.</p>
 <h4 class="cls__sous">Les pérégrins, des étrangers libres</h4>
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Qui sont-ils?</span><p>Les pérégrins habitent une <strong>province conquise</strong> par l'armée romaine. Certains sont venus s'installer à Rome pour profiter des avantages de la capitale.</p></div>
@@ -1233,10 +1235,10 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Qui sont-ils?</span><p>Les affranchis sont d'<strong>anciens esclaves</strong> à qui leur maître a rendu la liberté.</p></div>
 <div class="cls__carte"><span class="cls__etiquette">Relation avec le maître</span><p>Ils deviennent un <strong>« client »</strong> de leur ancien maître, à qui ils doivent encore le <strong>respect et certains services</strong>.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">Droits et limites</span><p>Ils ont des droits <strong>similaires à ceux de leur ancien maître</strong>, mais <strong>ne peuvent pas être élus</strong>.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">Leurs enfants</span><p>L'enfant de l'affranchi obtient la <strong>liberté complète</strong> et peut devenir citoyen.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">Droits et limites</span><p>L'esclave libéré officiellement par un citoyen romain <strong>devient citoyen</strong>. Il peut voter, mais il <strong>ne peut pas être élu</strong>. S'il est libéré sans cérémonie officielle, il est libre sans être citoyen.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">Leurs enfants</span><p>L'enfant de l'affranchi naît libre. Si son parent est citoyen, il l'est aussi, <strong>avec tous les droits</strong>.</p></div>
 </div>
-<p class="cls__retenir"><strong>Pérégrins et affranchis sont libres mais pas citoyens.</strong> Seuls les enfants des affranchis peuvent accéder à la citoyenneté romaine complète.</p>
+<p class="cls__retenir"><strong>Les pérégrins sont libres, mais pas citoyens.</strong> Les affranchis peuvent le devenir, avec des droits réduits. En <strong>212</strong>, l'édit de l'empereur Caracalla donne la citoyenneté à presque tous les habitants libres de l'empire.</p>
 </div>
 <div class="cls__panneau" data-cls-panneau="femmes" role="tabpanel">
 <p class="cls__intro">Les femmes appartiennent à la <strong>classe sociale de leur mari</strong>. Elles ont certaines libertés, mais <strong>n'ont pas les mêmes droits que les hommes</strong>. Elles sont considérées comme des <strong>mineures</strong> tout au long de leur vie.</p>
@@ -1310,7 +1312,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <div class="cls__cartes">
 <div class="cls__carte"><span class="cls__etiquette">Sans droits</span><p>Les esclaves n'ont <strong>absolument aucun droit</strong> en tant que personnes. Ils ne peuvent pas participer à la vie politique, posséder des biens ou se marier légalement.</p></div>
 <div class="cls__carte"><span class="cls__etiquette">Propriété du maître</span><p>Les esclaves sont une <strong>propriété</strong> de leur maître. Ils peuvent être vendus, loués ou donnés comme n'importe quel autre bien matériel.</p></div>
-<div class="cls__carte"><span class="cls__etiquette">L'affranchissement, seul espoir de liberté</span><p><strong>Certains esclaves auront la chance d'être affranchis par leur maître.</strong> C'est le <strong>seul moyen</strong> pour un esclave de retrouver la liberté. Une fois affranchi, l'ancien esclave devient un homme libre et peut même, à travers ses enfants, accéder à la citoyenneté romaine.</p></div>
+<div class="cls__carte"><span class="cls__etiquette">L'affranchissement, seul espoir de liberté</span><p><strong>Certains esclaves auront la chance d'être affranchis par leur maître.</strong> C'est le <strong>seul moyen</strong> pour un esclave de retrouver la liberté. Une fois affranchi, l'ancien esclave devient un homme libre. Si son maître est citoyen et le libère officiellement, il devient citoyen à son tour, sans pouvoir être élu.</p></div>
 </div>
 <h4 class="cls__sous">Exemple historique : Lucius Caecilius Iucundus</h4>
 <p class="cls__intro">Lucius Caecilius Iucundus (vers 9 de notre ère, Pompéi) était un <strong>riche banquier</strong> (<em>argentarius</em>) et <strong>commissaire-priseur</strong> (<em>coactor</em>) romain de la ville de Pompéi. Son nom même, « Iucundus », suggère qu'il pourrait avoir des origines serviles. Il est célèbre pour avoir laissé derrière lui des <strong>archives documentaires exceptionnelles</strong> qui offrent un <strong>aperçu unique de la vie économique romaine</strong> du 1er siècle. Ces tablettes de cire et dossiers commerciaux, préservés par l'éruption du Vésuve en 79, nous permettent de comprendre le fonctionnement des banques, du commerce et des transactions financières romaines. Son histoire illustre parfaitement que certains esclaves ou fils d'esclaves pouvaient, après leur affranchissement, atteindre des positions de pouvoir et de richesse considérables dans la société romaine.</p>
@@ -1321,7 +1323,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <h4 class="cls__sous">Les trois voies vers la citoyenneté</h4>
 <div class="cls__voies">
 <div class="cls__voie"><span class="cls__romain">I</span><span class="cls__moment">Le service militaire</span><p class="cls__intro">Servir durant <strong>25 années</strong> dans l'armée romaine.</p></div>
-<div class="cls__voie"><span class="cls__romain">II</span><span class="cls__moment">L'achat</span><p class="cls__intro">Les gens <strong>fortunés</strong> peuvent acheter leur citoyenneté.</p></div>
+<div class="cls__voie"><span class="cls__romain">II</span><span class="cls__moment">L'achat</span><p class="cls__intro">Des étrangers <strong>fortunés</strong> l'obtiennent en payant des proches de l'empereur, même si ce n'est pas permis officiellement.</p></div>
 <div class="cls__voie"><span class="cls__romain">III</span><span class="cls__moment">La décision impériale</span><p class="cls__intro">L'empereur a le pouvoir d'accorder la citoyenneté romaine à <strong>qui il veut</strong>, à une seule personne comme à un peuple entier s'il le souhaite.</p></div>
 </div>
 </div>
@@ -1362,7 +1364,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
     });
   });
   var QUIZ = [
-    { q: "Quels sont les deux groupes qui possèdent le statut de citoyen romain?", o: ["Les esclaves et les patriciens", "Les patriciens et les plébéiens", "Les nobles et les soldats", "Les marchands et les patriciens"], b: 1 },
+    { q: "Quels sont les deux grands groupes de citoyens romains dès la naissance?", o: ["Les esclaves et les patriciens", "Les patriciens et les plébéiens", "Les nobles et les soldats", "Les marchands et les patriciens"], b: 1 },
     { q: "Quel est un privilège de la citoyenneté romaine?", o: ["Ne pas payer d'impôts", "Commander l'armée", "Posséder des terres", "Éviter le service militaire"], b: 2 },
     { q: "Comment le statut de patricien se transmet-il principalement?", o: ["Par un vote du peuple", "Par la richesse accumulée", "Par la naissance", "Par décision de l'empereur"], b: 2 },
     { q: "Quels métiers exercent les plébéiens?", o: ["Sénateurs et généraux", "Artisans, commerçants et paysans", "Prêtres et philosophes", "Gouverneurs et ambassadeurs"], b: 1 },
@@ -1375,7 +1377,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
     { q: "Qu'enseigne le magister ludi?", o: ["Les bases : lecture, écriture, calcul", "La rhétorique et l'art oratoire", "Le grec et les lettres classiques", "Seulement la philosophie"], b: 0 },
     { q: "Jusqu'à quel âge les filles romaines reçoivent-elles généralement l'instruction formelle?", o: ["7 ans", "11 ans", "16 ans", "20 ans"], b: 1 },
     { q: "Combien d'années de service militaire permettent d'obtenir la citoyenneté?", o: ["10 ans", "15 ans", "20 ans", "25 ans"], b: 3 },
-    { q: "Que se passe-t-il pour l'enfant d'un affranchi?", o: ["Il devient automatiquement esclave", "Il obtient la liberté complète et peut devenir citoyen", "Il doit servir son grand-père", "Il devient pérégrin"], b: 1 },
+    { q: "Que se passe-t-il pour l'enfant d'un affranchi?", o: ["Il devient automatiquement esclave", "Il naît libre et peut avoir tous les droits d'un citoyen", "Il doit servir son grand-père", "Il devient pérégrin"], b: 1 },
     { q: "Quel est le statut des esclaves dans l'Empire romain?", o: ["Ils ont les mêmes droits que les affranchis", "Ils sont citoyens mais sans droits politiques", "Ils n'ont absolument aucun droit", "Ils ont les mêmes droits que les pérégrins"], b: 2 },
     { q: "D'où viennent principalement les esclaves romains?", o: ["De criminels condamnés", "De soldats capturés lors de défaites militaires", "De paysans qui vendent leur liberté", "De naissance uniquement"], b: 1 },
     { q: "Quel est le seul moyen pour un esclave de retrouver la liberté?", o: ["S'enfuir et se cacher", "Devenir guerrier et gagner sa liberté", "Être affranchi par son maître", "Attendre la mort de son maître"], b: 2 },
@@ -1444,7 +1446,7 @@ html[data-sombre="on"] .cls__onglet.est-actif { color: var(--encre); }
 <p class="encadre__titre">Questions</p>
 <ol>
 <li>Nomme les grands groupes de la société romaine, du plus puissant au plus démuni.</li>
-<li>Quels sont les deux groupes qui possèdent le statut de citoyen romain?</li>
+<li>Quels sont les deux grands groupes de citoyens romains dès la naissance?</li>
 <li>Quelle est la différence entre un pérégrin et un affranchi?</li>
 <li>Nomme les trois voies qui permettent d'obtenir la citoyenneté romaine.</li>
 </ol>
@@ -1764,14 +1766,14 @@ romanisation.</p>
 .vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
 .vro .vro__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .vro .vro__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .vro__scene { position: relative; width: 100%; height: 60vh; height: clamp(17rem, 62.5cqw, 82vh); background: #E3DBCB; overflow: hidden; border-bottom: 1px solid var(--trait); }
 .vro__scene:fullscreen { width: 100%; height: 100%; border: 0; }
 .vro__toile { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .vro__toile:active { cursor: grabbing; }
 .vro__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .vro__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .vro .vro__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .vro .vro__repere:hover { background: #fff; text-decoration: underline; }
 .vro .vro__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -1784,7 +1786,7 @@ romanisation.</p>
 .vro__outil--droite { margin-left: auto; }
 .vro__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .vro:not(.est-plein-ecran) .vro__outil[data-action="texte"] { display: none; }
-.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
 .vro .vro__bulle.est-visible { opacity: 1; }
 .vro .vro__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .vro.est-construite .vro__chargement { opacity: 0; visibility: hidden; }
@@ -1792,8 +1794,8 @@ romanisation.</p>
 .vro__legende[hidden] { display: none; }
 .vro__legende span { display: flex; align-items: center; gap: .45rem; }
 .vro__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
-.vro__legende small { font-size: .7rem; color: #4A4F55; max-width: 22rem; }
-.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.vro__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
+.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
 .vro.a-bouge .vro__aide { opacity: 0; }
 .vro__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .vro__secours[hidden] { display: none; }
@@ -1816,13 +1818,13 @@ romanisation.</p>
 .vro.en-visite .vro__etapes { display: flex; }
 .vro.en-visite .vro__lancer, .vro.en-visite .vro__invite { display: none; }
 .vro .vro__etape { margin: 0; flex: 1 1 18rem; font-size: .93rem; line-height: 1.45; }
-.vro .vro__num { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vro .vro__num { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro .vro__titre-etape { font-family: var(--titre); font-weight: 700; color: var(--matiere-fonce); margin-right: .35rem; }
 .vro__nav { display: flex; gap: .4rem; flex-wrap: wrap; }
 .vro__cote { container-type: inline-size; }
 .vro__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .vro__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
-.vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
 .vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .vro__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -1833,14 +1835,14 @@ romanisation.</p>
 .vro__panneau + .vro__panneau { margin-top: 1.2rem; }
 .vro.est-pret .vro__panneau + .vro__panneau { margin-top: 0; }
 .vro__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .vro .vro__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .vro .vro__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .vro .vro__detail + .vro__detail { margin-top: .6rem; }
 .vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
 .vro .vro__auj + .vro__auj { margin-top: .6rem; }
 .vro .vro__auj strong { color: var(--matiere-fonce); }
-.vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 .vro__etape-donnees { display: none; }
 .vro.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
 .vro.est-plein-ecran > .vro__entete { grid-column: 1 / -1; position: static; }
@@ -1879,10 +1881,10 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
   .vro__choix, .vro__visite { padding: .8rem; }
   .vro__groupe { grid-template-columns: 1fr; }
   .vro .vro__groupe-nom { min-height: 0; margin-top: .2rem; }
-  .vro__outil { font-size: .72rem; padding: .26rem .62rem; }
+  .vro__outil { font-size: .75rem; padding: .26rem .62rem; }
   .vro__outil--rond { width: 1.85rem; padding: .26rem 0; }
   .vro__aide { display: none; }
-  .vro .vro__repere { font-size: .68rem; padding: .18rem .5rem; }
+  .vro .vro__repere { font-size: .75rem; padding: .18rem .5rem; }
 }
 @media print {
   .vro__scene, .vro__visite, .vro__choix, .vro .vro__consigne { display: none; }
@@ -1944,7 +1946,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 <p class="vro__etape-donnees" data-partie="maisons" data-titre="Retour à la maison." data-vue="-180,150,330,30,38,3">Le soir, chacun rentre chez soi. Fin de la visite&nbsp;: à toi d&#x27;explorer!</p>
 <div class="vro__choix">
 <div class="vro__groupe">
-<p class="vro__groupe-nom">Le cœur de la ville</p>
+<p class="vro__groupe-nom">Le coeur de la ville</p>
 <div class="vro__boutons">
 <button type="button" class="vro__bouton" data-partie="forum" aria-pressed="false" aria-controls="vro-forum">Forum</button>
 <button type="button" class="vro__bouton" data-partie="cardo" aria-pressed="false" aria-controls="vro-cardo" data-court="Cardo">Cardo, la rue principale</button>
@@ -1992,7 +1994,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="forum" id="vro-forum">
 <div class="vro__fiche">
-<span class="vro__lieu">Forum · Cœur de la ville</span>
+<span class="vro__lieu">Forum · Coeur de la ville</span>
 <span class="vro__role">Le forum, centre de la vie publique</span>
 <p class="vro__detail">Le forum est une grande place rectangulaire de 90&nbsp;m sur 180&nbsp;m, bordée de galeries couvertes&nbsp;: les portiques. On y fait des affaires, on y discute, on y apprend les nouvelles. Des boutiques s&#x27;ouvrent sur son mur extérieur.</p>
 <p class="vro__detail">À l&#x27;ouest se dresse un temple du culte impérial&nbsp;: on y honore l&#x27;empereur comme un dieu. À l&#x27;est, une grande basilique sert de tribunal et de lieu de réunion pour les magistrats qui dirigent la ville.</p>
@@ -2881,7 +2883,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
         rangee(a0, a1, bv1, pN, false, dens);
         rangeeV(bv0 + 16, bv1 - 16, a0, pW, true, dens * 0.85);
         rangeeV(bv0 + 16, bv1 - 16, a1, pE, false, dens * 0.85);
-        // Jardins et vergers au cœur de l'îlot.
+        // Jardins et vergers au coeur de l'îlot.
         for (var n = 0; n < 7; n++) {
           if (r() > 0.5) { continue; }
           var ju = u0 + 26 + r() * (ILOT - 52), jv = v0 + 26 + r() * (ILOT - 52), pj = G(ju, jv);
@@ -4202,7 +4204,7 @@ ville. Choisis une partie pour découvrir son rôle.</p>
 html[data-sombre="on"] .aqu { --aqu-repere: #8FB4DC; --aqu-repere-texte: #10171F; --aqu-choix: #E5AC44; --aqu-choix-voile: rgba(229, 172, 68, .24); --aqu-eau: #7DBBEA; --aqu-eau-voile: rgba(125, 187, 234, .16); --aqu-siphon: #B9A2EC; }
 .aqu .aqu__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .aqu .aqu__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.aqu .aqu__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .65); }
+.aqu .aqu__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .65); }
 html[data-sombre="on"] .aqu .aqu__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .aqu .aqu__titre { color: var(--encre); }
 html[data-sombre="on"] .aqu .aqu__consigne { color: var(--encre-pale); }
@@ -4245,14 +4247,14 @@ html[data-sombre="on"] .aqu__jauge-texte { fill: #FFE4CC; stroke: rgba(16, 20, 2
 .aqu:not(.est-plein-ecran) .aqu__outil[data-action="texte"] { display: none; }
 .aqu .aqu__bandeau { position: absolute; left: .65rem; top: 3.05rem; z-index: 2; margin: 0; padding: .3rem .85rem; border-radius: 100px; background: var(--aqu-choix); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .82rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); max-width: calc(100% - 1.3rem); pointer-events: none; }
 .aqu .aqu__bandeau[hidden] { display: none; }
-.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.aqu .aqu__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20, 24, 28, .86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
 .aqu .aqu__bulle.est-visible { opacity: 1; }
 .aqu .aqu__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E1DDD2; pointer-events: none; transition: opacity .4s; }
 html[data-sombre="on"] .aqu .aqu__chargement { color: #D9D6E2; background: #3A3944; }
 .aqu.est-construite .aqu__chargement { opacity: 0; visibility: hidden; }
-.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.aqu .aqu__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255, 255, 255, .88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
 .aqu.a-bouge .aqu__aide { opacity: 0; }
-.aqu .aqu__credit { position: absolute; left: .65rem; bottom: .55rem; margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .03em; color: rgba(31, 35, 40, .75); text-shadow: 0 0 3px rgba(255, 255, 255, .9); pointer-events: none; }
+.aqu .aqu__credit { position: absolute; left: .65rem; bottom: .55rem; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; color: rgba(31, 35, 40, .75); text-shadow: 0 0 3px rgba(255, 255, 255, .9); pointer-events: none; }
 html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-shadow: 0 0 3px rgba(0, 0, 0, .9); }
 .aqu__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .aqu__secours[hidden] { display: none; }
@@ -4266,13 +4268,13 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu__cote { container-type: inline-size; }
 .aqu__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .aqu__groupe { display: grid; grid-template-columns: 9.5rem 1fr; align-items: start; gap: .4rem .75rem; }
-.aqu .aqu__groupe-nom { margin: 0; padding-top: .55rem; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.aqu .aqu__groupe-nom { margin: 0; padding-top: .55rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .aqu__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
 .aqu__bouton { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .aqu__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .aqu__bouton[data-lieu] { padding-left: .3rem; }
-.aqu__num { width: 1.45rem; height: 1.45rem; flex: none; border-radius: 50%; display: inline-grid; place-items: center; background: var(--aqu-repere); color: var(--aqu-repere-texte); font-family: var(--titre); font-weight: 800; font-size: .74rem; line-height: 1; }
+.aqu__num { width: 1.45rem; height: 1.45rem; flex: none; border-radius: 50%; display: inline-grid; place-items: center; background: var(--aqu-repere); color: var(--aqu-repere-texte); font-family: var(--titre); font-weight: 800; font-size: .75rem; line-height: 1; }
 .aqu__bouton[aria-pressed="true"] .aqu__num { background: var(--aqu-choix); color: #1A2530; }
 .aqu__bouton--visite { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .aqu__bouton--visite:hover { color: #fff; background: var(--matiere); }
@@ -4281,7 +4283,7 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu.est-pret .aqu__panneau.est-visible { display: block; }
 .aqu__panneau + .aqu__panneau { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--trait); }
 .aqu.est-pret .aqu__panneau + .aqu__panneau { margin-top: 0; padding-top: 0; border-top: 0; }
-.aqu .aqu__surtitre { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.aqu .aqu__surtitre { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .aqu .aqu__role { display: flex; align-items: center; gap: .6rem; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin: 0 0 .5rem; }
 .aqu .aqu__role .aqu__num { width: 1.9rem; height: 1.9rem; font-size: .95rem; }
 .aqu .aqu__accroche { margin: 0 0 .8rem; font-family: var(--titre); font-weight: 600; font-size: .92rem; color: var(--encre-doux); }
@@ -4292,7 +4294,7 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu__puce { display: inline-flex; align-items: center; gap: .35rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .22rem .7rem; cursor: pointer; }
 .aqu__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .aqu__puce[data-lieu] { padding-left: .25rem; }
-.aqu__puce .aqu__num { width: 1.2rem; height: 1.2rem; font-size: .66rem; }
+.aqu__puce .aqu__num { width: 1.2rem; height: 1.2rem; font-size: .75rem; }
 .aqu .aqu__savais { margin: 1rem 0 0; padding: .8rem 1.1rem; border-left: 3px solid var(--aqu-choix); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .93rem; line-height: 1.55; }
 .aqu .aqu__savais strong { color: var(--encre); }
 .aqu .aqu__consignes { margin: .4rem 0 1rem; padding: 0; list-style: none; font-size: .95rem; line-height: 1.55; }
@@ -4313,7 +4315,7 @@ html[data-sombre="on"] .aqu .aqu__credit { color: rgba(240, 238, 230, .8); text-
 .aqu__nav button:disabled { opacity: .4; cursor: default; }
 .aqu__nav button.aqu__suivant, .aqu__nav button.aqu__terminer { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 .aqu__nav button.aqu__suivant:hover, .aqu__nav button.aqu__terminer:hover { background: var(--matiere); }
-.aqu .aqu__source { margin: 1.6rem 0 0; padding: .7rem 0 0; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.aqu .aqu__source { margin: 1.6rem 0 0; padding: .7rem 0 0; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 .aqu__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 html[data-sombre="on"] .aqu__bouton[aria-pressed="true"], html[data-sombre="on"] .aqu__bouton--visite, html[data-sombre="on"] .aqu__appel, html[data-sombre="on"] .aqu__nav button.aqu__suivant, html[data-sombre="on"] .aqu__nav button.aqu__terminer { color: #10171F; }
 html[data-sombre="on"] .aqu .aqu__role { color: var(--encre); }
@@ -4357,10 +4359,10 @@ html[data-sombre="on"] .aqu .aqu__role { color: var(--encre); }
   .aqu__choix { padding: .8rem; }
   .aqu__groupe { grid-template-columns: 1fr; }
   .aqu .aqu__groupe-nom { padding-top: .2rem; }
-  .aqu__outil { font-size: .72rem; padding: .26rem .62rem; }
+  .aqu__outil { font-size: .75rem; padding: .26rem .62rem; }
   .aqu__outil--rond { width: 1.85rem; padding: .26rem 0; }
   .aqu .aqu__aide { display: none; }
-  .aqu .aqu__repere { font-size: .7rem; }
+  .aqu .aqu__repere { font-size: .75rem; }
   .aqu .aqu__repere .aqu__num { width: 1.35rem; height: 1.35rem; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -7592,7 +7594,7 @@ toutes les décisions passent par toi.</p>
   </div>
 </footer>
 
-<script src="/page.js?v=7851985e" defer></script>
+<script src="/page.js?v=56558a5f" defer></script>
 
 </body>
 </html>

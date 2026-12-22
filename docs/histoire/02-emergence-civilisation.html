@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=7851985e">
-<link rel="stylesheet" href="/habillage.css?v=7851985e">
+<link rel="stylesheet" href="/style.css?v=56558a5f">
+<link rel="stylesheet" href="/habillage.css?v=56558a5f">
 </head>
 <body data-accueil="a" class="page--fiche">
 
@@ -569,19 +569,19 @@ enviée dans la hiérarchie sociale.</p>
 <p>Six documents montrent à quoi l'écriture a servi une fois inventée. Pour chacun,
 observe d'abord la fiche et formule ta propre réponse, puis vérifie-la en
 révélant la fonction.</p>
-<section class="fnc" id="fonctions-ecriture" aria-roledescription="carrousel" aria-label="Les fonctions de l'écriture dans la société mésopotamienne">
+<section class="fnc" id="fonctions-ecriture" aria-roledescription="carrousel" aria-label="Les fonctions de l'écriture en Mésopotamie et chez ses voisins">
 <style>
 .fnc { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .fnc .fnc__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .fnc .fnc__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
-.fnc__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.fnc__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .fnc__piste { position: relative; }
 .fnc__fiche { display: none; padding: 1.4rem 1.6rem 1.2rem; }
 .fnc__fiche.est-visible { display: block; }
 .fnc__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 3px solid var(--matiere); padding-bottom: .7rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .fnc__objet { margin: 0; font-family: var(--titre); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
-.fnc__wiki { font-family: var(--titre); font-weight: 600; font-size: .74rem; text-decoration: none; color: var(--matiere-fonce); background: var(--matiere-voile); padding: .28rem .75rem; border-radius: 100px; white-space: nowrap; }
+.fnc__wiki { font-family: var(--titre); font-weight: 600; font-size: .75rem; text-decoration: none; color: var(--matiere-fonce); background: var(--matiere-voile); padding: .28rem .75rem; border-radius: 100px; white-space: nowrap; }
 .fnc__wiki:hover { background: var(--matiere); color: #fff; }
 .fnc__contenu { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 1.3rem; align-items: start; }
 .fnc__figure { margin: 0; grid-column: 2; grid-row: 1 / span 4; }
@@ -590,7 +590,7 @@ html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
 .fnc__figure.est-absente { display: none; }
 @media (max-width: 52rem) { .fnc__contenu { grid-template-columns: 1fr; } .fnc__figure { grid-column: 1; grid-row: auto; max-width: 17rem; } }
 .fnc__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: .8rem 1.4rem; margin-bottom: 1.1rem; }
-.fnc__grille dt { font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
+.fnc__grille dt { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
 .fnc__grille dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .92rem; line-height: 1.35; }
 .fnc__description { margin: 0 0 1.1rem; padding: .8rem 1.1rem; background: var(--surface-2); border-left: 3px solid var(--matiere); font-style: italic; font-size: .98rem; line-height: 1.6; border-radius: 0 var(--rayon) var(--rayon) 0; }
 .fnc__reveler { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--titre); font-weight: 600; font-size: .92rem; color: #fff; background: var(--matiere-fonce); border: 0; border-radius: 100px; padding: .6rem 1.25rem; cursor: pointer; transition: transform .15s, box-shadow .15s; }
@@ -598,21 +598,21 @@ html[data-sombre="on"] .fnc .fnc__titre { color: var(--encre); }
 .fnc__reveler[aria-expanded="true"] { display: none; }
 .fnc__reponse { display: none; margin: 0; padding: 1rem 1.2rem; background: var(--matiere-fonce); color: #fff; border-radius: var(--rayon); font-size: .98rem; line-height: 1.65; }
 .fnc__reponse.est-visible { display: block; }
-.fnc__etiquette { display: inline-block; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; background: var(--signal); color: #1A2530; padding: .18rem .6rem; border-radius: 100px; margin-bottom: .55rem; }
+.fnc__etiquette { display: inline-block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; background: var(--signal); color: #1A2530; padding: .18rem .6rem; border-radius: 100px; margin-bottom: .55rem; }
 .fnc__nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.4rem; border-top: 1px solid var(--trait); background: var(--surface-2); flex-wrap: wrap; }
 .fnc__bouton { font-family: var(--titre); font-weight: 600; font-size: .88rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .5rem 1.15rem; cursor: pointer; transition: background .15s, color .15s; }
 .fnc__bouton:hover { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .fnc__points { display: flex; gap: .55rem; align-items: center; }
 .fnc__point { width: .8rem; height: .8rem; padding: 0; border-radius: 50%; border: 0; background: var(--trait); cursor: pointer; transition: transform .15s, background .15s; }
 .fnc__point.est-actif { background: var(--matiere); transform: scale(1.35); }
-.fnc__compteur { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); min-width: 3.2rem; text-align: right; }
+.fnc__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); min-width: 3.2rem; text-align: right; }
 html[data-sombre="on"] .fnc__reveler, html[data-sombre="on"] .fnc__reponse, html[data-sombre="on"] .fnc__entete { background: var(--matiere-voile); color: var(--encre); }
 html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
 @media (max-width: 40rem) { .fnc__fiche { padding: 1.1rem 1rem 1rem; } .fnc__nav { padding: .75rem 1rem; } }
 @media print { .fnc__fiche { display: block; page-break-inside: avoid; } .fnc__reponse { display: block; background: none; color: inherit; border: 1px solid #999; } .fnc__reveler, .fnc__nav { display: none; } }
 </style>
 <header class="fnc__entete">
-<p class="fnc__titre" role="heading" aria-level="3">Les fonctions de l'écriture dans la société mésopotamienne</p>
+<p class="fnc__titre" role="heading" aria-level="3">Les fonctions de l'écriture en Mésopotamie et chez ses voisins</p>
 <p class="fnc__consigne">Observe chaque document, devine sa fonction, puis vérifie</p>
 </header>
 <div class="fnc__medias" hidden>
@@ -687,7 +687,7 @@ html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
       infos: [["Type", "Stèle de victoire"], ["Datation", "Vers 840 av. J.-C."],
               ["Matériau", "Basalte noir"], ["Dimensions", "Environ 1 mètre de hauteur"],
               ["Lieu de découverte", "Dhiban, Jordanie (1868)"], ["Conservation", "Musée du Louvre, Paris"]],
-      description: "La stèle de Mesha est une source majeure qui corrobore, du point de vue moabite, des événements décrits dans la Bible. Cette inscription mentionne Israël et le roi Omri.",
+      description: "La stèle de Mesha est une source majeure qui vient d'une autre civilisation : le royaume de Moab, dans l'actuelle Jordanie. Elle confirme, du point de vue moabite, des événements décrits dans la Bible. Cette inscription mentionne Israël et le roi Omri.",
       fonction: "politique",
       reponse: "Sur cette stèle de basalte est gravée une inscription de trente-quatre lignes remontant à l'époque du roi Mesha. Elle raconte les victoires de Mesha au cours de sa révolte contre le royaume d'Israël. L'écriture est ici utilisée afin de montrer la puissance du roi et de faire durer sa gloire bien après son règne." },
     { objet: "Le traité de Qadesh",
@@ -695,7 +695,7 @@ html[data-sombre="on"] .fnc__consigne { color: var(--encre-pale); }
       infos: [["Type", "Traité de paix"], ["Datation", "Vers 1259 av. J.-C."],
               ["Matériau", "Pierre (Égypte) et argile (Hittites)"], ["Signataires", "Ramsès II et Hattusili III"],
               ["Lieu de découverte", "Karnak, Abydos et Hattusa"], ["Conservation", "Sur place (Égypte) et Istanbul (Turquie)"]],
-      description: "Le traité de Qadesh est le plus ancien traité de paix international dont les textes nous soient parvenus. Il a été conclu vers 1259 av. J.-C. entre l'Empire égyptien de Ramsès II et l'Empire hittite d'Hattusili III, mettant fin à un long conflit pour le contrôle du Levant.",
+      description: "Le traité de Qadesh est le plus ancien traité de paix international dont les textes nous soient parvenus. Il ne vient pas de la Mésopotamie : il a été conclu vers 1259 av. J.-C. entre l'Empire égyptien de Ramsès II et l'Empire hittite d'Hattusili III, mettant fin à un long conflit pour le contrôle du Levant.",
       fonction: "diplomatique et politique",
       reponse: "Ce traité met fin au conflit qui a suivi la bataille de Qadesh. Il établit une paix éternelle, un pacte de non-agression, une alliance défensive mutuelle et des clauses sur l'extradition des réfugiés politiques. En fixant l'entente par écrit, dans les deux langues, chaque empire peut exiger de l'autre qu'il respecte sa parole." },
     { objet: "L'épopée de Gilgamesh",
@@ -882,14 +882,14 @@ description ou suis la visite guidée.</p>
 .bab { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --bab-sur: #3A8A5C; --bab-lieu: #E39A2B; --bab-imagine: #A6A7B6; }
 .bab .bab__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .bab .bab__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.bab .bab__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.bab .bab__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .bab__scene { position: relative; width: 100%; height: 60vh; height: clamp(17rem, 62.5cqw, 82vh); background: #E3DBCB; overflow: hidden; border-bottom: 1px solid var(--trait); }
 .bab__scene:fullscreen { width: 100%; height: 100%; border: 0; }
 .bab__toile { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .bab__toile:active { cursor: grabbing; }
 .bab__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .bab__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.bab .bab__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.bab .bab__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .bab .bab__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .bab .bab__repere:hover { background: #fff; text-decoration: underline; }
 .bab .bab__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -902,7 +902,7 @@ description ou suis la visite guidée.</p>
 .bab__outil--droite { margin-left: auto; }
 .bab__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .bab:not(.est-plein-ecran) .bab__outil[data-action="texte"] { display: none; }
-.bab .bab__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.bab .bab__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
 .bab .bab__bulle.est-visible { opacity: 1; }
 .bab .bab__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .bab.est-construite .bab__chargement { opacity: 0; visibility: hidden; }
@@ -910,8 +910,8 @@ description ou suis la visite guidée.</p>
 .bab__legende[hidden] { display: none; }
 .bab__legende span { display: flex; align-items: center; gap: .45rem; }
 .bab__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
-.bab__legende small { font-size: .7rem; color: #4A4F55; max-width: 22rem; }
-.bab__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.bab__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
+.bab__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
 .bab.a-bouge .bab__aide { opacity: 0; }
 .bab__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .bab__secours[hidden] { display: none; }
@@ -934,13 +934,13 @@ description ou suis la visite guidée.</p>
 .bab.en-visite .bab__etapes { display: flex; }
 .bab.en-visite .bab__lancer, .bab.en-visite .bab__invite { display: none; }
 .bab .bab__etape { margin: 0; flex: 1 1 18rem; font-size: .93rem; line-height: 1.45; }
-.bab .bab__num { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bab .bab__num { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bab .bab__titre-etape { font-family: var(--titre); font-weight: 700; color: var(--matiere-fonce); margin-right: .35rem; }
 .bab__nav { display: flex; gap: .4rem; flex-wrap: wrap; }
 .bab__cote { container-type: inline-size; }
 .bab__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .bab__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
-.bab .bab__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.bab .bab__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .bab__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
 .bab__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .bab__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -951,14 +951,14 @@ description ou suis la visite guidée.</p>
 .bab__panneau + .bab__panneau { margin-top: 1.2rem; }
 .bab.est-pret .bab__panneau + .bab__panneau { margin-top: 0; }
 .bab__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.bab .bab__lieu { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.bab .bab__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .bab .bab__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .bab .bab__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .bab .bab__detail + .bab__detail { margin-top: .6rem; }
 .bab .bab__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
 .bab .bab__auj + .bab__auj { margin-top: .6rem; }
 .bab .bab__auj strong { color: var(--matiere-fonce); }
-.bab .bab__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.bab .bab__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 .bab__etape-donnees { display: none; }
 .bab.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
 .bab.est-plein-ecran > .bab__entete { grid-column: 1 / -1; position: static; }
@@ -997,10 +997,10 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
   .bab__choix, .bab__visite { padding: .8rem; }
   .bab__groupe { grid-template-columns: 1fr; }
   .bab .bab__groupe-nom { min-height: 0; margin-top: .2rem; }
-  .bab__outil { font-size: .72rem; padding: .26rem .62rem; }
+  .bab__outil { font-size: .75rem; padding: .26rem .62rem; }
   .bab__outil--rond { width: 1.85rem; padding: .26rem 0; }
   .bab__aide { display: none; }
-  .bab .bab__repere { font-size: .68rem; padding: .18rem .5rem; }
+  .bab .bab__repere { font-size: .75rem; padding: .18rem .5rem; }
 }
 @media print {
   .bab__scene, .bab__visite, .bab__choix, .bab .bab__consigne { display: none; }
@@ -1056,7 +1056,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <p class="bab__etape-donnees" data-partie="esagil" data-titre="L&#x27;Esagil." data-vue="70,-300,430,55,30,8">La statue de Marduk retrouve enfin son temple.</p>
 <p class="bab__etape-donnees" data-partie="maisons" data-titre="Les quartiers." data-vue="420,380,360,35,40,3">Pendant ce temps, la vie continue dans les quartiers d&#x27;habitation.</p>
 <p class="bab__etape-donnees" data-partie="pont" data-titre="Le pont sur l&#x27;Euphrate." data-vue="-170,-205,300,195,20,3">Le fleuve et son pont relient les deux moitiés de la ville.</p>
-<p class="bab__etape-donnees" data-partie="rempart-int" data-titre="Le rempart intérieur." data-vue="1240,600,330,75,22,8">Deux murs et un fossé protègent la ville. Fin de la visite : à toi d&#x27;explorer !</p>
+<p class="bab__etape-donnees" data-partie="rempart-int" data-titre="Le rempart intérieur." data-vue="1240,600,330,75,22,8">Deux murs et un fossé protègent la ville. Fin de la visite : à toi d&#x27;explorer!</p>
 <div class="bab__choix">
 <div class="bab__groupe">
 <p class="bab__groupe-nom">Dieux et temples</p>
@@ -1070,7 +1070,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <p class="bab__groupe-nom">Le roi et ses palais</p>
 <div class="bab__boutons">
 <button type="button" class="bab__bouton" data-partie="palais-sud" aria-pressed="false" aria-controls="bab-palais-sud">Palais sud</button>
-<button type="button" class="bab__bouton" data-partie="jardins" aria-pressed="false" aria-controls="bab-jardins" data-court="Jardins suspendus ?">Jardins suspendus ?</button>
+<button type="button" class="bab__bouton" data-partie="jardins" aria-pressed="false" aria-controls="bab-jardins" data-court="Jardins suspendus ?">Jardins suspendus?</button>
 <button type="button" class="bab__bouton" data-partie="palais-nord" aria-pressed="false" aria-controls="bab-palais-nord">Palais nord</button>
 <button type="button" class="bab__bouton" data-partie="palais-ete" aria-pressed="false" aria-controls="bab-palais-ete">Palais d&#x27;été</button>
 </div>
@@ -1150,7 +1150,7 @@ html[data-sombre="on"] .bab .bab__repere.est-choisi::after { background: var(--m
 <div class="bab__panneau" data-partie="jardins" id="bab-jardins">
 <div class="bab__fiche">
 <span class="bab__lieu">Un mystère</span>
-<span class="bab__role">Les jardins suspendus ont-ils existé ?</span>
+<span class="bab__role">Les jardins suspendus ont-ils existé?</span>
 <p class="bab__detail">Des auteurs grecs racontent qu'un roi de Babylone a fait aménager des jardins en terrasses pour sa femme, qui regrettait les montagnes de son pays. Ils en font l'une des sept merveilles du monde.</p>
 <p class="bab__detail">Pourtant, aucun texte babylonien n'en parle. L'historien grec Hérodote, qui décrit Babylone, n'en dit rien non plus. Koldewey croyait les avoir trouvés ici, dans un bâtiment voûté du palais sud. On pense aujourd'hui qu'il s'agissait plutôt d'entrepôts ou de bureaux. Certains spécialistes placent même les jardins à Ninive, la capitale de l'Assyrie.</p>
 </div>
@@ -3051,7 +3051,7 @@ principales cités de ces deux civilisations.</p>
 html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --cme-mer-choisie: #2D5F8E; --cme-terre: #2C3642; --cme-cote: #4E6E8E; --cme-fleuve: #6AAAE4; --cme-fleuve-fort: #B4D9F7; --cme-eau-texte: #A2CDF1; --cme-halo: #2C3642; --cme-meso: #F2917A; --cme-egypte: #E5AC44; --cme-region: #ABA496; }
 .cme .cme__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cme .cme__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.cme .cme__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.cme .cme__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .cme__carte { position: relative; background: var(--cme-mer); border-bottom: 1px solid var(--trait); }
 .cme__vues { position: absolute; top: .65rem; left: .65rem; display: flex; gap: .3rem; flex-wrap: wrap; z-index: 1; max-width: calc(100% - 1.3rem); }
 .cme__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
@@ -3106,7 +3106,7 @@ html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --c
 .cme__icone { width: 1.15rem; height: 1.15rem; flex: none; }
 .cme__vague { fill: none; stroke: var(--cme-fleuve); stroke-width: 2.6; stroke-linecap: round; }
 .cme__groupe-tete { display: flex; align-items: center; gap: .5rem; min-height: 2.15rem; }
-.cme .cme__groupe-nom { font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.cme .cme__groupe-nom { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .cme__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .cme__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cme__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
@@ -3120,12 +3120,12 @@ html[data-sombre="on"] .cme { --cme-mer: #17324A; --cme-mer-survol: #1F4262; --c
 .cme__fiche--meso { border-left-color: var(--cme-meso); }
 .cme__fiche--egypte { border-left-color: var(--cme-egypte); }
 .cme__fiche--eau { border-left-color: var(--cme-fleuve); }
-.cme .cme__lieu { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.cme .cme__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .cme .cme__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .cme .cme__detail { display: block; margin: 0; font-size: .97rem; line-height: 1.6; }
 .cme .cme__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
 .cme .cme__auj strong { color: var(--matiere-fonce); }
-.cme .cme__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.cme .cme__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 html[data-sombre="on"] .cme .cme__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .cme .cme__titre { color: var(--encre); }
 html[data-sombre="on"] .cme .cme__consigne { color: var(--encre-pale); }
@@ -3156,7 +3156,7 @@ html[data-sombre="on"] .cme .cme__role, html[data-sombre="on"] .cme .cme__auj st
   .cme__nom, .cme__renvoi, .cme__etiq--continent, .cme__etiq--region { display: none; }
   .cme__point.est-choisi .cme__nom { display: inline; }
   .cme__vues { position: static; padding: .6rem .6rem 0; }
-  .cme__vue { font-size: .72rem; padding: .25rem .65rem; }
+  .cme__vue { font-size: .75rem; padding: .25rem .65rem; }
 }
 @media print {
   .cme .cme__svg, .cme .cme__panneau { display: block !important; }
@@ -3186,7 +3186,7 @@ html[data-sombre="on"] .cme .cme__role, html[data-sombre="on"] .cme .cme__auj st
 <text class="cme__etiq cme__etiq--mer" data-lieu="rouge" x="448.2" y="629.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(59.5 448.2 629.5)">Mer Rouge</text>
 <text class="cme__etiq cme__etiq--mer" data-lieu="persique" x="783.9" y="533.2" text-anchor="middle" dominant-baseline="middle" transform="rotate(27.1 783.9 533.2)">Golfe Persique</text>
 <text class="cme__etiq cme__etiq--fleuve" data-lieu="nil" x="335.4" y="516" text-anchor="middle" dominant-baseline="middle" transform="rotate(81.5 335.4 516)">Nil</text>
-<text class="cme__etiq cme__etiq--fleuve" data-lieu="euphrate" x="498.1" y="335.4" text-anchor="middle" dominant-baseline="middle" transform="rotate(8.3 498.1 335.4)">Euphrate</text>
+<text class="cme__etiq cme__etiq--fleuve" data-lieu="euphrate" x="486" y="322" text-anchor="middle" dominant-baseline="middle" transform="rotate(8.3 486 322)">Euphrate</text>
 <text class="cme__etiq cme__etiq--fleuve" data-lieu="tigre" x="562.8" y="280.4" text-anchor="middle" dominant-baseline="middle" transform="rotate(32.3 562.8 280.4)">Tigre</text>
 <text class="cme__etiq cme__etiq--continent" x="221.1" y="138.4" text-anchor="middle" dominant-baseline="middle">Europe</text>
 <text class="cme__etiq cme__etiq--continent" x="828.4" y="359.3" text-anchor="middle" dominant-baseline="middle">Asie</text>
@@ -3200,14 +3200,14 @@ html[data-sombre="on"] .cme .cme__role, html[data-sombre="on"] .cme .cme__auj st
 <g class="cme__point cme__point--reduit" data-lieu="umma"><circle class="cme__halo" cx="644.2" cy="425.4" r="9"/><circle class="cme__forme cme__forme--meso" cx="644.2" cy="425.4" r="3.4"/><line class="cme__renvoi" x1="647.7" y1="425.4" x2="696.0" y2="400.0"/><text class="cme__nom cme__nom--reduit" x="700" y="404" text-anchor="start">Umma</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="nippur"><circle class="cme__halo" cx="630.1" cy="415" r="9"/><circle class="cme__forme cme__forme--meso" cx="630.1" cy="415" r="3.4"/><line class="cme__renvoi" x1="633.6" y1="415.0" x2="696.0" y2="384.0"/><text class="cme__nom cme__nom--reduit" x="700" y="388" text-anchor="start">Nippur</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="babylone"><circle class="cme__halo" cx="613.2" cy="405.9" r="9"/><circle class="cme__forme cme__forme--meso" cx="613.2" cy="405.9" r="3.4"/><text class="cme__nom cme__nom--reduit" x="603" y="404" text-anchor="end">Babylone</text></g>
-<g class="cme__point cme__point--reduit" data-lieu="mari"><circle class="cme__halo" cx="540.5" cy="359" r="9"/><circle class="cme__forme cme__forme--meso" cx="540.5" cy="359" r="3.4"/><text class="cme__nom cme__nom--reduit" x="532" y="352" text-anchor="end">Mari</text></g>
+<g class="cme__point cme__point--reduit" data-lieu="mari"><circle class="cme__halo" cx="540.5" cy="359" r="9"/><circle class="cme__forme cme__forme--meso" cx="540.5" cy="359" r="3.4"/><text class="cme__nom cme__nom--reduit" x="530" y="359" text-anchor="end">Mari</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="assur"><circle class="cme__halo" cx="587.2" cy="336.1" r="9"/><circle class="cme__forme cme__forme--meso" cx="587.2" cy="336.1" r="3.4"/><text class="cme__nom cme__nom--reduit" x="597" y="340" text-anchor="start">Assur</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="ninive"><circle class="cme__halo" cx="584.5" cy="314.2" r="9"/><circle class="cme__forme cme__forme--meso" cx="584.5" cy="314.2" r="3.4"/><text class="cme__nom cme__nom--reduit" x="594" y="318" text-anchor="start">Ninive</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="bouto"><circle class="cme__halo" cx="331" cy="431.7" r="9"/><rect class="cme__forme cme__forme--egypte" x="327.8" y="428.5" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="341" y="436" text-anchor="start">Bouto</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="memphis"><circle class="cme__halo" cx="338.8" cy="465.2" r="9"/><rect class="cme__forme cme__forme--egypte" x="335.6" y="462.0" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="349" y="469" text-anchor="start">Memphis</text></g>
-<g class="cme__point cme__point--reduit" data-lieu="abydos"><circle class="cme__halo" cx="345.6" cy="555.3" r="9"/><rect class="cme__forme cme__forme--egypte" x="342.4" y="552.1" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="356" y="559" text-anchor="start">Abydos</text></g>
-<g class="cme__point cme__point--reduit" data-lieu="thebes"><circle class="cme__halo" cx="360.6" cy="568.4" r="9"/><rect class="cme__forme cme__forme--egypte" x="357.4" y="565.2" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="371" y="572.5" text-anchor="start">Thèbes</text></g>
-<g class="cme__point cme__point--reduit" data-lieu="nekhen"><circle class="cme__halo" cx="362.6" cy="583.3" r="9"/><rect class="cme__forme cme__forme--egypte" x="359.4" y="580.1" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="373" y="587.5" text-anchor="start">Hiérakonpolis</text></g>
+<g class="cme__point cme__point--reduit" data-lieu="abydos"><circle class="cme__halo" cx="345.6" cy="555.3" r="9"/><rect class="cme__forme cme__forme--egypte" x="342.4" y="552.1" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="352" y="553" text-anchor="end">Abydos</text></g>
+<g class="cme__point cme__point--reduit" data-lieu="thebes"><circle class="cme__halo" cx="360.6" cy="568.4" r="9"/><rect class="cme__forme cme__forme--egypte" x="357.4" y="565.2" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="373" y="569" text-anchor="start">Thèbes</text></g>
+<g class="cme__point cme__point--reduit" data-lieu="nekhen"><circle class="cme__halo" cx="362.6" cy="583.3" r="9"/><rect class="cme__forme cme__forme--egypte" x="359.4" y="580.1" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="376" y="590" text-anchor="start">Hiérakonpolis</text></g>
 <g class="cme__point cme__point--reduit" data-lieu="elephantine"><circle class="cme__halo" cx="363.3" cy="608.2" r="9"/><rect class="cme__forme cme__forme--egypte" x="360.1" y="605.0" width="6.4" height="6.4"/><text class="cme__nom cme__nom--reduit" x="353" y="612.5" text-anchor="end">Éléphantine</text></g>
 <g class="cme__echelle" aria-hidden="true"><path class="cme__echelle-trait" d="M24 669v5h109v-5"/><text class="cme__echelle-texte" x="141.0" y="675">500 km</text></g>
 </svg>
@@ -3607,7 +3607,7 @@ chariot, innovation technique importante et permise grâce à l'invention de la 
   </div>
 </footer>
 
-<script src="/page.js?v=7851985e" defer></script>
+<script src="/page.js?v=56558a5f" defer></script>
 
 </body>
 </html>
