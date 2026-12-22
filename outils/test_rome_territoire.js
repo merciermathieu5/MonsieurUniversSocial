@@ -1,5 +1,5 @@
 /*
- * Test de la carte de l'évolution du territoire romain (22 étapes, périodes, dirigeants, provinces) dans un DOM simulé.
+ * Test de la carte de l'évolution du territoire romain (23 étapes, périodes, dirigeants, provinces) dans un DOM simulé.
  *     node outils/test_rome_territoire.js
  */
 const fs = require("fs");
@@ -46,7 +46,7 @@ const etape = () => Number(racine.getAttribute("data-etape"));
 const curseur = q(".rom__curseur");
 function glisser(v) { curseur.value = String(v); curseur.dispatchEvent(new window.Event("input", { bubbles: true })); }
 function aller(i) { clic(tous(".rom__grad")[i]); }
-const ANNEES = [-753, -509, -338, -272, -241, -227, -201, -146, -133, -120, -63, -51, -30, 14, 50, 106, 117, 275, 395, 410, 439, 476];
+const ANNEES = [-753, -616, -509, -338, -272, -241, -227, -201, -146, -133, -120, -63, -51, -30, 14, 50, 106, 117, 275, 395, 410, 439, 476];
 const I117 = ANNEES.indexOf(117), I275 = ANNEES.indexOf(275);
 const listeProvinces = () => tous(".rom__provliste-items li").map((li) => li.childNodes[0].textContent.replace(/[ \t\n\r]+/g, " ").trim());
 const aProvince = (nom) => listeProvinces().includes(nom);
@@ -54,8 +54,8 @@ const aProvince = (nom) => listeProvinces().includes(nom);
 console.log("MISE EN PLACE");
 verifier("composant présent", !!racine);
 verifier("initialisé une seule fois", racine.getAttribute("data-pret") === "1" && racine.classList.contains("est-pret"));
-verifier("une graduation par étape (22) après deux passages", tous(".rom__grad").length === 22, tous(".rom__grad").length);
-verifier("première et dernière graduations alignées sur les bords", tous(".rom__grad")[0].classList.contains("est-debut") && tous(".rom__grad")[21].classList.contains("est-fin"));
+verifier("une graduation par étape (23) après deux passages", tous(".rom__grad").length === 23, tous(".rom__grad").length);
+verifier("première et dernière graduations alignées sur les bords", tous(".rom__grad")[0].classList.contains("est-debut") && tous(".rom__grad")[22].classList.contains("est-fin"));
 verifier("étiquettes non doublées", tous(".rom__etiquettes text").filter((t) => t.textContent === "Rome").length === 1);
 const ids = tous("[id]", document).map((el) => el.id);
 verifier("aucun identifiant en double", new Set(ids).size === ids.length);
@@ -72,25 +72,24 @@ verifier("aucune espace insécable brute dans le script", !/ /.test(script));
 
 console.log("DÉPART");
 verifier("étape 1 au départ", etape() === 0);
-verifier("fondation : pas encore de territoire tracé, ni de superficie", d(".rom__couches .rom__zone--rome") === "" && !visible(q(".rom__taille")));
+verifier("fondation : pas encore de territoire tracé, superficie : une seule ville", d(".rom__couches .rom__zone--rome") === "" && q(".rom__taille-nombre").textContent === "une seule ville");
 verifier("Précédente désactivée", q(".rom__precedente").disabled);
 verifier("aria-valuetext", /Vers -753 : La naissance de Rome/.test(curseur.getAttribute("aria-valuetext")), curseur.getAttribute("aria-valuetext"));
 verifier("pas de bouton Provinces à -753", !visible(q(".rom__provinces")));
 
 console.log("ÉTAPES");
 let prec = null;
-for (let i = 0; i < 22; i++) {
+for (let i = 0; i < 23; i++) {
   const an = ANNEES[i];
   verifier(`étape ${i + 1} : année ${an}`, q(".rom__annee").textContent === String(an) && curseur.value === String(an), q(".rom__annee").textContent);
   verifier(`étape ${i + 1} : textes remplis`, q(".rom__intertitre").textContent.length > 5 && q(".rom__change").textContent.length > 40 && q(".rom__pourquoi").textContent.length > 40);
   verifier(`étape ${i + 1} : une seule graduation courante`, tous(".rom__grad.est-courante").length === 1 && tous(".rom__grad")[i].classList.contains("est-courante"));
   const trace = d(".rom__couches .rom__zone--rome") + d(".rom__couches .rom__zone--orient") + d(".rom__couches .rom__royaumes");
-  verifier(`étape ${i + 1} : tracé différent de l'étape précédente`, (i === 0 || trace.length > 10) && trace !== prec);
+  verifier(`étape ${i + 1} : tracé différent de l'étape précédente`, i < 2 || (trace.length > 10 && trace !== prec));
   prec = trace;
-  if (i >= 1 && i <= I117) verifier(`étape ${i + 1} : terres gagnées tracées et légende`, d(".rom__couches .rom__gain").length > 10 && visible(q('[data-cle="gain"]')));
-  if (i >= I275 && i <= 20) verifier(`étape ${i + 1} : terres perdues tracées et légende`, d(".rom__couches .rom__perte").length > 10 && visible(q('[data-cle="perte"]')));
-  verifier(`étape ${i + 1} : voiles de transition alignés sur les gains et les pertes`, d(".rom__voile--gain") === d(".rom__couches .rom__gain") && (i === 21 || d(".rom__voile--perte") === d(".rom__couches .rom__perte")));
-  if (i < 21) clic(q(".rom__suivante"));
+  if (i >= 2 && i <= I117) verifier(`étape ${i + 1} : terres gagnées tracées et légende`, d(".rom__couches .rom__gain").length > 10 && visible(q('[data-cle="gain"]')));
+  if (i >= I275 && i <= 21) verifier(`étape ${i + 1} : terres perdues tracées et légende`, d(".rom__couches .rom__perte").length > 10 && visible(q('[data-cle="perte"]')));
+  if (i < 22) clic(q(".rom__suivante"));
 }
 verifier("476 : Occident en royaumes, Orient seul", d(".rom__couches .rom__zone--rome") === "" && d(".rom__couches .rom__royaumes").length > 10 && d(".rom__couches .rom__zone--orient").length > 10);
 verifier("476 : légende royaumes visible, territoire romain cachée", visible(q('[data-cle="royaumes"]')) && !visible(q('[data-cle="rome"]')));
@@ -139,7 +138,7 @@ function sansChevauchement() {
   });
   return fautes;
 }
-for (const i of [3, 4, 7, 11, 13, 14, 15, I117, 18, 21]) {
+for (const i of [0, 1, 2, 4, 5, 8, 12, 14, 15, 16, I117, 19, 22]) {
   aller(i);
   const f = sansChevauchement();
   verifier(`${ANNEES[i]} : aucune étiquette superposée ni coupée`, f.length === 0, f.slice(0, 3).join(", "));
@@ -164,7 +163,7 @@ for (const [an, oui, non] of dates) {
   aller(ANNEES.indexOf(an));
   verifier(`${an} : provinces existantes`, oui.every(aProvince) && non.every((n) => !aProvince(n)), listeProvinces().join(", ").slice(0, 120));
 }
-for (const an of [-753, -509, -338, -272, 275, 395, 410, 439, 476]) {
+for (const an of [-753, -616, -509, -338, -272, 275, 395, 410, 439, 476]) {
   aller(ANNEES.indexOf(an));
   verifier(`${an} : aucune province nommée, bouton caché`, tous(".rom__etiquettes [data-province]").length === 0 && !visible(q(".rom__provinces")) && !visible(q(".rom__provliste")));
 }
@@ -179,7 +178,7 @@ verifier("glisser vers -60 aimante -63", etape() === ANNEES.indexOf(-63));
 touche(curseur, "ArrowRight");
 verifier("flèche droite : étape suivante", etape() === ANNEES.indexOf(-51));
 touche(curseur, "End");
-verifier("Fin : dernière étape", etape() === 21);
+verifier("Fin : dernière étape", etape() === 22);
 touche(curseur, "Home");
 verifier("Début : première étape", etape() === 0);
 aller(17);
@@ -198,9 +197,15 @@ for (const [an, nom] of [[-338, "Deux consuls"], [-201, "Scipion l'Africain"], [
   verifier(`${an} : ${nom}`, chef() === nom && q(".rom__cartouche-chef").textContent === nom, chef());
 }
 aller(0);
+clic(q(".rom__chef-apres"));
+verifier("Numa Pompilius : l'année passe à -715", q(".rom__annee").textContent === "-715" && chef() === "Numa Pompilius" && racine.getAttribute("data-periode") === "r", q(".rom__annee").textContent);
+verifier("entre deux étapes : aucune date de l'axe en évidence", tous(".rom__grad.est-courante").length === 0);
+clic(q(".rom__suivante"));
+verifier("Suivante depuis -715 : -616", ANNEES[etape()] === -616);
+aller(0);
 let vus = 1;
 while (!q(".rom__chef-apres").disabled && vus < 99) { clic(q(".rom__chef-apres")); vus++; }
-verifier("les flèches parcourent les 49 dirigeants jusqu'à Romulus Augustule", vus === 49 && chef() === "Romulus Augustule" && etape() === 21, vus + " " + chef());
+verifier("les flèches parcourent les 49 dirigeants jusqu'à Romulus Augustule", vus === 49 && chef() === "Romulus Augustule" && etape() === 22, vus + " " + chef());
 aller(I117);
 verifier("superficie comparée au Québec", /environ 5 millions/.test(q(".rom__taille-nombre").textContent) && /3,2 fois/.test(q(".rom__taille-compare").textContent), q(".rom__taille").textContent);
 aller(ANNEES.indexOf(-201));
@@ -245,7 +250,7 @@ console.log("RÉINITIALISER");
 
 console.log("TYPOGRAPHIE");
 const textes = [];
-for (let i = 0; i < 22; i++) {
+for (let i = 0; i < 23; i++) {
   aller(i);
   textes.push(texteVisible(q(".rom__vue")), texteVisible(q(".rom__resume")), tous(".rom__etiquettes text").map((t) => t.textContent).join(" "));
 }
@@ -258,14 +263,21 @@ verifier("guillemets avec insécables", !/«[^ ]/.test(tout) && !/[^ ]»/.test
 verifier("pas d'espace avant ; ! ?", !/[   ][;!?]/.test(tout));
 
 console.log("ANIMATION");
-const w2 = creer(false);
-const r2 = w2.document.getElementById("rome-territoire");
-const q2 = (s) => r2.querySelector(s);
-q2(".rom__suivante").dispatchEvent(new w2.MouseEvent("click", { bubbles: true }));
-verifier("changer d'étape lance la transition", r2.classList.contains("est-mouvant"));
-q2(".rom__suivante").dispatchEvent(new w2.MouseEvent("click", { bubbles: true }));
-setTimeout(() => {
-  verifier("l'année arrive à -338 après la transition", q2(".rom__annee").textContent === "-338" && !r2.classList.contains("est-mouvant"), q2(".rom__annee").textContent);
-  console.log(echecs ? `\n${echecs} échec(s)` : "\nTout est correct.");
-  process.exit(echecs ? 1 : 0);
-}, 2500);
+{
+  // Le temps de lecture relie les étapes sans arrêt : l'année avance toujours, sans saut de vitesse.
+  const debut = script.indexOf("  var TAU = [0];"), bout = script.indexOf("  var camera = null;");
+  const etapes = ANNEES.map((an) => ({ an }));
+  const { anDe, DUREE } = new Function("ETAPES", script.slice(debut, bout) + "return { anDe, DUREE };")(etapes);
+  let recule = 0, saut = 0, v0 = null;
+  for (let s = 0; s + .05 <= DUREE; s += .05) {
+    const v = (anDe(s + .05) - anDe(s)) / .05;
+    if (v <= 0) recule++;
+    if (v0 !== null) saut = Math.max(saut, Math.abs(v - v0));
+    v0 = v;
+  }
+  verifier("l'année avance sans jamais s'arrêter", recule === 0, recule);
+  verifier("aucun à-coup de vitesse au passage d'une étape", saut < 4, saut.toFixed(1));
+}
+verifier("vitesse : ×1, ×2, ×½", (() => { const b = q(".rom__vitesse"), v = [b.textContent]; clic(b); v.push(b.textContent); clic(b); v.push(b.textContent); clic(b); return v.join() === "×1,×2,×½" && b.textContent === "×1"; })());
+console.log(echecs ? `\n${echecs} échec(s)` : "\nTout est correct.");
+process.exit(echecs ? 1 : 0);
