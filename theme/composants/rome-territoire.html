@@ -4,7 +4,7 @@
 html[data-sombre="on"] .rom { --rom-rome: #E8857A; --rom-orient: #B9A8F0; --rom-gain: #F2C46B; --rom-royaume: #8B98A3; --rom-mer: #13202D; --rom-terre: #313E4C; --rom-cote: #56708D; --rom-fleuve: #5C83A8; --rom-halo: #18222D; --rom-prov: #1C1512; --rom-prov-halo: rgba(250, 214, 206, .8); --rom-limite: rgba(40, 18, 14, .62); }
 .rom .rom__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .rom .rom__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.rom .rom__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.rom .rom__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .rom .rom__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .rom .rom__titre { color: var(--encre); }
 html[data-sombre="on"] .rom .rom__consigne { color: var(--encre-pale); }
@@ -29,12 +29,12 @@ html[data-sombre="on"] .rom .rom__consigne { color: var(--encre-pale); }
 .rom__limites { fill: none; stroke: var(--rom-limite); stroke-width: 1px; stroke-dasharray: 4 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .rom__fleuve { fill: none; stroke: var(--rom-fleuve); stroke-width: 1.2px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .rom__etiquette { font-family: var(--titre); font-weight: 600; font-size: calc(var(--k) * 12px); fill: var(--encre); paint-order: stroke; stroke: var(--rom-halo); stroke-width: calc(var(--k) * 3.2px); stroke-linejoin: round; pointer-events: none; }
-.rom__etiquette--fleuve { font-style: italic; font-weight: 500; fill: var(--rom-fleuve); font-size: calc(var(--k) * 11px); }
+.rom__etiquette--fleuve { font-style: italic; font-weight: 500; fill: var(--rom-fleuve); font-size: calc(var(--k) * 12px); }
 html[data-sombre="on"] .rom__etiquette--fleuve { fill: #8FB4DC; }
-.rom__etiquette--mer { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 10.5px); letter-spacing: .16em; text-transform: uppercase; fill: var(--encre-doux); stroke: none; }
+.rom__etiquette--mer { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 12px); letter-spacing: .16em; text-transform: uppercase; fill: var(--encre-doux); stroke: none; }
 .rom__etiquette--nostrum { font-style: italic; font-weight: 600; font-size: calc(var(--k) * 12px); fill: var(--rom-rome); stroke: none; }
-.rom__etiquette--royaume { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 10px); letter-spacing: .1em; text-transform: uppercase; fill: var(--encre-doux); }
-.rom__etiquette--province { font-weight: 600; font-size: calc(var(--k) * 9px); letter-spacing: .01em; fill: var(--rom-prov); stroke: var(--rom-prov-halo); stroke-width: calc(var(--k) * 2.6px); }
+.rom__etiquette--royaume { font-family: var(--donnee); font-weight: 500; font-size: calc(var(--k) * 12px); letter-spacing: .1em; text-transform: uppercase; fill: var(--encre-doux); }
+.rom__etiquette--province { font-weight: 600; font-size: calc(var(--k) * 12px); letter-spacing: .01em; fill: var(--rom-prov); stroke: var(--rom-prov-halo); stroke-width: calc(var(--k) * 2.6px); }
 .rom__etiquette--italie { font-style: italic; }
 .rom__point { fill: var(--encre); stroke: var(--rom-halo); stroke-width: calc(var(--k) * 1.2px); }
 .rom__rome-point { fill: var(--surface); stroke: var(--rom-rome); stroke-width: calc(var(--k) * 2.2px); }
@@ -83,7 +83,7 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .rom .rom__axe { position: relative; height: 1.3rem; margin: 0; padding: 0; list-style: none; }
-.rom .rom__grad { position: absolute; top: 0; transform: translateX(-50%); margin: 0; padding: .45rem 0 0; font-family: var(--donnee); font-size: .64rem; line-height: 1; color: transparent; white-space: nowrap; font-variant-numeric: tabular-nums; cursor: pointer; }
+.rom .rom__grad { position: absolute; top: 0; transform: translateX(-50%); margin: 0; padding: .45rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1; color: transparent; white-space: nowrap; font-variant-numeric: tabular-nums; cursor: pointer; }
 .rom .rom__grad::after { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: .28rem; background: var(--encre-pale); opacity: .7; }
 .rom .rom__grad.est-nomme { color: var(--encre-pale); }
 .rom .rom__grad.est-nomme::after { height: .36rem; opacity: 1; }
@@ -99,9 +99,9 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .rom .rom__vue { padding: 1rem 1.2rem .5rem; }
 .rom .rom__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.rom .rom__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.rom .rom__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .rom .rom__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
-.rom .rom__rubrique { display: block; margin: 0 0 .2rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.rom .rom__rubrique { display: block; margin: 0 0 .2rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .rom .rom__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
 .rom .rom__paragraphe--note { font-size: .86rem; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .rom .rom__provliste { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
@@ -111,15 +111,15 @@ html[data-sombre="on"] .rom .rom__jouer { color: #10171F; }
 .rom .rom__provliste > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
 .rom .rom__provliste-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: .15rem .8rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .82rem; line-height: 1.3; }
 .rom .rom__provliste-items > li { margin: 0; padding: .12rem 0; }
-.rom .rom__provliste-items i { font-size: .74rem; color: var(--encre-pale); }
+.rom .rom__provliste-items i { font-size: .75rem; color: var(--encre-pale); }
 .rom .rom__pilote { display: flex; align-items: center; justify-content: space-between; gap: .4rem; margin-top: auto; padding: .65rem 1rem .8rem; border-top: 1px solid var(--trait); background: var(--surface-2); }
-.rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rom .rom__etat { min-width: 0; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .rom .rom__bouton { flex: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem 1rem; cursor: pointer; transition: background .15s, color .15s; }
 .rom .rom__bouton:hover:not(:disabled) { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .rom .rom__bouton:disabled { opacity: .45; cursor: default; }
 .rom .rom__bouton--plein { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre="on"] .rom .rom__bouton--plein { color: #10171F; }
-.rom .rom__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.rom .rom__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container rom (min-width: 46rem) {
   .rom .rom__corps { grid-template-columns: minmax(0, 2.1fr) minmax(17rem, 1fr); }
   .rom .rom__visuel { border-right: 1px solid var(--trait); }
@@ -130,10 +130,10 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
   .rom .rom__temps { gap: .6rem; }
   .rom .rom__pilote { padding-left: .6rem; padding-right: .6rem; }
   .rom .rom__etat { display: none; }
-  .rom .rom__grad { font-size: .58rem; }
+  .rom .rom__grad { font-size: .75rem; }
   .rom .rom__annee { min-width: 3rem; font-size: 1.1rem; }
-  .rom .rom__legende { font-size: .72rem; gap: .3rem .8rem; }
-  .rom .rom__bouton-carte { top: .45rem; font-size: .72rem; padding: .25rem .65rem; }
+  .rom .rom__legende { font-size: .75rem; gap: .3rem .8rem; }
+  .rom .rom__bouton-carte { top: .45rem; font-size: .75rem; padding: .25rem .65rem; }
 }
 /* Plein écran : la carte remplit l'écran, le récit se range dans un panneau qu'on replie. */
 .rom.est-plein-ecran, .texte section.rom.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
@@ -194,6 +194,7 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
 <path class="rom__perte" d=""/>
 </g>
 <g class="rom__fleuves"><path class="rom__fleuve" d="M342 206l6 4M341 206l-4 1M346 225l2-2-1-3 1-1-1-2 3-6-2-1M334 230l0-1 4-2 8-2M326 178l2-3 1-3 1-2 1-3-1 0-2-5 2-2-1 0-1-4-2-2-6 1-5-6 1 0-1-1 0-2-3-1-3-3-1-3-3-3 1-1-1 0 0-3-2-1-1-2-2-1 1-1-1 0 1-1-2-1 2-1-1-2 0-2-2 0 0-2-2 0-3-3-5-2-2 1-6-1-3 2-6 0"/><path class="rom__fleuve" d="M478 198l6 5 5 2 14-1 2-1 5 0 1 3-2 6-1 1-2 4 1 2 1 2-1 4 2 3-3 2 1 2 0 7-4 4 3 3 0 2 2 2-1 3 3 1-1 0 0 2-1 1 1 0 6 3 7 0 1-1 2 2 4 1 2 2-1 2 1 1 2 2 3 0 0 2 2 2 10-4 4 1 1 2 6 1 3 4 2-4 3-2 5 4-1 1-2-1-1 2 0 2 3 2 0 2 6 3 0 1-3 1 0 3 8-1M582 290l14 3 5-1 4 1 5 0 7 2 6-1 6-6 3-2 13-2 3 1 4 0 8-4 3-3-2-2 1-2-4-4 1-2 1-7 2-4 3-2 2 4 7 1M325 197l5 4 5-1 5-3 5 1 3-4 3 0 4-2 2-3 5-1 1-1 7-4 14-1 2-3 4-1 0-2 5 1 0 1 3 1M478 198l-1-2-3-1-4 1-3 0-2-2-2-3-6 0-6-1-2 0-3 4-4 1-3-1-4 1-6-3-4 0-1-2-7-3-6-2-4-2 0-1-1-1-3 0-2-2-3 0"/><path class="rom__fleuve" d="M744 730l-1 2 1 4-1 4 2 5-3 3-3 6-1 3-3 4-1-1-2-2-1 0-3 3-1 2M744 730l0-5 0-5 0-1 1-4-2-5 1-2-1-2-5-4 0-3-1-3 3-5 2-1-1-1 1-3 0-3-2-1-7 3-2-4-2 1 0-2-3-3 0-3-2 0 0-2-1 0-6-12-3-1 0-1-2-1-3-3 1-8-1-1 0-4-1-2-1-4 2-3 0-4 1-5 6-9-1-4 2-5-1-2 1-3-1-3 0-2"/><path class="rom__fleuve" d="M881 499l3 2 1-1-1 0 1-1 4 1 0-2 1 2 1-2 2 1 2-2 3 1 3 5 1-1 1 1 1-2 1 1-1 2 1 1 0 2 1 2 1-1 1 2-1 2 4 0 0 2-1 1 4 4 2 1 1-1 3 2 1 0 3 1 2 0 2 1 2 4 1-1 0 2 2 0 2 2 0 2 2 3-1 6 2 6 0 4 2 4 1 6 4 4 2-1 1 2 3 0 2 2M953 568l4 1M957 569l0-1 1 1 1 2 8 1 8 6 4-2 9 0 2-1 1 1M844 402l0-1-1-4M838 404l-2 3 1 2 5 2 2 0 3 2 2 0M847 423l0 1-1 1 1 0 0 1-1 0 0 1-2 0 1 1-4 1-2 2-3 1M889 372l-3 5-7 1-7-1-5 1 0 1 2 3-1 3-2 1-11-3-2 1-8 1-8 4 4 5 2 1 0 2M844 402l-6 2M849 413l1 1-1 2 2 0 1 1-1 2-2 1-2 3M836 432l-2 1-4 0-2 3 0 5 2 0 1 5"/><path class="rom__fleuve" d="M850 411l6-2 3 3 5 0 1 2 3 2-1 2 2 1 0 5 10 0 6 2 9 0 2 3-1 4 4 0 3 2 0 1 1 0 1 1 1 4M905 441l1 2 1 0 0 3 3 1 2 1-1 1 2 0 1 1-2 0-1 3 3 1 1 2 2 0 3 6 1 5-1 2M920 469l0 1 1 1-2 1 1 6 1 1 0 2 1 0 0 1 3 4-1 2 1 3 2 2 0 4 1 0 1 7 3 3 5 1 3 2-1 4 0 1-2 4 2 5 1 1 2 4 3 1 0 2 1 0 3 2 1-1 0 1 1 2 3 0-1 2 3 1 0 1 2 0 0 1 2 0 3 1M963 542l5-3 2 2 8 2 1 2-1 3 0 2 3 2 1 4 3-1 0 1 1 4 4 7 0 8"/><path class="rom__fleuve" d="M328 231l-6 5-7 0-9 5-3-7M290 239l-5 2 0 5-3 5-5-5-1 2-5-1-3 2 0 3 1 1-2 4 2 10-2 3 1 3-2 2-1 7 2 4 2 1-4 3 0 4M265 294l-3 0-1 2 1 0-2 2 1 2M265 294l0 1 1 2"/><path class="rom__fleuve" d="M316 269l-3 2-1 3-5-2M316 269l1-3-1-2 4-3 7 0 5 1 1 3 9-3 6 2 0-1 2 0 1 1 1-1 1 1 1-2 2 1 1 2 6 1 2 1 2-1 0-2 5 0 6 0 2 3 3 1 3-2 5 0 1-1 3 1 4 0"/><path class="rom__fleuve" d="M391 293l0 4 3 2 0 3 4 4-2 7 1 1-4 3 2 4 2 2 1 2 2 1 1 2-2 3-1 5-4 2"/></g>
+<defs><linearGradient id="rome-territoire-fg"><stop offset="0" style="stop-color:var(--rom-mer)"/><stop offset="1" style="stop-color:var(--rom-mer);stop-opacity:0"/></linearGradient><linearGradient id="rome-territoire-fd"><stop offset="0" style="stop-color:var(--rom-mer);stop-opacity:0"/><stop offset="1" style="stop-color:var(--rom-mer)"/></linearGradient></defs><g aria-hidden="true" pointer-events="none"><rect x="-19" y="-23" width="92" height="787" fill="url(#rome-territoire-fg)"/><rect x="927" y="-23" width="92" height="787" fill="url(#rome-territoire-fd)"/></g>
 <g class="rom__etiquettes"></g>
 <g class="rom__rome"><circle class="rom__rome-onde" cx="398.2" cy="334.0" r="5"/><circle class="rom__rome-point" cx="398.2" cy="334.0" r="4"/></g>
 </svg>
@@ -353,7 +354,7 @@ html[data-sombre="on"] .rom .rom__bouton:hover:not(:disabled), html[data-sombre=
     }
     /* Les noms de provinces peuvent glisser un peu autour de leur point s'il manque de place. */
     var DECALAGES = [[0, 0], [0, -.4], [0, .4], [-.22, 0], [.22, 0], [-.18, -.35], [.18, -.35], [-.18, .35], [.18, .35]];
-    function poser(x, y, contenu, classe, ancre, taille, force, chasse, glisser) {
+    function poser(x, y, contenu, classe, ancre, taille, force, chasse, glisser) { taille = Math.max(taille, 12);
       var lignes = typo(contenu).split("\n");
       var r = boite(x, y, lignes, taille, ancre, chasse);
       if (!force && !libre(r)) {

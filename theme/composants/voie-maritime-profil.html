@@ -5,7 +5,7 @@ html[data-sombre="on"] .vmp { --vmp-mer: #14273A; --vmp-ciel: #1A232D; --vmp-eau
 .vmp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: vmp / inline-size; }
 .vmp .vmp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .vmp .vmp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.vmp .vmp__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.vmp .vmp__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .vmp .vmp__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .vmp .vmp__titre { color: var(--encre); }
 html[data-sombre="on"] .vmp .vmp__consigne { color: var(--encre-pale); }
@@ -25,7 +25,7 @@ html[data-sombre="on"] .vmp .vmp__consigne { color: var(--encre-pale); }
 .vmp .vmp__replier { position: absolute; top: .55rem; right: .55rem; z-index: 2; }
 .vmp:not(.est-plein-ecran) .vmp__replier { display: none; }
 .vmp .vmp__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); }
-.vmp .vmp__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vmp .vmp__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vmp ul > li::before, .vmp ol > li::before { content: none; display: none; }
 .vmp ul > li::marker, .vmp ol > li::marker { content: none; }
 .vmp .vmp__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
@@ -44,15 +44,15 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp .vmp__lecture { border-top: 1px solid var(--trait); background: var(--surface); display: flex; flex-direction: column; }
 .vmp .vmp__vue { padding: 1rem 1.2rem 1rem; }
 .vmp .vmp__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
-.vmp .vmp__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vmp .vmp__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vmp .vmp__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .vmp .vmp__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
 .vmp .vmp__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
 .vmp .vmp__chiffres > div { min-width: 0; }
-.vmp .vmp__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.vmp .vmp__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .vmp .vmp__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .vmp .vmp__paragraphe { margin: 0 0 .85rem; font-size: .95rem; line-height: 1.6; }
-.vmp .vmp__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vmp .vmp__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vmp .vmp__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .vmp .vmp__liste > li { margin: 0; padding: 0; }
 .vmp .vmp__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
@@ -60,7 +60,7 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp .vmp__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .vmp .vmp__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .vmp .vmp__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
-.vmp .vmp__choisir-val { flex: none; font-family: var(--donnee); font-size: .72rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
+.vmp .vmp__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .vmp .vmp__toutes { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
 .vmp .vmp__toutes > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
 .vmp .vmp__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
@@ -75,7 +75,7 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp .vmp__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 .vmp .vmp__note { margin: 0 0 .85rem; font-size: .86rem; line-height: 1.5; color: var(--encre-doux); border-left: 3px solid var(--trait); padding-left: .7rem; }
 .vmp .vmp__annonce { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.vmp .vmp__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.vmp .vmp__source { margin: 0; padding: .6rem 1.2rem .85rem; border-top: 1px solid var(--trait); font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 @container vmp (min-width: 46rem) {
   .vmp .vmp__corps { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
   .vmp .vmp__visuel { border-right: 1px solid var(--trait); }
@@ -83,7 +83,7 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 }
 @container vmp (max-width: 30rem) {
   .vmp .vmp__barre, .vmp .vmp__vue, .vmp .vmp__source { padding-left: .8rem; padding-right: .8rem; }
-  .vmp .vmp__couche { font-size: .74rem; padding: .26rem .65rem .26rem .4rem; }
+  .vmp .vmp__couche { font-size: .75rem; padding: .26rem .65rem .26rem .4rem; }
 }
 .vmp.est-plein-ecran, .texte section.vmp.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
 .vmp.est-plein-ecran > .vmp__entete { flex: none; }
@@ -114,7 +114,7 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp .vmp__carte.vue-plan { background: var(--vmp-mer); }
 .vmp .vmp__svg[hidden] { display: none; }
 .vmp__grille line { stroke: var(--vmp-grille); stroke-width: 1px; }
-.vmp__grille text, .vmp__axe { font-family: var(--donnee); font-size: 11px; fill: var(--encre-pale); }
+.vmp__grille text, .vmp__axe { font-family: var(--donnee); font-size: 12px; fill: var(--encre-pale); }
 .vmp__sol { fill: var(--vmp-sol); stroke: var(--vmp-sol-trait); stroke-width: 1px; stroke-linejoin: round; }
 .vmp__eau { fill: var(--vmp-eau); fill-opacity: .55; stroke: none; }
 .vmp__surface { fill: none; stroke: var(--vmp-eau-fonce); stroke-width: 2.4px; stroke-linejoin: round; }
@@ -132,11 +132,11 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp__section:hover .vmp__nom-section { fill: var(--matiere); }
 .vmp__section.est-choisie .vmp__nom-section { fill: var(--signal); }
 .vmp__nom-section { font-family: var(--titre); font-weight: 700; font-size: 13px; fill: var(--encre); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 4px; stroke-linejoin: round; }
-.vmp__nom-lac { font-family: var(--titre); font-style: italic; font-size: 10.5px; fill: var(--vmp-eau-fonce); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; }
-.vmp__nom-ecluse { font-family: var(--titre); font-weight: 600; font-size: 10.5px; fill: var(--encre-doux); pointer-events: none; }
+.vmp__nom-lac { font-family: var(--titre); font-style: italic; font-size: 10.8px; fill: var(--vmp-eau-fonce); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; }
+.vmp__nom-ecluse { font-family: var(--titre); font-weight: 600; font-size: 12px; fill: var(--encre-doux); pointer-events: none; }
 .vmp__ecluse.est-choisie .vmp__nom-ecluse { fill: var(--signal); font-weight: 700; }
 .vmp__repere { stroke: var(--encre-pale); stroke-width: .8px; stroke-dasharray: 2 2; }
-.vmp__alt { font-family: var(--donnee); font-size: 11px; font-weight: 600; fill: var(--vmp-eau-fonce); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; }
+.vmp__alt { font-family: var(--donnee); font-size: 12px; font-weight: 600; fill: var(--vmp-eau-fonce); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; }
 .vmp__navire { transition: transform .7s ease-in-out; pointer-events: none; }
 .vmp__navire path { fill: var(--vmp-navire); stroke: var(--vmp-halo); stroke-width: 1px; }
 .vmp__industries { display: none; }
@@ -160,18 +160,18 @@ html[data-sombre="on"] .vmp .vmp__couche--radio[aria-pressed="true"] .vmp__couch
 .vmp__pt.est-choisie circle { fill: var(--signal); }
 .vmp__ville { fill: var(--encre); }
 .vmp__etiquettes text { font-family: var(--titre); paint-order: stroke; stroke: var(--vmp-halo); stroke-linejoin: round; pointer-events: none; stroke-width: 3px; }
-.vmp__et-ville { font-size: 11px; font-weight: 600; fill: var(--encre); }
-.vmp__et-ecluse { font-size: 11px; font-weight: 700; fill: var(--vmp-porte); }
+.vmp__et-ville { font-size: 12px; font-weight: 600; fill: var(--encre); }
+.vmp__et-ecluse { font-size: 12px; font-weight: 700; fill: var(--vmp-porte); }
 .vmp__et-lac { font-size: 13px; font-style: italic; fill: var(--vmp-eau-fonce); }
-.vmp__et-pays { font-family: var(--donnee) !important; font-size: 11px; letter-spacing: .14em; fill: var(--encre-pale); }
-.vmp__et-ind { font-size: 10.5px; font-weight: 600; fill: var(--vmp-industrie); }
+.vmp__et-pays { font-family: var(--donnee) !important; font-size: 12px; letter-spacing: .14em; fill: var(--encre-pale); }
+.vmp__et-ind { font-size: 12px; font-weight: 600; fill: var(--vmp-industrie); }
 .vmp .vmp__navig { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .9rem; }
 .vmp .vmp__navig .vmp__retour { flex: 1 1 12rem; }
 .vmp .vmp__navig .vmp__retour[disabled] { opacity: .45; cursor: default; }
 .vmp .vmp__principal { background: var(--matiere-fonce); color: #fff; border-color: var(--matiere-fonce); }
 .vmp .vmp__principal:hover { background: var(--matiere); color: #fff; }
 html[data-sombre="on"] .vmp .vmp__principal { background: var(--matiere-voile); color: var(--encre); }
-.vmp .vmp__facteur { display: block; font-family: var(--donnee); font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: var(--vmp-industrie); margin: 0 0 .25rem; }
+.vmp .vmp__facteur { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--vmp-industrie); margin: 0 0 .25rem; }
 @media (prefers-reduced-motion: reduce) { .vmp__navire { transition: none; } }
 /* Le profil est large : hors plein écran, la fiche passe sous la vue plutôt qu'à côté. */
 @container vmp (min-width: 46rem) {
@@ -187,7 +187,9 @@ html[data-sombre="on"] .vmp .vmp__principal { background: var(--matiere-voile); 
 .vmp.est-plein-ecran .vmp__vue > .vmp__chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .vmp.est-plein-ecran .vmp__vue > .vmp__liste { display: flex; }
 .vmp.est-plein-ecran .vmp__vue { padding: 1rem 1.2rem; }
-.vmp__nom-ind { font-family: var(--titre); font-weight: 600; font-size: 10px; fill: var(--vmp-industrie); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; pointer-events: none; }
+.vmp__nom-ind { font-family: var(--titre); font-weight: 600; font-size: 12px; fill: var(--vmp-industrie); paint-order: stroke; stroke: var(--vmp-ciel); stroke-width: 3px; pointer-events: none; }
+/* Sur un téléphone, le profil garde une taille lisible et défile de côté. */
+@media (max-width: 40rem) { .vmp:not(.est-plein-ecran) .vmp__carte { overflow-x: auto; touch-action: pan-x pan-y; } .vmp:not(.est-plein-ecran) .vmp__profil { width: 54rem; max-width: none; } }
 </style>
 <div class="vmp__entete">
 <p class="vmp__titre" role="heading" aria-level="3">La voie maritime du Saint-Laurent, écluse par écluse</p>
@@ -308,7 +310,7 @@ html[data-sombre="on"] .vmp .vmp__principal { background: var(--matiere-voile); 
     { id: "welland", n: "Canal Welland", x0: 128, x1: 345, alt: "", txt: "Le canal Welland relie le lac Ontario au lac Érié en contournant les chutes du Niagara. Ses huit écluses montent les navires de 99,4\u00a0m sur 43,5\u00a0km : c'est la plus grande dénivellation de tout le parcours.", fx: 236 },
     { id: "ontario", n: "Lac Ontario", x0: 345, x1: 572, alt: "75,0\u00a0m", txt: "Le lac Ontario est à 75,0\u00a0m d'altitude. Depuis Montréal, le navire est monté d'environ 69\u00a0m grâce aux sept écluses du fleuve. Sur sa rive ouest, Hamilton est le grand port industriel canadien de la région.", fx: 450 },
     { id: "fleuve", n: "Fleuve Saint-Laurent", x0: 572, x1: 980, alt: "", txt: "Entre Montréal et le lac Ontario, le fleuve était coupé de rapides. Sept écluses, réparties dans quatre canaux, permettent aux navires de les contourner : canal de la Rive-Sud, canal de Beauharnois, canal Wiley-Dondero et canal d'Iroquois.", fx: 770 },
-    { id: "montreal", n: "Port de Montréal", x0: 940, x1: 995, alt: "6,1\u00a0m", txt: "Les navires venus de l'océan Atlantique remontent le fleuve jusqu'ici sans écluse. À partir de Montréal, ils doivent monter les marches de la voie maritime pour atteindre le cœur du continent.", fx: 966 }
+    { id: "montreal", n: "Port de Montréal", x0: 940, x1: 995, alt: "6,1\u00a0m", txt: "Les navires venus de l'océan Atlantique remontent le fleuve jusqu'ici sans écluse. À partir de Montréal, ils doivent monter les marches de la voie maritime pour atteindre le coeur du continent.", fx: 966 }
   ];
   var SEC = {}; SECTIONS.forEach(function (s) { SEC[s.id] = s; });
   var INDUSTRIES = [
@@ -353,13 +355,13 @@ html[data-sombre="on"] .vmp .vmp__principal { background: var(--matiere-voile); 
   }
   SECTIONS.forEach(function (s) {
     var g = svgEl("g", { "class": "vmp__section", "data-section": s.id }, gSec);
-    var yN = s.id === "fleuve" ? 108 : (s.id === "montreal" ? Y(NIV[0]) - 34 : Y(niveauEn(s.fx)) - 30);
+    var yN = s.id === "fleuve" ? 108 : s.id === "welland" ? Y(174.3) - 16 : (s.id === "montreal" ? Y(NIV[0]) - 34 : Y(niveauEn(s.fx)) - 30);
     svgEl("rect", { "class": "vmp__prise", x: s.id === "fleuve" ? 680 : s.x0, y: yN - 14, width: s.id === "fleuve" ? 180 : s.x1 - s.x0, height: 24 }, g);
     var t = svgEl("text", { "class": "vmp__nom-section", x: s.fx, y: yN, "text-anchor": "middle" }, g); t.textContent = typo(s.id === "montreal" ? "Montréal" : s.n);
     if (s.alt) { var ta = svgEl("text", { "class": "vmp__alt", x: s.fx, y: yN + 14, "text-anchor": "middle" }, g); ta.textContent = s.alt; }
   });
-  [["lac Saint-Laurent", 617, 6], ["lac Saint-François", 738, 4], ["lac Saint-Louis", 845, 2], ["bassin de\nLa Prairie", 908, 1]].forEach(function (l) {
-    var t = svgEl("text", { "class": "vmp__nom-lac", x: l[1], y: Y(NIV[l[2]]) - 14, "text-anchor": "middle" }, gSec);
+  [["lac Saint-Laurent", 617, 6], ["lac Saint-François", 738, 4], ["lac Saint-Louis", 845, 2], ["bassin de\nLa Prairie", 902, 1]].forEach(function (l) {
+    var t = svgEl("text", { "class": "vmp__nom-lac", x: l[1], y: Y(NIV[l[2]]) - 17, "text-anchor": "middle" }, gSec);
     l[0].split("\n").forEach(function (li, j) { var ts = svgEl("tspan", { x: l[1], dy: j ? "1.1em" : (l[0].indexOf("\n") >= 0 ? "-.55em" : "0") }, t); ts.textContent = typo(li); });
   });
   var GE = {};

@@ -4,8 +4,8 @@
 .glc [hidden] { display: none !important; }
 .glc .glc__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .glc .glc__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.glc__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
-.glc__corps { max-width: 62rem; margin: 0 auto; padding: 1rem 1.2rem 1.3rem; }
+.glc__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.glc__corps { max-width: 100rem; margin: 0 auto; padding: 1rem 1.2rem 1.3rem; }
 .glc__barre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 .9rem; }
 .glc .glc__legende { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 0; padding: 0; list-style: none; font-family: var(--titre); font-weight: 700; font-size: .95rem; color: var(--encre); }
 .glc .glc__legende > li { display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0; }
@@ -16,7 +16,7 @@
 .glc__outil { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .82rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem .95rem; cursor: pointer; }
 .glc__outil:hover { color: var(--encre); background: var(--matiere-voile); }
 .glc__outil:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.glc__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr)); grid-auto-flow: row dense; gap: .85rem; }
+.glc__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(15.5rem, 30%), 1fr)); grid-auto-flow: row dense; gap: .85rem; }
 .glc__tuile { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
 .glc__tuile.est-active { border-color: var(--glc-signal); box-shadow: 0 0 0 3px var(--glc-signal); }
 .glc__tuile-tete { display: flex; align-items: center; gap: .55rem; width: 100%; margin: 0; padding: .7rem .85rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; text-align: left; color: var(--matiere-fonce); background: none; border: 0; cursor: pointer; }

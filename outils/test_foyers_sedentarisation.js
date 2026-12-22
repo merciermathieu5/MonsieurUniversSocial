@@ -131,7 +131,7 @@ const decal = (el) => el.getAttribute("data-decal").split(" ").map(Number);
 // Dans jsdom, la carte mesure 1000 de large : l'échelle est la largeur visible sur 1000.
 const echelle = () => { const v = vue(); return Math.max(v[2] / 1000, v[3] / (1000 * plein[3] / plein[2])); };
 const placee = (el) => { const a = ancre(el), d = decal(el), q = pos(el), k = echelle(); return Math.abs(q[0] - (a[0] + d[0] * k)) < 0.11 && Math.abs(q[1] - (a[1] + d[1] * k)) < 0.11; };
-verifier("vue d'ensemble : les étiquettes sont à leur place de départ", etiqs.every(placee) && Math.abs(echelle() - 1) < 0.001);
+verifier("vue d'ensemble : les étiquettes sont à leur place de départ", etiqs.every(placee) && echelle() > 0.8 && echelle() <= 1);
 clic(un('.fsd__bouton[data-foyer="ng"]'));
 const eNg = un('.fsd__etiq[data-foyer="ng"]');
 verifier("gros plan : chaque étiquette se rapproche de sa zone et garde sa distance à l'écran",

@@ -274,3 +274,15 @@ body[data-classe="on"] .declencheur--parcours { display: none; }
   body:not([data-sommaire="ouvert"]) .frise { position: relative; z-index: 45; }
   body:not([data-sommaire="ouvert"]) .bandeau { z-index: 46; }
 }
+
+/* ------------------------------------------- interfaces : réglages communs */
+/* En-têtes d'une seule hauteur, titre et boutons centrés. */
+.texte section[id] > [class$="__entete"] { align-items: center !important; min-height: 2.9rem; }
+.texte section[id] > [class$="__entete"] > * { margin-block: 0 !important; }
+/* Un panneau qui continue sous le bord s'estompe : on voit qu'il faut défiler. */
+.texte section[id] .a-suivre { -webkit-mask-image: linear-gradient(#000 calc(100% - 3.2rem), transparent); mask-image: linear-gradient(#000 calc(100% - 3.2rem), transparent); }
+@media print { .texte section[id] .a-suivre { -webkit-mask-image: none; mask-image: none; } }
+/* Le titre d'une fenêtre reçoit le focus pour les lecteurs d'écran : pas de cadre à l'écran. */
+.texte section[id] [tabindex="-1"]:focus { outline: none; }
+/* Un tableau plus large que le téléphone défile dans son cadre, pas la page. */
+@media (max-width: 48rem) { .texte > table { display: block; max-width: 100%; overflow-x: auto; } }

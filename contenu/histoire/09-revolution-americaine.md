@@ -395,7 +395,7 @@ forces britanniques et marque le début de la guerre d'indépendance
 américaine. Les affrontements eurent lieu à quelques kilomètres de Boston,
 le 19 avril 1775, dans les villages de Lexington, de Concord, mais aussi à
 Lincoln, Menotomy et Cambridge. Ils se soldent par le retrait des troupes
-britanniques et plusieurs centaines de morts au total.
+britanniques. On compte environ 120 morts et plus de 200 blessés au total.
 
 #### 1775 : le deuxième Congrès continental
 
@@ -430,8 +430,8 @@ Le 4 juillet 1776, les Américains se sont donné une charte fondatrice. Chaque
 humain né sur le territoire pouvait aspirer à une vie enrichissante, à la
 liberté et à la recherche du bonheur. Cette déclaration a jeté les bases d'une
 société démocratique. Thomas Jefferson, l'un des signataires de la
-déclaration, s'est inspiré de nombreux écrits, dont ceux du philosophe
-britannique John Locke, mais aussi de textes de Montesquieu et de Voltaire. Le
+déclaration, s'est inspiré de nombreux écrits, surtout ceux du philosophe
+britannique John Locke et, plus largement, des idées des Lumières. Le
 texte a été lu et débattu dans toutes les assemblées, à toutes les rencontres.
 Puis, en juin 1776, Richard Henry Lee a introduit une résolution politique
 pour rendre indépendants les treize États.

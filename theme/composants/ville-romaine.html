@@ -3,14 +3,14 @@
 .vro { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container-type: inline-size; --vro-sur: #3A8A5C; --vro-lieu: #E39A2B; --vro-imagine: #A6A7B6; }
 .vro .vro__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .vro .vro__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.vro .vro__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .vro__scene { position: relative; width: 100%; height: 60vh; height: clamp(17rem, 62.5cqw, 82vh); background: #E3DBCB; overflow: hidden; border-bottom: 1px solid var(--trait); }
 .vro__scene:fullscreen { width: 100%; height: 100%; border: 0; }
 .vro__toile { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .vro__toile:active { cursor: grabbing; }
 .vro__toile:focus-visible { box-shadow: inset 0 0 0 3px var(--matiere); }
 .vro__reperes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
+.vro .vro__repere { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; margin: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.2; color: #1F2328; background: rgba(255,255,255,.93); border: 1px solid rgba(31,35,40,.2); border-radius: 100px; padding: .24rem .62rem; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.22); }
 .vro .vro__repere::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 9px; margin-left: -1px; background: rgba(255,255,255,.95); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .vro .vro__repere:hover { background: #fff; text-decoration: underline; }
 .vro .vro__repere.est-choisi { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -23,7 +23,7 @@
 .vro__outil--droite { margin-left: auto; }
 .vro__annonce { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .vro:not(.est-plein-ecran) .vro__outil[data-action="texte"] { display: none; }
-.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .74rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
+.vro .vro__bulle { position: absolute; left: 0; top: 0; z-index: 3; margin: 0; padding: .22rem .55rem; font-family: var(--titre); font-weight: 600; font-size: .75rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgba(20,24,28,.86); border-radius: var(--rayon); pointer-events: none; opacity: 0; transition: opacity .12s; }
 .vro .vro__bulle.est-visible { opacity: 1; }
 .vro .vro__chargement { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-family: var(--titre); font-weight: 600; font-size: .95rem; color: #4A4F55; background: #E3DBCB; pointer-events: none; transition: opacity .4s; }
 .vro.est-construite .vro__chargement { opacity: 0; visibility: hidden; }
@@ -31,8 +31,8 @@
 .vro__legende[hidden] { display: none; }
 .vro__legende span { display: flex; align-items: center; gap: .45rem; }
 .vro__legende i { width: .85rem; height: .85rem; border-radius: 2px; flex: none; }
-.vro__legende small { font-size: .7rem; color: #4A4F55; max-width: 22rem; }
-.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .64rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
+.vro__legende small { font-size: .75rem; color: #4A4F55; max-width: 22rem; }
+.vro__aide { position: absolute; right: .65rem; bottom: .65rem; max-width: calc(100% - 1.3rem); margin: 0; padding: .32rem .65rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .03em; line-height: 1.45; color: #1F2328; background: rgba(255,255,255,.88); border-radius: var(--rayon); transition: opacity .5s; pointer-events: none; }
 .vro.a-bouge .vro__aide { opacity: 0; }
 .vro__secours { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: var(--surface-2); text-align: center; }
 .vro__secours[hidden] { display: none; }
@@ -55,13 +55,13 @@
 .vro.en-visite .vro__etapes { display: flex; }
 .vro.en-visite .vro__lancer, .vro.en-visite .vro__invite { display: none; }
 .vro .vro__etape { margin: 0; flex: 1 1 18rem; font-size: .93rem; line-height: 1.45; }
-.vro .vro__num { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vro .vro__num { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro .vro__titre-etape { font-family: var(--titre); font-weight: 700; color: var(--matiere-fonce); margin-right: .35rem; }
 .vro__nav { display: flex; gap: .4rem; flex-wrap: wrap; }
 .vro__cote { container-type: inline-size; }
 .vro__choix { display: grid; gap: .55rem; padding: .9rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .vro__groupe { display: grid; grid-template-columns: 12.5rem 1fr; align-items: start; gap: .4rem .75rem; }
-.vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
+.vro .vro__groupe-nom { margin: 0; min-height: 2.15rem; display: flex; align-items: center; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .vro__boutons { display: flex; flex-wrap: wrap; gap: .4rem; }
 .vro__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .vro__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -72,14 +72,14 @@
 .vro__panneau + .vro__panneau { margin-top: 1.2rem; }
 .vro.est-pret .vro__panneau + .vro__panneau { margin-top: 0; }
 .vro__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
+.vro .vro__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .vro .vro__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .vro .vro__detail { margin: 0; font-size: .97rem; line-height: 1.6; }
 .vro .vro__detail + .vro__detail { margin-top: .6rem; }
 .vro .vro__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
 .vro .vro__auj + .vro__auj { margin-top: .6rem; }
 .vro .vro__auj strong { color: var(--matiere-fonce); }
-.vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .7rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
+.vro .vro__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 .vro__etape-donnees { display: none; }
 .vro.est-plein-ecran { display: grid; grid-template-columns: minmax(0, 1fr) minmax(21rem, 28rem); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
 .vro.est-plein-ecran > .vro__entete { grid-column: 1 / -1; position: static; }
@@ -118,10 +118,10 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
   .vro__choix, .vro__visite { padding: .8rem; }
   .vro__groupe { grid-template-columns: 1fr; }
   .vro .vro__groupe-nom { min-height: 0; margin-top: .2rem; }
-  .vro__outil { font-size: .72rem; padding: .26rem .62rem; }
+  .vro__outil { font-size: .75rem; padding: .26rem .62rem; }
   .vro__outil--rond { width: 1.85rem; padding: .26rem 0; }
   .vro__aide { display: none; }
-  .vro .vro__repere { font-size: .68rem; padding: .18rem .5rem; }
+  .vro .vro__repere { font-size: .75rem; padding: .18rem .5rem; }
 }
 @media print {
   .vro__scene, .vro__visite, .vro__choix, .vro .vro__consigne { display: none; }
@@ -183,7 +183,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 <p class="vro__etape-donnees" data-partie="maisons" data-titre="Retour à la maison." data-vue="-180,150,330,30,38,3">Le soir, chacun rentre chez soi. Fin de la visite&nbsp;: à toi d&#x27;explorer!</p>
 <div class="vro__choix">
 <div class="vro__groupe">
-<p class="vro__groupe-nom">Le cœur de la ville</p>
+<p class="vro__groupe-nom">Le coeur de la ville</p>
 <div class="vro__boutons">
 <button type="button" class="vro__bouton" data-partie="forum" aria-pressed="false" aria-controls="vro-forum">Forum</button>
 <button type="button" class="vro__bouton" data-partie="cardo" aria-pressed="false" aria-controls="vro-cardo" data-court="Cardo">Cardo, la rue principale</button>
@@ -231,7 +231,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
 </div>
 <div class="vro__panneau" data-partie="forum" id="vro-forum">
 <div class="vro__fiche">
-<span class="vro__lieu">Forum · Cœur de la ville</span>
+<span class="vro__lieu">Forum · Coeur de la ville</span>
 <span class="vro__role">Le forum, centre de la vie publique</span>
 <p class="vro__detail">Le forum est une grande place rectangulaire de 90&nbsp;m sur 180&nbsp;m, bordée de galeries couvertes&nbsp;: les portiques. On y fait des affaires, on y discute, on y apprend les nouvelles. Des boutiques s&#x27;ouvrent sur son mur extérieur.</p>
 <p class="vro__detail">À l&#x27;ouest se dresse un temple du culte impérial&nbsp;: on y honore l&#x27;empereur comme un dieu. À l&#x27;est, une grande basilique sert de tribunal et de lieu de réunion pour les magistrats qui dirigent la ville.</p>
@@ -1120,7 +1120,7 @@ html[data-sombre="on"] .vro .vro__repere.est-choisi::after { background: var(--m
         rangee(a0, a1, bv1, pN, false, dens);
         rangeeV(bv0 + 16, bv1 - 16, a0, pW, true, dens * 0.85);
         rangeeV(bv0 + 16, bv1 - 16, a1, pE, false, dens * 0.85);
-        // Jardins et vergers au cœur de l'îlot.
+        // Jardins et vergers au coeur de l'îlot.
         for (var n = 0; n < 7; n++) {
           if (r() > 0.5) { continue; }
           var ju = u0 + 26 + r() * (ILOT - 52), jv = v0 + 26 + r() * (ILOT - 52), pj = G(ju, jv);

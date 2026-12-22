@@ -4,23 +4,23 @@
 .lum .lum__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .lum .lum__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
-.lum__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.lum__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .lum__galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .7rem; padding: 1rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
 .lum__vignette { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); cursor: pointer; overflow: hidden; transition: transform .15s, box-shadow .15s, border-color .15s; font-family: var(--titre); }
 .lum__vignette:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,37,48,.16); }
 .lum__vignette.est-actif { border-color: var(--matiere); box-shadow: 0 0 0 2px var(--matiere); }
-.lum__portrait { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 18%; display: block; background: var(--matiere-voile); }
+.lum__portrait { width: 100%; aspect-ratio: 1 / 1; max-height: 29vh; object-fit: cover; object-position: center 18%; display: block; background: var(--matiere-voile); }
 .lum__portrait.est-absent { display: none; }
 .lum__initiales { display: none; align-items: center; justify-content: center; aspect-ratio: 1 / 1; font-size: 1.6rem; font-weight: 700; color: var(--matiere-fonce); background: var(--matiere-voile); }
 .lum__portrait.est-absent + .lum__initiales { display: flex; }
 .lum__legende { padding: .45rem .5rem .55rem; font-size: .78rem; font-weight: 600; line-height: 1.25; color: var(--encre); text-align: center; }
-.lum__couronne { display: block; font-family: var(--donnee); font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); margin-top: .15rem; }
+.lum__couronne { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); margin-top: .15rem; }
 .lum__panneau { padding: 1.4rem 1.6rem 1.2rem; }
 .lum__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 3px solid var(--matiere); padding-bottom: .7rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .lum__nom { margin: 0; font-family: var(--titre); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
-.lum__service { font-family: var(--titre); font-weight: 600; font-size: .74rem; color: #fff; padding: .28rem .8rem; border-radius: 100px; white-space: nowrap; }
+.lum__service { font-family: var(--titre); font-weight: 600; font-size: .75rem; color: #fff; padding: .28rem .8rem; border-radius: 100px; white-space: nowrap; }
 .lum__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .8rem 1.4rem; margin-bottom: 1.1rem; }
-.lum__grille dt { font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
+.lum__grille dt { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .12rem; }
 .lum__grille dd { margin: 0; font-family: var(--titre); font-weight: 500; font-size: .92rem; line-height: 1.35; }
 .lum__texte p { margin: 0 0 .9rem; font-size: .99rem; line-height: 1.7; }
 .lum__texte p:last-child { margin-bottom: 0; }
@@ -33,7 +33,7 @@ html[data-sombre="on"] .lum .lum__titre { color: var(--encre); }
 .lum__bouton:hover { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 .lum__bouton--defi { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 .lum__bouton--defi:hover { background: var(--matiere); }
-.lum__compteur { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); }
+.lum__compteur { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
 .lum__defi { display: none; padding: 1.4rem 1.6rem 1.2rem; }
 .lum__defi.est-visible { display: block; }
 .lum__indice { margin: 0 0 1.1rem; padding: 1rem 1.2rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: 1.05rem; line-height: 1.6; }

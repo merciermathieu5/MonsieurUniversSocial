@@ -10,13 +10,13 @@ html[data-sombre="on"] .qec { --qec-neutre: #4A5663; --qec-neutre-trait: #8B98A3
 .qec [hidden] { display: none !important; }
 .qec .qec__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .qec .qec__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.qec__consigne { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.qec__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 html[data-sombre="on"] .qec .qec__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .qec .qec__titre { color: var(--encre); }
 html[data-sombre="on"] .qec__consigne { color: var(--encre-pale); }
 .qec__corps { display: grid; grid-template-columns: minmax(0, 1fr); }
 .qec__scene { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: .5rem; padding: 1rem 1.2rem 1.1rem; background: var(--surface-2); }
-.qec .qec__lieu { font-family: var(--donnee); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); text-align: center; }
+.qec .qec__lieu { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); text-align: center; }
 .qec .qec__compte { font-family: var(--titre); font-size: .95rem; color: var(--encre); text-align: center; }
 .qec__compte strong { font-weight: 800; font-size: 1.35rem; color: var(--matiere-fonce); margin-right: .3rem; }
 html[data-sombre="on"] .qec__compte strong { color: var(--encre); }
@@ -32,7 +32,7 @@ html[data-sombre="on"] .qec__compte strong { color: var(--encre); }
 .qec__bande.est-visible { opacity: 1; }
 .qec__bande-fond { fill: var(--surface); stroke: var(--trait); stroke-width: 1; }
 .qec__bande-texte { font-family: var(--titre); font-weight: 700; font-size: 13px; fill: var(--encre); }
-.qec .qec__echelle { font-family: var(--donnee); font-size: .7rem; letter-spacing: .04em; color: var(--encre-doux); text-align: center; }
+.qec .qec__echelle { font-family: var(--donnee); font-size: .75rem; letter-spacing: .04em; color: var(--encre-doux); text-align: center; }
 .qec__nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; margin-top: .2rem; }
 .qec__precedent, .qec__suivant, .qec__replier, .qec__etape { font-family: var(--titre); font-weight: 600; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .qec__precedent, .qec__suivant { font-size: .9rem; border-radius: 100px; padding: .5rem 1.15rem; border: 1px solid var(--trait); background: var(--surface); color: var(--encre-doux); }
@@ -46,15 +46,15 @@ html[data-sombre="on"] .qec__suivant { color: #10171F; }
 .qec:not(.est-plein-ecran) .qec__replier { display: none; }
 .qec__cote { padding: 1.1rem 1.3rem 1.3rem; border-top: 1px solid var(--trait); }
 .qec .qec__etapes { display: flex; flex-wrap: wrap; gap: .3rem .35rem; align-items: center; margin-bottom: 1.1rem; }
-.qec .qec__groupe { flex: 0 0 100%; font-family: var(--donnee); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-top: .25rem; }
+.qec .qec__groupe { flex: 0 0 100%; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-top: .25rem; }
 .qec__etape { display: inline-flex; align-items: center; gap: .4rem; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .22rem .65rem .22rem .25rem; }
 .qec__etape:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
-.qec__num { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; font-family: var(--donnee); font-size: .7rem; background: var(--surface-2); border: 1px solid var(--trait); }
+.qec__num { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; font-family: var(--donnee); font-size: .75rem; background: var(--surface-2); border: 1px solid var(--trait); }
 .qec__etape.est-passe .qec__num { background: var(--matiere-voile); border-color: var(--matiere); }
 .qec__etape[aria-current="step"] { color: var(--encre); border-color: var(--signal); box-shadow: 0 0 0 2px var(--signal); }
 .qec__etape[aria-current="step"] .qec__num { background: var(--matiere); border-color: var(--matiere); color: #fff; }
 html[data-sombre="on"] .qec__etape[aria-current="step"] .qec__num { color: #10171F; }
-.qec .qec__surtitre { font-family: var(--donnee); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
+.qec .qec__surtitre { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
 .qec .qec__titre-etape { font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.3; color: var(--matiere-fonce); margin-bottom: .5rem; }
 html[data-sombre="on"] .qec .qec__titre-etape { color: var(--encre); }
 .qec .qec__explication { font-size: .97rem; line-height: 1.62; }
@@ -67,7 +67,7 @@ html[data-sombre="on"] .qec .qec__titre-etape { color: var(--encre); }
 .qec__ligne--droit .qec__pastille { background: var(--qec-droit); border-color: var(--qec-droit); }
 .qec__ligne--vote .qec__pastille { background: var(--qec-vote); border-color: var(--qec-vote); }
 .qec__nb { font-family: var(--donnee); font-weight: 600; font-size: .86rem; text-align: right; white-space: nowrap; }
-.qec__pers { font-family: var(--donnee); font-size: .74rem; color: var(--encre-doux); text-align: right; white-space: nowrap; }
+.qec__pers { font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); text-align: right; white-space: nowrap; }
 .qec__ligne.est-fort { font-weight: 700; }
 .qec__ligne.est-fort .qec__nb { color: var(--matiere-fonce); }
 html[data-sombre="on"] .qec__ligne.est-fort .qec__nb { color: var(--encre); }

@@ -358,7 +358,7 @@ espagnol dans la plupart des pays voisins.
 ::: savais-tu
 La France a obtenu une dérogation pour coloniser. Les ambassadeurs du roi
 cherchaient à faire modifier le traité de Tordesillas, dont la papauté est
-à l'origine. François 1er obtient gain de cause en 1533, à la grande fureur
+à l'origine. François Ier obtient gain de cause en 1533, à la grande fureur
 des Espagnols. C'est ce qui ouvre la voie aux voyages de Jacques Cartier.
 :::
 

@@ -3,10 +3,10 @@
 .res { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .res .res__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .res .res__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.res__compte { margin: 0; font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.res__compte { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .res__reglages { padding: 1rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); display: grid; gap: .75rem; }
 .res__rangee { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
-.res__etiquette { font-family: var(--donnee); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); flex: 0 0 5.5rem; }
+.res__etiquette { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); flex: 0 0 5.5rem; }
 .res__filtre { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .85rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 .res__filtre:hover:not([disabled]) { border-color: var(--matiere); }
 .res__filtre[disabled] { opacity: .42; cursor: not-allowed; }
@@ -24,7 +24,7 @@
 .res__carte { list-style: none; margin: 0; display: flex; flex-direction: column; gap: .3rem; background: var(--surface-2); border: 1px solid var(--trait); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .85rem .95rem .8rem; }
 .res__carte::marker { content: ""; }
 .res__haut { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
-.res__type { display: block; font-family: var(--donnee); font-size: .6rem; letter-spacing: .09em; text-transform: uppercase; color: #fff; background: var(--matiere-fonce); border-radius: 100px; padding: .15rem .6rem; }
+.res__type { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: #fff; background: var(--matiere-fonce); border-radius: 100px; padding: .15rem .6rem; }
 /* Une couleur par famille de ressource. Ni le bleu de l'histoire ni le vert de
    la géographie : la famille n'est pas la matière, et les confondre ferait
    croire qu'un cahier n'existe que d'un côté. */
@@ -35,7 +35,7 @@
 .res__menu:focus { outline: 2px solid var(--matiere); outline-offset: 1px; }
 .res__couple { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .res__couple[hidden] { display: none; }
-.res__matiere { display: block; font-family: var(--donnee); font-size: .6rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); }
+.res__matiere { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); }
 .res__nom { display: block; font-family: var(--titre); font-weight: 700; font-size: 1rem; line-height: 1.25; letter-spacing: -.01em; color: var(--encre); margin-top: .2rem; }
 .res__fiche { display: block; font-size: .84rem; line-height: 1.4; color: var(--encre-doux); }
 .res__note { display: block; font-size: .86rem; line-height: 1.4; color: var(--encre); }
@@ -105,7 +105,7 @@ html[data-sombre="on"] .res .res__bouton { background: var(--matiere-voile); bor
     <li data-fiche="03" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/1BGRj00Fmt8xMtoyQ6jS_cpbhF0yXKAH7WNkuqHDFIvU/view">Une première expérience de démocratie</a></li>
     <li data-fiche="03" data-type="Jeu sérieux" data-note="Demokratia, gouverner Athènes au nom du peuple"><a href="https://merciermathieu5.github.io/democratie/">Une première expérience de démocratie</a></li>
     <li data-fiche="03" data-type="Cahier de l'élève" data-note="Révision globale de la 1re secondaire, document de Sébastien Bergeron"><a href="https://drive.google.com/file/d/1DB0-dFPA2e1A2x26pjtSdoOt-QsaIHkm/view">Une première expérience de démocratie</a></li>
-    <li data-fiche="03" data-type="Cahier de l'élève" data-note="Troie (2004) :  L'œuvre cinématographique s’appuie-t-elle sur l'Iliade d’Homère?"><a href="https://docs.google.com/document/d/1zOrUtSvKcIq84g6E5jEcQTfvb60PTNSJv2cWKHGEtmk/edit?usp=sharing">Une première expérience de démocratie</a></li>
+    <li data-fiche="03" data-type="Cahier de l'élève" data-note="Troie (2004) :  L'oeuvre cinématographique s’appuie-t-elle sur l'Iliade d’Homère?"><a href="https://docs.google.com/document/d/1zOrUtSvKcIq84g6E5jEcQTfvb60PTNSJv2cWKHGEtmk/edit?usp=sharing">Une première expérience de démocratie</a></li>
     <li data-fiche="03" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version numérotée)"><a href="https://docs.google.com/document/d/1BRG8mIlumVSuG_UIiKOOHSA1GZRvGv8w5HTrDE2Gjds/view">Une première expérience de démocratie</a></li>
     <li data-fiche="04" data-type="Kahoot" data-note="Questionnaire interactif"><a href="https://create.kahoot.it/share/la-romanisation-1re-secondaire/3ca59a43-0077-45c8-b07f-f7937c5ce546">La romanisation</a></li>
     <li data-fiche="04" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/1USawBW9utWdyGTcnz8c_1MofJ0aagvcfVLs49sY8oTA/view">La romanisation</a></li>
@@ -116,7 +116,7 @@ html[data-sombre="on"] .res .res__bouton { background: var(--matiere-voile); bor
     <li data-fiche="05" data-type="Kahoot" data-note="Questionnaire interactif"><a href="https://create.kahoot.it/share/moyen-age-revision/2d274655-2580-4ed1-9539-38874a89525e">La christianisation de l'Occident</a></li>
     <li data-fiche="05" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/11g_R4uHyv7KM8sm5Bpp338Hq91c_LzEM-AV6v-xQUNM/view">La christianisation de l'Occident</a></li>
     <li data-fiche="05" data-type="Cahier de l'élève" data-note="Révision globale de la 1re secondaire, document de Sébastien Bergeron"><a href="https://drive.google.com/file/d/1DB0-dFPA2e1A2x26pjtSdoOt-QsaIHkm/view">La christianisation de l'Occident</a></li>
-    <li data-fiche="05" data-type="Cahier de l'élève" data-note="L'œuvre cinématographique Le Royaume des Cieux (2005) est-elle une représentation historique juste du Moyen Âge et des croisades ?"><a href="https://docs.google.com/document/d/1bK6_ZqXmjCtTcTnb_Mjpsm-3G31NmjAm2zck6u_C6Ng/edit?usp=sharing">La christianisation de l'Occident</a></li>
+    <li data-fiche="05" data-type="Cahier de l'élève" data-note="L'oeuvre cinématographique Le Royaume des Cieux (2005) est-elle une représentation historique juste du Moyen Âge et des croisades ?"><a href="https://docs.google.com/document/d/1bK6_ZqXmjCtTcTnb_Mjpsm-3G31NmjAm2zck6u_C6Ng/edit?usp=sharing">La christianisation de l'Occident</a></li>
     <li data-fiche="05" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version numérotée)"><a href="https://docs.google.com/document/d/1O3cEsV7wKebtSXL8lb5yX7ng6MmIbdp_PPMwql7pZTM/view">La christianisation de l'Occident</a></li>
     <li data-fiche="06" data-type="Cahier de l'élève" data-note="Révision globale de la 1re secondaire, document de Sébastien Bergeron"><a href="https://drive.google.com/file/d/1DB0-dFPA2e1A2x26pjtSdoOt-QsaIHkm/view">L'essor urbain et commercial</a></li>
     <li data-fiche="06" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/1zKacxw3xXV-yhO1X838OKfrDb-ma8XgQDwgsithN7P8/view">L'essor urbain et commercial</a></li>
@@ -163,7 +163,7 @@ html[data-sombre="on"] .res .res__bouton { background: var(--matiere-voile); bor
     <li data-fiche="05" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/1cZ792xaffHhr_kf7dFTVQMi_iFflEtRx64dxbwxzkVo/view">Le territoire touristique</a></li>
     <li data-fiche="05" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version numérotée)"><a href="https://docs.google.com/document/d/1YGk8ROegF0hMRWSvg3zGTFivO_Hg-XmMqGxEPWNNYos/view">Le territoire touristique</a></li>
     <li data-fiche="06" data-type="Kahoot" data-note="Questionnaire interactif"><a href="https://create.kahoot.it/share/le-territoire-forestier-de-l-amazonie/81bd3971-dccf-42f5-8d69-b610ede1e565">Le territoire forestier</a></li>
-    <li data-fiche="06" data-type="Cahier de l'élève" data-note="La forêt amazonienne : notre terre (2022) :  Qui sont les acteurs au cœur du développement et de la protection de l’Amazonie et quels sont leurs intérêts?"><a href="https://docs.google.com/document/d/1tlmP5pF9ssnqpeneM_TWLjw3S9-vXerIzSZvqqeH4io/edit?usp=sharing">Le territoire forestier</a></li>
+    <li data-fiche="06" data-type="Cahier de l'élève" data-note="La forêt amazonienne : notre terre (2022) :  Qui sont les acteurs au coeur du développement et de la protection de l’Amazonie et quels sont leurs intérêts?"><a href="https://docs.google.com/document/d/1tlmP5pF9ssnqpeneM_TWLjw3S9-vXerIzSZvqqeH4io/edit?usp=sharing">Le territoire forestier</a></li>
     <li data-fiche="06" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version sans numérotation)"><a href="https://docs.google.com/document/d/1VXsjuui7glWZHMyAgUaZzrzEASLaYwhaE3z64e6s3y8/view">Le territoire forestier</a></li>
     <li data-fiche="06" data-type="Cahier de l'élève" data-note="Modelage des opérations intellectuelles (version numérotée)"><a href="https://docs.google.com/document/d/1vsC8a7iFC6KMjb1wRjr2GWAVOkqx_sR8my8hAs5z-uQ/view">Le territoire forestier</a></li>
     <li data-fiche="06" data-type="Cahier de l'élève" data-note="Fiche d'activité - Les concepts du territoire forestier"><a href="https://docs.google.com/document/d/1BhiZG8us5vRgxm6BJtCqWD54ampe-fQj5niq4K8JJ1Q/view">Le territoire forestier</a></li>

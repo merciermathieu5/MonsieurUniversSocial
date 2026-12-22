@@ -434,11 +434,14 @@ body[data-sommaire="ouvert"] .sommaire__fleche { transform: rotate(180deg); }
 /* Les sous-titres de niveau 4 découpent le texte sans découper le bloc :
    les figures de leurs sous-parties se regroupent donc en une seule galerie
    à la fin de la section, au lieu de flotter une à une. */
-.texte h4 {
+.texte h4:where(:not(section[id] *)), :where(.texte section[id]) h4 {
   font-family: var(--titre); font-weight: 600; font-size: 1.02rem;
   letter-spacing: -.005em; margin: 1.9rem 0 .5rem; color: var(--matiere);
 }
-.texte p { margin: 0 0 1.2rem; }
+/* Dans une interface (section[id]), la marge par défaut cède la place à celle
+   que l'interface donne elle-même à ses paragraphes. */
+.texte p:where(:not(section[id] *)) { margin: 0 0 1.2rem; }
+:where(.texte section[id]) p { margin: 0 0 1.2rem; }
 .texte a { color: var(--matiere); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .texte strong { font-weight: 600; }
 .texte ul, .texte ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
@@ -1045,7 +1048,7 @@ body[data-diapo="on"] .texte h2 { border-top: 0; padding-top: .5rem; margin-top:
 .cp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
 .cp .cp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cp .cp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
-.cp__tout { font-family: var(--donnee); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 100px; padding: .35rem .8rem; cursor: pointer; }
+.cp__tout { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.15); border: 0; border-radius: 100px; padding: .35rem .8rem; cursor: pointer; }
 .cp__tout:hover { background: rgba(255,255,255,.3); }
 .cp__grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 1rem; padding: 1.2rem; }
 .cp__carte { display: grid; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 900px; font: inherit; color: inherit; text-align: left; }
@@ -1057,10 +1060,10 @@ body[data-diapo="on"] .texte h2 { border-top: 0; padding-top: .5rem; margin-top:
 .cp__face--arriere { background: var(--matiere-fonce); color: #fff; transform: rotateY(180deg); justify-content: center; }
 .cp__numero { display: block; font-family: var(--donnee); font-size: .7rem; letter-spacing: .1em; color: var(--encre-pale); }
 .cp__concept { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; letter-spacing: -.01em; color: var(--matiere-fonce); margin: .35rem 0 .6rem; }
-.cp__indice { font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
+.cp__indice { font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .cp__indice::after { content: " \21BB"; }
 .cp__definition { display: block; font-size: .98rem; line-height: 1.5; }
-.cp__rappel { display: block; font-family: var(--donnee); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: .45rem; }
+.cp__rappel { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: .45rem; }
 html[data-sombre="on"] .cp .cp__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .cp .cp__titre, html[data-sombre="on"] .cp__tout { color: var(--encre); }
 html[data-sombre="on"] .cp__concept { color: var(--encre); }

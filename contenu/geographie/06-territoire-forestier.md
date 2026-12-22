@@ -200,7 +200,7 @@ en possèdent chacun de 5 à 7 %.
 La forêt amazonienne est une forêt tropicale humide, sous un climat
 équatorial. Ce climat ne connaît pas d'hiver : la température reste élevée
 toute l'année et la moyenne avoisine les 27 degrés Celsius. Les pluies sont
-abondantes. À Manaus, au cœur de la forêt, la saison des pluies s'étend de
+abondantes. À Manaus, au coeur de la forêt, la saison des pluies s'étend de
 décembre à mai. De juillet à octobre vient une saison relativement sèche, qui
 reste chaude et humide.
 
