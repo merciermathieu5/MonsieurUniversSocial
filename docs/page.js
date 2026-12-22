@@ -555,4 +555,27 @@
       var b2 = document.querySelector('[data-bascule="classe"]');
       if (b2) { b2.setAttribute("aria-pressed", "false"); b2.lastChild.textContent = " Mode classe"; } }
   });
+
+  // Les interfaces écrivent leurs textes elles-mêmes : build.py ne peut pas y lier la ponctuation
+  // et les unités. On le fait ici, au chargement puis après chaque geste, pour qu'un « : », un
+  // « % » ou « km » ne se retrouve pas seul au début d'une ligne.
+  var ESPACE_LIEE = /(\S) +(?=[:;»%](?:[\s.,)]|$))|(«) +|(av\.) (?=J)|(\d) (?=(?:\d{3}(?!\d)|(?:km|m|cm|ha|MW|kV|TWh|MWh|ans|millions?|milliards?)(?![\wà-ÿ'’])))/g;
+  function lierEspaces(racine) {
+    if (!racine || !document.createTreeWalker) return;
+    var marche = document.createTreeWalker(racine, 4, null), n;
+    while ((n = marche.nextNode())) {
+      var v = n.nodeValue, p = n.parentNode;
+      if (v.indexOf(" ") < 0 || !p || /^(script|style|textarea|option|text|tspan|title)$/i.test(p.nodeName)) continue;
+      var w = v.replace(ESPACE_LIEE, function (m, a, b, c, d) { return (a || b || c || d) + "\u00a0"; });
+      if (w !== v) n.nodeValue = w;
+    }
+  }
+  function interfaces() { return document.querySelectorAll(".texte section[id]"); }
+  window.setTimeout(function () { Array.prototype.forEach.call(interfaces(), lierEspaces); }, 0);
+  ["click", "change"].forEach(function (geste) {
+    document.addEventListener(geste, function (e) {
+      var s = e.target && e.target.closest && e.target.closest(".texte section[id]");
+      if (s) window.setTimeout(function () { lierEspaces(s); }, 30);
+    });
+  });
 })();
