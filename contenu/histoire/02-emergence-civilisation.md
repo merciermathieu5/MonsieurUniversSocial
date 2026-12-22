@@ -18,7 +18,7 @@ concepts:
   - religion
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "02-emergence-civilisation/etendard-ur.jpg"
 # Contenu repris de la page Google Sites d'origine. Les dates, les périodes et
 # les faits n'ont pas été modifiés. Les corrections proposées sont listées dans
 # PROPOSITIONS.md, points 17 à 24, et attendent une validation.

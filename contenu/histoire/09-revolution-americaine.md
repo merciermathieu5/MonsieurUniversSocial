@@ -21,7 +21,7 @@ concepts:
   - Siècle des Lumières
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "09-revolution-americaine/declaration-independance.jpg"
 ---
 
 ## Mise en contexte

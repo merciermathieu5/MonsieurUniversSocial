@@ -21,7 +21,7 @@ concepts:
   - tourisme
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "05-territoire-touristique/rocher-perce.jpg"
 ---
 
 ## Mise en contexte

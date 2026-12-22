@@ -22,7 +22,7 @@ concepts:
   - source d'énergie
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "07-territoire-energetique-quebec/barrage-daniel-johnson.jpg"
 ---
 
 ## Mise en contexte

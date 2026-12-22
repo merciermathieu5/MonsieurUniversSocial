@@ -18,7 +18,7 @@ concepts:
   - réglementation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "13-territoire-protege/iguane-marin.jpg"
 ---
 
 ## Mise en contexte

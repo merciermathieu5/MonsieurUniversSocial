@@ -23,7 +23,7 @@ concepts:
   - urbanisation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "03-ville-patrimoniale/chateau-frontenac.jpg"
 ---
 
 ## Mise en contexte

@@ -21,18 +21,20 @@
 
 <div class="catalogue">
   {% for groupe in groupes %}
-  <section class="famille">
+  <section class="famille groupe--{{ groupe.cle }}" style="--n: {{ groupe.fiches|length }}">
     <h2 class="famille__titre">{{ groupe.titre }}</h2>
     <ul class="cartes">
       {% for f in groupe.fiches %}
       <li class="carte{% if f.vide %} carte--attente{% endif %}">
         <a href="{{ base }}/{{ f.url }}">
+          {% if f.photo %}<img class="carte__photo" src="{{ base }}/medias/vignettes/{{ f.nom }}.jpg" alt="">{% endif %}
+          <span class="carte__rang" aria-hidden="true">{{ f.position or "" }}</span>
           <span class="carte__repere donnee">
             {{ f.epoque or f.periode or f.echelle or '—' }}
           </span>
           <span class="carte__titre">{{ f.titre }}</span>
           {% if f.resume and not f.vide %}
-          <span class="carte__resume">{{ f.resume[:150] }}{% if f.resume|length > 150 %}…{% endif %}</span>
+          <span class="carte__resume">{{ f.resume|abreger }}</span>
           {% endif %}
           {% if f.vide %}<span class="carte__etat">À venir</span>{% endif %}
         </a>

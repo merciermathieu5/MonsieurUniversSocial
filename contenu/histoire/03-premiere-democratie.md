@@ -22,7 +22,7 @@ concepts:
   - régime politique
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "03-premiere-democratie/acropole.jpg"
 ---
 
 ## Mise en contexte

@@ -21,7 +21,7 @@ concepts:
   - urbanisation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "06-essor-urbain/foire-medievale.jpg"
 ---
 
 ## Mise en contexte

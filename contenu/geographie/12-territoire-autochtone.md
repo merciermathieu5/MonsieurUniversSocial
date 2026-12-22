@@ -20,7 +20,7 @@ concepts:
   - revendication
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "12-territoire-autochtone/montagne-nuluujaak.jpg"
 ---
 
 ## Mise en contexte

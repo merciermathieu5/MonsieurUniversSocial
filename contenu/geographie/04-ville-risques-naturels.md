@@ -22,7 +22,7 @@ concepts:
   - urbanisation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "04-ville-risques-naturels/marina-1989.jpg"
 ---
 
 ## Mise en contexte

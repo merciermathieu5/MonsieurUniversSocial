@@ -21,7 +21,7 @@ concepts:
   - urbanisation
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "10-industrialisation/coalbrookdale.jpg"
 ---
 
 ## Mise en contexte

@@ -22,7 +22,7 @@ concepts:
   - ressource
 concepts_valides: true
 statut: brouillon
-image_entete: ""
+image_entete: "09-territoire-industriel/cargo-ecluses.jpg"
 ---
 
 ## Mise en contexte
