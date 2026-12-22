@@ -311,7 +311,7 @@ grands constructeurs américains se sont installés : Ford, General Motors et
 Chrysler, qu'on a appelés les Big Three. Les mines de fer des environs
 expliquent ce choix, tout comme la navigation qui amenait le minerai à bas prix.
 
-### Ce que pèse vraiment l'automobile
+### Le poids économique de l'automobile
 
 L'ensemble de la filière automobile représente environ 1 000 milliards de
 dollars par année pour l'économie américaine, soit près de 5 % du produit

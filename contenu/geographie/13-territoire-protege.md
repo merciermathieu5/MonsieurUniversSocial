@@ -184,7 +184,7 @@ mètres.
 ![Les Galápagos vues par le satellite SPOT](../medias/13-territoire-protege/galapagos-spot.jpg)
 :::
 
-### Une géologie qui explique tout le reste
+### L'origine volcanique des îles
 
 Trois plaques tectoniques majeures se rencontrent au fond de l'océan à cet
 endroit : Nazca, Cocos et Pacifique. C'est ce qui produit le volcanisme et les
@@ -330,7 +330,7 @@ L'idée a mûri lentement, à partir de collections rapportées et comparées.
 2. Pourquoi vingt-quatre ans séparent-ils l'observation de la publication?
 :::
 
-## Protéger, et ce que ça coûte
+## Protéger les Galápagos
 
 ![Des visiteurs gravissent le sentier aménagé de Tagus Cove](../medias/13-territoire-protege/sentier-tagus.jpg)
 
