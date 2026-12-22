@@ -287,6 +287,14 @@ roc, porte le surnom d'escalier du Géant.
 Visite de la centrale Robert-Bourassa en réalité virtuelle
 :::
 
+::: video H3acCAg3MN4
+Visite de la plus grande centrale souterraine du monde
+:::
+
+::: video -xxjKh4H9qU
+L'épopée de la Baie-James
+:::
+
 ### Les ententes avec les nations autochtones
 
 La **Convention de la Baie-James et du Nord québécois**, signée en 1975, est le

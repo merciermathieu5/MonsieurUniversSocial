@@ -429,6 +429,10 @@ qu'une route : elle ouvre un accès, et le déboisement suit de part et d'autre.
 Comment cette route a détruit la forêt amazonienne
 :::
 
+::: video TIy6BbJjfiE
+Amazonie : 60 ans de déforestation
+:::
+
 ::: activite
 Le reportage **[L'Amazonie sur le grill](https://www.dailymotion.com/video/x7npt2t)**,
 d'*Envoyé spécial*, suit la filière du boeuf brésilien depuis les pâturages
@@ -474,6 +478,10 @@ biome amazonien ont été déboisés à ce jour, soit à peu près 17 % du total
 
 ::: video 8ihlk4BBZkw
 Déforestation en Amazonie, causes et conséquences
+:::
+
+::: video WlIQNCSRLOs
+Le soja et la forêt amazonienne, un reportage de 2023
 :::
 
 ::: composant amazonie-deforestation
@@ -533,6 +541,10 @@ serre de 16,7 % en une année, grâce au recul de la déforestation.
 
 ::: video beQwppF8D6Q
 Jair Bolsonaro est-il une menace pour l'Amazonie
+:::
+
+::: video rnLl0J3heWw
+La déforestation recule sous Lula, en 2023
 :::
 
 ::: note

@@ -448,6 +448,10 @@ Source : Communauté métropolitaine de Montréal
 Contrer l'étalement urbain, pourquoi et comment?
 :::
 
+::: video ec7CxdYT6fE
+L'étalement urbain en 30 secondes, par Alloprof
+:::
+
 ### L'étalement urbain et les terres agricoles
 
 Le gouvernement de René Lévesque, porté au pouvoir en 1976, fait adopter la
@@ -689,6 +693,14 @@ collaborative, puis comparer Montréal à une autre métropole d'Amérique du No
 
 ::: video E2EwBec6Wn8
 Une métropole, c'est quoi?
+:::
+
+::: video lHIzs6jPkUU
+Métropole, mégapole ou mégalopole?
+:::
+
+::: video S_SO8rG1G0s
+Les enjeux d'une métropole en deux minutes
 :::
 
 ## Sources

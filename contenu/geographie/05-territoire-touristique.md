@@ -170,6 +170,10 @@ pendant le visionnement.
 Le tourisme de masse
 :::
 
+::: video LmkgyIBCJyo
+L'histoire des congés payés, par Jamy
+:::
+
 ::: questions
 1. Compare le Grand Tour et un voyage dans le Sud aujourd'hui : qui part,
    combien de temps, pour quelle raison?
@@ -445,6 +449,10 @@ peuvent donc pointer dans des directions opposées sans qu'aucun ne soit faux.
 
 ::: video C8KuEucX9Y8
 Le tourisme en Gaspésie
+:::
+
+::: video 2irYkMNHZqg
+L'histoire de la Gaspésie, du rocher Percé à la pêche
 :::
 
 ### Les enjeux du tourisme en Gaspésie

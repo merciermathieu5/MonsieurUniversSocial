@@ -414,7 +414,7 @@ def controler_variables() -> list[str]:
 
 
 CLASSES_EMISES = [
-    "galerie", "illustration", "figure-legende", "credit", "videos-duo", "source-texte", "cartes", "integration",
+    "galerie", "illustration", "figure-legende", "credit", "videos-duo", "videos-duo--trois", "source-texte", "cartes", "integration",
     "encadre", "encadre__titre", "schema", "video", "attente-image",
     "visionneuse", "diapo-barre", "jalon", "entete__ligne",
     "repere-ligne", "entete__bas", "pastilles",
@@ -790,11 +790,12 @@ def controler_construit() -> list[str]:
         return ["docs/ absent : lance build.py avant le vérificateur"]
     for page in sorted(DOCS.rglob("*.html")):
         html = page.read_text(encoding="utf-8")
-        for duo in re.findall(r'<div class="videos-duo">(.*?)</div>', html, re.S):
+        for duo in re.finditer(r'<div class="videos-duo( videos-duo--trois)?">(.*?)</div>', html, re.S):
+            attendu, duo = (3 if duo.group(1) else 2), duo.group(2)
             videos = duo.count('<figure class="video">')
             etranger = ('<figure class="illustration' in duo or "<h2" in duo
                         or "<h3" in duo or '<aside' in duo)
-            if videos != 2 or etranger:
+            if videos != attendu or etranger:
                 soucis.append(
                     f"duo de vidéos difforme ({videos} vidéo(s)"
                     f"{', contenu étranger' if etranger else ''}) : "

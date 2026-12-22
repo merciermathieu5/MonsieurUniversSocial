@@ -446,6 +446,10 @@ représentent les choix impossibles à éviter.
 L'Odyssée racontée
 :::
 
+::: video XuC_5DkSUp8
+Ulysse sur l'île de Calypso, en bande dessinée
+:::
+
 ## La philosophie dans la Grèce antique
 
 La philosophie est née d'un désir de comprendre le monde et de répondre à des

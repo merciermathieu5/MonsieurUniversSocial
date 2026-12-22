@@ -389,6 +389,10 @@ Sud, élu au terme des premières élections ouvertes à tous.
 Nelson Mandela
 :::
 
+::: video F25a9UOo4MQ
+La vie de Nelson Mandela en dessin animé
+:::
+
 ::: activite
 L'émission
 [La vie de Nelson Mandela racontée par Lucie Pagé](https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/370416/audio-fil-du-lundi-19-decembre-2016)
@@ -478,6 +482,10 @@ commence, et elle se terminera en 1945.
 
 ::: video fAfY3U-Z1vo
 De l'Anschluss à l'invasion de la Pologne
+:::
+
+::: video WwII9zODBJc
+Septembre 1938 : les accords de Munich
 :::
 
 ::: questions

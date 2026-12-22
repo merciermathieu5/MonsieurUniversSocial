@@ -151,6 +151,10 @@ Source : Joséfa Lopez et Elisa Bellanger, Le Monde
 Pourquoi s'habiller pollue la planète
 :::
 
+::: video Uj5i1tKYBjY
+L'industrie textile au Bangladesh
+:::
+
 ### Le transport, angle mort de la mondialisation
 
 Plus les usines s'éloignent des consommateurs, plus les marchandises voyagent.

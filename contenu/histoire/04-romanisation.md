@@ -78,6 +78,10 @@ violence que naquit la Ville éternelle, empruntant son nom à son fondateur.
 Naissance de Rome : du mythe à la réalité
 :::
 
+::: video MHumvW0jkDs
+Romulus et Rémus, la légende en bande dessinée
+:::
+
 ::: questions
 1. Quel poète a raconté la fondation légendaire de Rome et dans quelle oeuvre?
 2. Qui sont les parents d'Énée et où se réfugie-t-il après la chute de Troie?
@@ -435,6 +439,10 @@ siècle av. J.-C.
 L'amphithéâtre et les jeux romains
 :::
 
+::: video T61e7o1cgbQ
+Comment le Colisée a-t-il été construit?
+:::
+
 ### Les gladiateurs
 
 ![Des combats de gladiateurs sur la mosaïque de Zliten](../medias/04-romanisation/gladiateurs-zliten.jpg)
@@ -536,6 +544,10 @@ romanisation.
 La romanisation des régions conquises par Rome
 :::
 
+::: video fopbhtunmpM
+Les Romains et les Gaulois, leurs héritages
+:::
+
 ## Les infrastructures romaines
 
 Partout où Rome s'installe, elle bâtit. Quatre constructions suffisent à
@@ -628,6 +640,10 @@ ville. Choisis une partie pour découvrir son rôle.
 
 ::: video aJcnX6cuw3Y
 Le fonctionnement d'un aqueduc romain
+:::
+
+::: video F1WrkGfOYJ8
+Le pont du Gard numérisé en 3D
 :::
 
 ::: questions

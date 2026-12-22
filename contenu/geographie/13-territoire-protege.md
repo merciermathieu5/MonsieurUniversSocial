@@ -243,6 +243,10 @@ Parfois, elle a un nom et une date.
 Les tortues géantes des Galápagos
 :::
 
+::: video rIEw_wt2N0U
+Une nouvelle espèce de tortue géante identifiée
+:::
+
 ::: activite
 Quatre articles pour suivre le destin de ces tortues, du pire au meilleur :
 **[Un policier arrêté pour trafic de 185 tortues des Galapagos](https://www.journaldemontreal.com/2021/03/29/un-policier-arrete-pour-trafic-de-185-tortues-des-galapagos)**,

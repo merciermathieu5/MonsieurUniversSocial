@@ -77,6 +77,10 @@ vont bousculer la vision du monde dominée à l'époque par la chrétienté.
 La Renaissance, vidéo de mise en contexte
 :::
 
+::: video DBYAvpL6Xww
+Renaissance, humanisme et réformes
+:::
+
 ## Situer la Renaissance dans l'espace
 
 ![L'Italie en 1494, morcelée en républiques, en duchés et en royaumes](../medias/07-vision-de-lhomme/carte-italie-1494.png)
@@ -138,6 +142,14 @@ en à peine plus de temps qu'il n'en aurait fallu pour un unique manuscrit.
 
 ::: video SxoIHKyoeZo
 Points de repères : Gutenberg et l'imprimerie
+:::
+
+::: video 2OsIvR30zOQ
+Gutenberg, l'inventeur de l'imprimerie
+:::
+
+::: video lqW6R57V5ms
+La Bible de Gutenberg, par la Bibliothèque nationale de France
 :::
 
 ::: composant imprimerie
@@ -232,6 +244,10 @@ persécutés.
 
 ::: video -crNe2PfOxI
 Le procès de Galilée et la chute des corps
+:::
+
+::: video hvw1dFM_zqs
+Galilée, l'un des pères de l'astronomie moderne
 :::
 
 ::: questions
@@ -593,6 +609,10 @@ s'achèveront qu'avec l'édit de Nantes.
 
 ::: video FHOqUmkRDSE
 Le massacre de la Saint-Barthélemy
+:::
+
+::: video 8Td8QHrW9_I
+Les huit guerres de religion en six minutes
 :::
 
 ### La Contre-Réforme

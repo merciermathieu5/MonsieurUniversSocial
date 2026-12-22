@@ -574,8 +574,9 @@ details.credit > span { display: block; max-width: 34rem; }
   clear: both; display: grid; gap: 1.4rem 1.6rem;
   grid-template-columns: 1fr 1fr; margin: 2rem 0;
 }
+.videos-duo--trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .videos-duo .video { margin: 0; }
-@media (max-width: 52rem) { .videos-duo { grid-template-columns: 1fr; } }
+@media (max-width: 52rem) { .videos-duo, .videos-duo--trois { grid-template-columns: 1fr; } }
 .video figcaption {
   font-family: var(--titre); font-size: .88rem; color: var(--encre-doux);
   margin-top: .6rem; padding-left: .8rem; border-left: 3px solid var(--matiere);

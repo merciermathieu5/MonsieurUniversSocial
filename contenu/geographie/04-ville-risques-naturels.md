@@ -111,6 +111,14 @@ Source : Sécurité publique Canada
 Comment se forme une avalanche
 :::
 
+::: video i_zkX9Ls0H8
+Comment une avalanche se déclenche, par C'est pas sorcier
+:::
+
+::: video o7de4OkDgCw
+Comment se déclenche une avalanche? Un jour, une question
+:::
+
 #### Les inondations
 
 Les inondations résultent généralement de variations naturelles du niveau des
@@ -126,6 +134,14 @@ Source : Sécurité publique Canada et l'Encyclopédie canadienne
 
 ::: video g93K8hE0pP8
 Comment se produit une inondation
+:::
+
+::: video ihRLUzsA0Nk
+Crue, décrue et surcote
+:::
+
+::: video eujWfw18Gn4
+Tout savoir sur les inondations
 :::
 
 #### Les ouragans
@@ -144,6 +160,14 @@ Source : Sécurité publique Canada
 
 ::: video xDOXD7eJB2s
 Comment naît un ouragan
+:::
+
+::: video 9F5TCB-3u1I
+Comment les cyclones se forment, par C'est pas sorcier
+:::
+
+::: video azY4A3JIG94
+Les ouragans
 :::
 
 #### Les tremblements de terre
@@ -342,6 +366,10 @@ Source : U.S. Geological Survey et California Geological Survey
 
 ::: video 4ERvsmnTb6w
 Le séisme de 1989
+:::
+
+::: video viE_yQNFvhM
+Le séisme de 1989 et la Série mondiale, en anglais
 :::
 
 #### Comparer les deux séismes

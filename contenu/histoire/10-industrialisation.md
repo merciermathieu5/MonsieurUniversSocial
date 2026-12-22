@@ -192,6 +192,10 @@ Observe où entre la vapeur, puis où se fait le refroidissement.
 Le fonctionnement de la mule-jenny de Samuel Crompton
 :::
 
+::: video UY2_j4W1Ad8
+L'invention de la machine à vapeur
+:::
+
 ### L'abondance du charbon
 
 ![Une hurrier tire une berline de charbon, gravure de 1853](../medias/10-industrialisation/mine-hurrier.jpg)
@@ -416,6 +420,10 @@ pas sain et qui contribue à augmenter la mortalité ouvrière.
 Un extrait des Temps modernes, de Charlie Chaplin
 :::
 
+::: video horDkXXt-QU
+Bourgeois et ouvriers au 19e siècle
+:::
+
 ::: activite
 Le village de Saltaire, près de Bradford, est un quartier ouvrier construit par
 un patron pour ses employés. Il est aujourd'hui classé au patrimoine mondial.
@@ -622,6 +630,10 @@ suffisants pour qu'ils consomment les produits qu'ils avaient eux-mêmes fabriqu
 
 ::: video YXQfABp9a3E
 Le fordisme expliqué
+:::
+
+::: video V30kba6pNKs
+Les 100 ans de la chaîne de montage
 :::
 
 ::: questions
