@@ -162,7 +162,7 @@ Source : l'Encyclopédie canadienne
    d'un terrain aujourd'hui.
 :::
 
-## Deux façons d'avoir découpé les terres
+## Le rang et le canton
 
 ![Les seigneuries du Bas-Canada](../medias/10-territoire-agricole-national/seigneuries-bas-canada.jpg)
 
@@ -451,7 +451,7 @@ de la Californie. La **vallée
 de San Joaquin**, au sud, était surtout marécageuse avant d'être asséchée par des
 canaux; on y produit des amandes, des agrumes et du raisin.
 
-### Un climat qui ne devrait pas permettre tout ça
+### Le climat de la Californie
 
 ![Le climat californien et la Sierra Nevada](../medias/10-territoire-agricole-national/schema-climat-californie.jpg)
 
