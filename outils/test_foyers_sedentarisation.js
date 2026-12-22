@@ -137,10 +137,12 @@ const eNg = un('.fsd__etiq[data-foyer="ng"]');
 verifier("gros plan : chaque étiquette se rapproche de sa zone et garde sa distance à l'écran",
   etiqs.every(placee) && echelle() < 0.3 && Math.abs(pos(eNg)[1] - ancre(eNg)[1]) < Math.abs(decal(eNg)[1]) * 0.3, `${pos(eNg)} · échelle ${echelle().toFixed(3)}`);
 verifier("les lignes d'une étiquette suivent son déplacement", tous("tspan", eNg).length === 2 && tous("tspan", eNg).every((s) => s.getAttribute("x") === eNg.getAttribute("x")));
-clic(un('.fsd__bouton[data-foyer="croissant"]'));
 const rognee = (c) => un(`.fsd__etiq[data-foyer="${c}"]`).classList.contains("est-rogne");
+clic(un('.fsd__bouton[data-foyer="meso"]'));
+const tientMeso = !rognee("ena") && rognee("chine");
+clic(un('.fsd__bouton[data-foyer="croissant"]'));
 verifier("gros plan : une étiquette pâle coupée par le bord est cachée, une étiquette qui tient reste",
-  rognee("meso") && rognee("chine") && !rognee("afrique") && !rognee("croissant"), ["meso", "chine", "afrique", "croissant"].map((c) => c + " " + rognee(c)).join(", "));
+  rognee("meso") && rognee("chine") && rognee("afrique") && !rognee("croissant") && tientMeso, ["meso", "chine", "afrique", "croissant"].map((c) => c + " " + rognee(c)).join(", "));
 const eCr = un('.fsd__etiq[data-foyer="croissant"]'), eAf = un('.fsd__etiq[data-foyer="afrique"]');
 eCr.setAttribute("data-essai-large", "");
 eAf.setAttribute("data-essai-large", "");

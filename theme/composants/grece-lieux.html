@@ -93,7 +93,7 @@ html[data-sombre="on"] .gra .gra__titre { color: var(--encre); }
 html[data-sombre="on"] .gra .gra__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .gra__vue[aria-pressed="true"] { color: #10171F; }
 body[data-classe="on"] .gra__credits, body[data-classe="on"] .gra .gra__note { display: none; }
-@media (max-width: 40rem) { .gra__point { width: 1.45rem; height: 1.45rem; margin: -.72rem 0 0 -.72rem; font-size: .75rem; } .gra .gra__carte-titre { font-size: .75rem; } .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra__groupe { grid-template-columns: minmax(0, 1fr); gap: .3rem; } .gra .gra__groupe-nom { padding-top: 0; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .75rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
+@media (max-width: 40rem) { .gra__point { width: 1.45rem; height: 1.45rem; margin: -.72rem 0 0 -.72rem; font-size: .75rem; } .gra:not(.est-plein-ecran) .gra__carte-titre { display: none; } .gra__vues { padding-left: .8rem; padding-right: .8rem; } .gra__groupe { grid-template-columns: minmax(0, 1fr); gap: .3rem; } .gra .gra__groupe-nom { padding-top: 0; } .gra .gra__pied { padding: .7rem .8rem .8rem; } .gra__repere { top: .45rem; font-size: .75rem; } .gra__repere--avant { left: .45rem; } .gra__repere--apres { right: .45rem; } }
 @media print { .gra__vues, .gra__point { display: none; } .gra__scene { cursor: auto; } }
 </style>
 <header class="gra__entete">

@@ -36,7 +36,7 @@ html[data-sombre="on"] .act .act__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .act .act__titre { color: var(--encre); }
 html[data-sombre="on"] .act__compte { color: var(--encre-pale); }
 html[data-sombre="on"] .act .act__bouton { background: #B04C5A; border-color: #B04C5A; color: #fff; }
-@media (max-width: 40rem) { .act__grille { padding: .85rem; } .act__etiquette { flex-basis: 100%; } }
+@media (max-width: 40rem) { .act__grille { padding: .85rem; } .act__etiquette { flex-basis: 100%; } .act__reglages { grid-template-columns: minmax(0, 1fr); } .act__menu { min-width: 0; max-width: 100%; } .act__recherche { min-width: 0; } }
 @media print { .act__reglages { display: none; } .act__grille { grid-template-columns: repeat(2, 1fr); } .act__carte { page-break-inside: avoid; } }
 </style>
 <div class="act__entete">
