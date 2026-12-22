@@ -456,7 +456,7 @@ def lier_nombres(html: str) -> str:
 
 
 PONCTUATION_LIEE = re.compile(
-    r"(?<=\S)[ \n]+(?=[:;»%](?:[\s.,)<]|$))|(?<=«)[ \n]+|(?<=\bav\.)[ \n](?=J)"
+    r"(?<=\S)[ \n]+(?=[:;»%·](?:[\s.,)<]|$))|(?<=«)[ \n]+|(?<=\bav\.)[ \n](?=J)"
     r"|(?<=\d)[ \n](?=(?:km|m|cm|ha|MW|kV|TWh|MWh|ans|millions?|milliards?)(?![\w'’]))")
 
 

@@ -1,6 +1,6 @@
 <section class="fsd" id="foyers-sedentarisation" data-reinitialiser aria-label="Carte interactive : les premiers foyers d'agriculture dans le monde">
 <style>
-.fsd { --k: 1; --fsd-mer: #C7DCEE; --fsd-terre: #F4EEE2; --fsd-cote: #7C9FC0; --fsd-fleuve: #2A68A3; --fsd-foyer: #B5452E; --fsd-foyer-fonce: #7E2A1B; --fsd-fleche: #4A3F35; --fsd-halo: #F4EEE2; --fsd-ligne: rgba(42, 104, 163, .38); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: fsd / inline-size; }
+.fsd { --k: 1; --fsd-mer: #C7DCEE; --fsd-terre: #F4EEE2; --fsd-cote: #7C9FC0; --fsd-fleuve: #2A68A3; --fsd-foyer: #B5452E; --fsd-foyer-fonce: #7E2A1B; --fsd-fleche: #4A3F35; --fsd-halo: #F4EEE2; --fsd-ligne: rgba(42, 104, 163, .38); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: fsd / inline-size; }
 html[data-sombre="on"] .fsd { --fsd-mer: #17324A; --fsd-terre: #2C3642; --fsd-cote: #4E6E8E; --fsd-fleuve: #6AAAE4; --fsd-foyer: #F0907F; --fsd-foyer-fonce: #F8C2B6; --fsd-fleche: #D9CDB8; --fsd-halo: #2C3642; --fsd-ligne: rgba(106, 170, 228, .32); }
 .fsd ul, .fsd ol { list-style: none; margin: 0; padding: 0; }
 .fsd ul > li::before, .fsd ol > li::before { content: none; display: none; }
@@ -60,7 +60,7 @@ html[data-sombre="on"] .fsd .fsd__consigne { color: var(--encre-pale); }
 .fsd__ville { pointer-events: none; }
 .fsd__ville circle { r: calc(var(--k) * 3.2px); fill: var(--encre); stroke: var(--fsd-halo); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
 .fsd__ville-nom { font-family: var(--titre); font-weight: 600; font-size: calc(var(--k) * 13px); fill: var(--encre); paint-order: stroke; stroke: var(--fsd-halo); stroke-width: calc(var(--k) * 3.2px); stroke-linejoin: round; }
-.fsd__retour, .fsd__replier { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.fsd__retour, .fsd__replier { position: absolute; top: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .fsd__retour { left: .65rem; }
 .fsd__replier { right: .65rem; }
 .fsd__retour:hover, .fsd__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
@@ -73,7 +73,7 @@ html[data-sombre="on"] .fsd .fsd__consigne { color: var(--encre-pale); }
 .fsd__temps-bornes { display: flex; justify-content: space-between; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); }
 .fsd .fsd__temps-sortie { font-family: var(--titre); font-weight: 700; font-size: .9rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .fsd__choix { display: flex; flex-wrap: wrap; gap: .4rem; padding: .85rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.fsd__bouton { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s, opacity .2s; }
+.fsd__bouton { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s, opacity .2s; }
 .fsd__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .fsd__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .fsd__bouton[aria-pressed="true"] { color: #10171F; }
@@ -86,11 +86,11 @@ html[data-sombre="on"] .fsd__bouton[aria-pressed="true"] { color: #10171F; }
 .fsd__panneau + .fsd__panneau { margin-top: 1.4rem; }
 .fsd.est-pret .fsd__panneau + .fsd__panneau { margin-top: 0; }
 .fsd__colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
-.fsd__fiche { background: var(--surface-2); border-left: 3px solid var(--fsd-foyer); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.fsd__panneau--accueil .fsd__fiche { border-left-color: var(--matiere); }
+.fsd__fiche { background: var(--surface-2); border-top: 3px solid var(--fsd-foyer); border-radius: 0; padding: .95rem 1.15rem; }
+.fsd__panneau--accueil .fsd__fiche { border-top-color: var(--matiere); }
 .fsd .fsd__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .fsd .fsd__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
-.fsd .fsd__debut { display: inline-block; font-family: var(--titre); font-weight: 700; font-size: .82rem; color: var(--fsd-foyer-fonce); border: 1px solid var(--fsd-foyer); border-radius: 100px; padding: .1rem .65rem; margin-bottom: .6rem; }
+.fsd .fsd__debut { display: inline-block; font-family: var(--titre); font-weight: 700; font-size: .82rem; color: var(--fsd-foyer-fonce); border: 1px solid var(--fsd-foyer); border-radius: 0; padding: .1rem .65rem; margin-bottom: .6rem; }
 .fsd .fsd__detail { display: block; margin: 0; font-size: .97rem; line-height: 1.6; }
 .fsd__donnees { display: grid; grid-template-columns: auto 1fr; gap: .4rem .9rem; margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--trait); }
 .fsd__donnee { display: contents; }
@@ -98,7 +98,7 @@ html[data-sombre="on"] .fsd__bouton[aria-pressed="true"] { color: #10171F; }
 .fsd .fsd__donnee-val { font-family: var(--titre); font-weight: 600; font-size: .92rem; line-height: 1.4; color: var(--encre); }
 .fsd .fsd__diffusion { display: block; margin-top: .85rem; font-size: .94rem; line-height: 1.55; }
 .fsd .fsd__diffusion-nom { font-family: var(--titre); font-weight: 700; color: var(--matiere-fonce); margin-right: .25rem; }
-.fsd .fsd__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.fsd .fsd__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .fsd .fsd__auj strong { color: var(--matiere-fonce); }
 .fsd .fsd__sources-foyer { margin: .65rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; color: var(--encre-pale); }
 .fsd .fsd__source { margin: 0; padding: .55rem 1.4rem .8rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); border-top: 1px solid var(--trait); }
@@ -114,14 +114,14 @@ html[data-sombre="on"] .fsd .fsd__role, html[data-sombre="on"] .fsd .fsd__auj st
 .fsd__frise-ligne:hover { background: var(--matiere-voile); }
 .fsd__frise-ligne.est-futur { opacity: .6; }
 .fsd .fsd__frise-nom { font-family: var(--titre); font-weight: 600; font-size: .86rem; line-height: 1.25; color: var(--encre); }
-.fsd__frise-piste { position: relative; height: .75rem; background: var(--surface-2); border-radius: 100px; }
+.fsd__frise-piste { position: relative; height: .75rem; background: var(--surface-2); border-radius: 0; }
 .fsd__frise-piste::after { content: ""; position: absolute; top: -.3rem; bottom: -.3rem; left: var(--pos); width: 2px; margin-left: -1px; background: var(--signal); }
-.fsd__frise-barre { position: absolute; top: 0; bottom: 0; right: 0; background: var(--fsd-foyer); border-radius: 100px 0 0 100px; }
+.fsd__frise-barre { position: absolute; top: 0; bottom: 0; right: 0; background: var(--fsd-foyer); border-radius: 0; }
 .fsd__frise-incertain { position: absolute; top: .22rem; height: .31rem; background: repeating-linear-gradient(90deg, var(--fsd-foyer) 0 4px, transparent 4px 7px); }
 .fsd .fsd__frise-date { font-family: var(--donnee); font-size: .75rem; text-align: right; color: var(--encre-doux); white-space: nowrap; }
 .fsd .fsd__frise-legende { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; margin-top: .65rem; padding-top: .55rem; border-top: 1px solid var(--trait); font-size: .82rem; line-height: 1.4; color: var(--encre-doux); }
 .fsd__frise-legende span { display: inline-flex; align-items: center; gap: .4rem; }
-.fsd__echantillon { display: inline-block; width: 1.7rem; height: .7rem; border-radius: 100px 0 0 100px; background: var(--fsd-foyer); }
+.fsd__echantillon { display: inline-block; width: 1.7rem; height: .7rem; border-radius: 0; background: var(--fsd-foyer); }
 .fsd__echantillon--incertain { height: .31rem; border-radius: 0; background: repeating-linear-gradient(90deg, var(--fsd-foyer) 0 4px, transparent 4px 7px); }
 .fsd__echantillon--curseur { width: 2px; height: 1rem; border-radius: 0; background: var(--signal); }
 @container fsd (max-width: 40rem) {

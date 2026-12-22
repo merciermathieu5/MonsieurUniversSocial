@@ -1,6 +1,6 @@
 <section class="av" id="amazonie-voies" aria-label="Situer les voies de protection de l'Amazonie entre protéger et exploiter">
 <style>
-.av { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.av { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .av .av__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .av .av__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .av .av__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
@@ -22,17 +22,17 @@
 .av .av__cran:focus-visible { outline: 3px solid var(--matiere); outline-offset: 2px; }
 .av .av__cran[aria-checked="true"] { background: var(--encre); border-color: var(--encre); }
 .av .av__cran.est-repere::after { content: ""; position: absolute; inset: -7px; border: 2px dashed var(--matiere-fonce); border-radius: 50%; }
-.av .av__lecture { grid-column: 2; margin: .5rem 0 0; padding: .6rem .85rem; border-left: 3px solid var(--matiere); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; font-size: .9rem; line-height: 1.55; color: var(--encre); }
+.av .av__lecture { grid-column: 2; margin: .5rem 0 0; padding: .6rem .85rem; border-left: 3px solid var(--matiere); background: var(--surface-2); border-radius: 0; font-size: .9rem; line-height: 1.55; color: var(--encre); }
 .av .av__lecture[hidden] { display: none; }
 .av .av__ecart { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-doux); margin-bottom: .2rem; }
 .av .av__barre { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--trait); }
 .av .av__progres { margin: 0; font-family: var(--donnee); font-size: .75rem; color: var(--encre-doux); }
-.av .av__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; line-height: 1.25; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.av .av__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; line-height: 1.25; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem 1rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .av .av__bouton:hover:not(:disabled) { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .av .av__bouton--plein { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .av .av__bouton--plein:hover:not(:disabled) { color: #fff; background: var(--matiere-fonce); }
 .av .av__bouton:disabled { opacity: .5; cursor: default; }
-.av .av__bilan { margin: 1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.6; }
+.av .av__bilan { margin: 1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.6; }
 .av .av__bilan[hidden] { display: none; }
 .av .av__bilan strong { color: var(--matiere-fonce); }
 html[data-sombre="on"] .av .av__entete { background: var(--matiere-voile); }

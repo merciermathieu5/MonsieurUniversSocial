@@ -1,6 +1,6 @@
 <section class="qec" id="qui-est-citoyen" aria-label="Interface : qui est citoyen à Athènes? La population filtrée par les critères de citoyenneté, puis comparée au Québec">
 <style>
-.qec { --qec-neutre: #B3BCC2; --qec-neutre-trait: #6E7B85; --qec-fantome: #EEF0EB; --qec-fantome-trait: #B9C1B4; --qec-droit: #5F82AD; --qec-vote: #22374F; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: qec / inline-size; }
+.qec { --qec-neutre: #B3BCC2; --qec-neutre-trait: #6E7B85; --qec-fantome: #EEF0EB; --qec-fantome-trait: #B9C1B4; --qec-droit: #5F82AD; --qec-vote: #22374F; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: qec / inline-size; }
 html[data-sombre="on"] .qec { --qec-neutre: #4A5663; --qec-neutre-trait: #8B98A3; --qec-fantome: #1C2631; --qec-fantome-trait: #3A4756; --qec-droit: #5577A0; --qec-vote: #A9C8EA; }
 .qec ul, .qec ol { list-style: none; margin: 0; padding: 0; }
 .qec li { margin: 0; padding: 0; }
@@ -35,19 +35,19 @@ html[data-sombre="on"] .qec__compte strong { color: var(--encre); }
 .qec .qec__echelle { font-family: var(--donnee); font-size: .75rem; letter-spacing: .04em; color: var(--encre-doux); text-align: center; }
 .qec__nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; margin-top: .2rem; }
 .qec__precedent, .qec__suivant, .qec__replier, .qec__etape { font-family: var(--titre); font-weight: 600; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
-.qec__precedent, .qec__suivant { font-size: .9rem; border-radius: 100px; padding: .5rem 1.15rem; border: 1px solid var(--trait); background: var(--surface); color: var(--encre-doux); }
+.qec__precedent, .qec__suivant { font-size: .9rem; border-radius: 0; padding: .5rem 1.15rem; border: 1px solid var(--trait); background: var(--surface); color: var(--encre-doux); }
 .qec__precedent:hover:not(:disabled) { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .qec__precedent:disabled { opacity: .45; cursor: default; }
 .qec__suivant { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .qec__suivant:hover { background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .qec__suivant { color: #10171F; }
-.qec__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; }
+.qec__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; }
 .qec__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .qec:not(.est-plein-ecran) .qec__replier { display: none; }
 .qec__cote { padding: 1.1rem 1.3rem 1.3rem; border-top: 1px solid var(--trait); }
 .qec .qec__etapes { display: flex; flex-wrap: wrap; gap: .3rem .35rem; align-items: center; margin-bottom: 1.1rem; }
 .qec .qec__groupe { flex: 0 0 100%; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-top: .25rem; }
-.qec__etape { display: inline-flex; align-items: center; gap: .4rem; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .22rem .65rem .22rem .25rem; }
+.qec__etape { display: inline-flex; align-items: center; gap: .4rem; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .22rem .65rem .22rem .25rem; }
 .qec__etape:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .qec__num { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; font-family: var(--donnee); font-size: .75rem; background: var(--surface-2); border: 1px solid var(--trait); }
 .qec__etape.est-passe .qec__num { background: var(--matiere-voile); border-color: var(--matiere); }
@@ -58,7 +58,7 @@ html[data-sombre="on"] .qec__etape[aria-current="step"] .qec__num { color: #1017
 .qec .qec__titre-etape { font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.3; color: var(--matiere-fonce); margin-bottom: .5rem; }
 html[data-sombre="on"] .qec .qec__titre-etape { color: var(--encre); }
 .qec .qec__explication { font-size: .97rem; line-height: 1.62; }
-.qec .qec__et-toi { margin-top: .8rem; padding: .75rem 1rem; border-radius: var(--rayon); background: var(--matiere-voile); font-size: .95rem; line-height: 1.55; }
+.qec .qec__et-toi { margin-top: .8rem; padding: .75rem 1rem; border-radius: 0; background: var(--matiere-voile); font-size: .95rem; line-height: 1.55; }
 .qec__et-toi strong { font-family: var(--titre); }
 .qec .qec__bilan { margin-top: 1.1rem; border-top: 1px solid var(--trait); }
 .qec__ligne { display: grid; grid-template-columns: 1.2rem 3.1rem minmax(0, 1fr) auto; align-items: center; gap: .5rem; padding: .45rem 0; border-bottom: 1px solid var(--trait); font-family: var(--titre); font-size: .86rem; line-height: 1.3; }

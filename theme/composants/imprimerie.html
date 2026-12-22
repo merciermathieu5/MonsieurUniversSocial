@@ -1,6 +1,6 @@
 <section class="imp" id="imprimerie" data-reinitialiser aria-label="Carte interactive : la diffusion de l'imprimerie en Europe, de 1450 à 1500">
 <style>
-.imp { --imp-mer: #DCE6EE; --imp-terre: #FAF8F3; --imp-cote: #8DA2B5; --imp-fleuve: #9DBBD4; --imp-mont: #EFE6D3; --imp-halo: #FAF8F3; --imp-region: #6B7884; --imp-eau: #5B7D99; --imp-d1: #7A1F3D; --imp-d2: #B4461B; --imp-d3: #22557F; --imp-d4: #4F6B1E; --imp-sur: #fff; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: imp / inline-size; }
+.imp { --imp-mer: #DCE6EE; --imp-terre: #FAF8F3; --imp-cote: #8DA2B5; --imp-fleuve: #9DBBD4; --imp-mont: #EFE6D3; --imp-halo: #FAF8F3; --imp-region: #6B7884; --imp-eau: #5B7D99; --imp-d1: #7A1F3D; --imp-d2: #B4461B; --imp-d3: #22557F; --imp-d4: #4F6B1E; --imp-sur: #fff; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: imp / inline-size; }
 html[data-sombre="on"] .imp { --imp-mer: #13202D; --imp-terre: #2A3440; --imp-cote: #56708D; --imp-fleuve: #3D5F80; --imp-mont: #333C47; --imp-halo: #2A3440; --imp-region: #9AA6B0; --imp-eau: #8BA9C4; --imp-d1: #F08AA8; --imp-d2: #F2A06B; --imp-d3: #8FB4DC; --imp-d4: #A9CF7A; --imp-sur: #10171F; }
 .imp ul, .imp ol { list-style: none; margin: 0; padding: 0; }
 .imp li { margin: 0; padding: 0; }
@@ -45,10 +45,10 @@ html[data-sombre="on"] .imp .imp__consigne { color: var(--encre-pale); }
 .imp__nom.est-cache { display: none; }
 .imp__nom.est-choisi { font-weight: 800; }
 .imp__nom--mayence { font-weight: 800; }
-.imp .imp__compteur { position: absolute; top: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .4rem .75rem; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--trait); font-family: var(--titre); font-size: .8rem; line-height: 1.25; color: var(--encre-doux); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.imp .imp__compteur { position: absolute; top: .65rem; left: .65rem; z-index: 1; margin: 0; padding: .4rem .75rem; border-radius: 0; background: var(--surface); border: 1px solid var(--trait); font-family: var(--titre); font-size: .8rem; line-height: 1.25; color: var(--encre-doux); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .imp__compteur strong { display: block; font-family: var(--donnee); font-weight: 600; font-size: 1.35rem; line-height: 1.1; color: var(--matiere-fonce); }
 html[data-sombre="on"] .imp__compteur strong { color: var(--encre); }
-.imp__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.imp__replier { position: absolute; top: .65rem; right: .65rem; z-index: 2; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .imp__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .imp:not(.est-plein-ecran) .imp__replier { display: none; }
 .imp .imp__temps { display: flex; align-items: center; gap: .9rem; padding: .85rem 1.2rem .2rem; }
@@ -58,10 +58,10 @@ html[data-sombre="on"] .imp__compteur strong { color: var(--encre); }
 html[data-sombre="on"] .imp__jouer { color: #10171F; }
 .imp__glissiere { --pouce: 1.15rem; position: relative; flex: 1; min-width: 0; }
 .imp__curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 1.6rem; margin: 0; background: transparent; cursor: pointer; }
-.imp__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 4px; }
-.imp__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
-.imp__curseur::-moz-range-track { height: .4rem; border-radius: 1rem; background: var(--trait); }
-.imp__curseur::-moz-range-progress { height: .4rem; border-radius: 1rem; background: var(--matiere); }
+.imp__curseur:focus-visible { outline: 2px solid var(--matiere); outline-offset: 4px; border-radius: 0; }
+.imp__curseur::-webkit-slider-runnable-track { height: .4rem; border-radius: 0; background: linear-gradient(to right, var(--matiere) var(--p, 0%), var(--trait) var(--p, 0%)); }
+.imp__curseur::-moz-range-track { height: .4rem; border-radius: 0; background: var(--trait); }
+.imp__curseur::-moz-range-progress { height: .4rem; border-radius: 0; background: var(--matiere); }
 .imp__curseur::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: var(--pouce); height: var(--pouce); margin-top: calc((.4rem - var(--pouce)) / 2); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .imp__curseur::-moz-range-thumb { box-sizing: border-box; width: var(--pouce); height: var(--pouce); border-radius: 50%; background: var(--signal); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .imp__axe { position: relative; height: 1.2rem; }
@@ -81,7 +81,7 @@ html[data-sombre="on"] .imp .imp__evenement strong { color: var(--encre); }
 .imp__lecture { border-top: 1px solid var(--trait); background: var(--surface); }
 .imp__lecture-interieur { display: flex; flex-direction: column; }
 .imp .imp__onglets { display: flex; gap: .2rem; padding: .55rem 1.2rem 0; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.imp__onglet { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .8rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: var(--rayon) var(--rayon) 0 0; background: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
+.imp__onglet { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 0 -1px; padding: .5rem .8rem .55rem; border: 1px solid transparent; border-bottom: 0; border-radius: 0; background: none; font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); cursor: pointer; }
 .imp__onglet:hover { color: var(--matiere-fonce); }
 .imp__onglet[aria-selected="true"] { color: var(--matiere-fonce); background: var(--surface); border-color: var(--trait); box-shadow: inset 0 3px 0 var(--matiere); }
 .imp__onglet[data-vue="ville"][aria-selected="true"] { box-shadow: inset 0 3px 0 var(--signal); }
@@ -93,18 +93,18 @@ html[data-sombre="on"] .imp__onglet[aria-selected="true"] { color: var(--encre);
 html[data-sombre="on"] .imp .imp__intertitre { color: var(--encre); }
 .imp .imp__paragraphe { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
 .imp .imp__paragraphe--note { font-size: .88rem; color: var(--encre-doux); }
-.imp .imp__badge { display: inline-block; margin: 0 0 .6rem; padding: .22rem .75rem; border-radius: 100px; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: var(--imp-sur); background: var(--c); }
+.imp .imp__badge { display: inline-block; margin: 0 0 .6rem; padding: .22rem .75rem; border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: .75rem; color: var(--imp-sur); background: var(--c); }
 .imp .imp__infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .5rem 1.2rem; margin: .2rem 0 .8rem; }
 .imp .imp__infos dt { margin: 0 0 .1rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp .imp__infos dd { font-family: var(--titre); font-weight: 500; font-size: .9rem; line-height: 1.35; }
 .imp .imp__groupe { margin: .9rem 0 0; }
 .imp .imp__groupe-nom { display: flex; align-items: center; gap: .45rem; margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp__puces { display: flex; flex-wrap: wrap; gap: .35rem; }
-.imp__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-left: 4px solid var(--c); border-radius: 100px; min-height: 2rem; padding: .28rem .75rem .28rem .6rem; cursor: pointer; }
+.imp__puce { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-left: 4px solid var(--c); border-radius: 0; min-height: 2rem; padding: .28rem .75rem .28rem .6rem; cursor: pointer; }
 .imp__puce:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .imp__puce.est-futur { border-style: dashed; border-left-style: solid; color: var(--encre-pale); background: transparent; }
 .imp__puce[aria-pressed="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--signal); border-left-color: var(--c); }
-.imp .imp__atoi { margin-top: 1rem; padding: .8rem 1rem .9rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
+.imp .imp__atoi { margin-top: 1rem; padding: .8rem 1rem .9rem; border: 1px solid var(--trait); border-radius: 0; }
 .imp .imp__atoi-titre { display: block; margin-bottom: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .imp .imp__question { margin: .55rem 0 0; font-size: .93rem; line-height: 1.5; }
 .imp .imp__question:first-of-type { margin-top: 0; }
@@ -112,7 +112,7 @@ html[data-sombre="on"] .imp .imp__intertitre { color: var(--encre); }
 html[data-sombre="on"] .imp__voir { color: var(--encre); }
 .imp .imp__piste { margin-top: .3rem; padding: .45rem .7rem; border-left: 3px solid var(--matiere); background: var(--surface-2); font-size: .9rem; line-height: 1.5; }
 .imp .imp__chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .6rem; margin: .3rem 0 .9rem; }
-.imp .imp__chiffre { padding: .65rem .8rem; border-radius: var(--rayon); background: var(--surface-2); }
+.imp .imp__chiffre { padding: .65rem .8rem; border-radius: 0; background: var(--surface-2); }
 .imp .imp__chiffre dt { font-family: var(--donnee); font-weight: 600; font-size: 1.15rem; line-height: 1.2; color: var(--matiere-fonce); }
 html[data-sombre="on"] .imp .imp__chiffre dt { color: var(--encre); }
 .imp .imp__chiffre dd { margin-top: .2rem; font-family: var(--titre); font-size: .84rem; line-height: 1.35; color: var(--encre-doux); }

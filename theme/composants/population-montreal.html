@@ -1,6 +1,6 @@
 <section class="mpo" id="population-montreal" data-reinitialiser aria-label="Graphiques interactifs&nbsp;: la population de Montréal depuis 1961 et sa diversité">
 <style>
-.mpo { --mpo-s1: #2a78d6; --mpo-s2: #eb6834; --mpo-s3: #1baf7a; --mpo-s4: #eda100; --mpo-s1-pale: #86b6ef; --mpo-sur-fonce: #ffffff; --mpo-sur-clair: #0b0b0b; --mpo-coupure: rgba(26, 37, 48, .06); --mpo-ombre: 0 2px 8px rgba(20, 30, 40, .14); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: mpo / inline-size; }
+.mpo { --mpo-s1: #2a78d6; --mpo-s2: #eb6834; --mpo-s3: #1baf7a; --mpo-s4: #eda100; --mpo-s1-pale: #86b6ef; --mpo-sur-fonce: #ffffff; --mpo-sur-clair: #0b0b0b; --mpo-coupure: rgba(26, 37, 48, .06); --mpo-ombre: 0 2px 8px rgba(20, 30, 40, .14); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: mpo / inline-size; }
 html[data-sombre="on"] .mpo { --mpo-s1: #3987e5; --mpo-s2: #d95926; --mpo-s3: #199e70; --mpo-s4: #c98500; --mpo-s1-pale: #184f95; --mpo-coupure: rgba(255, 255, 255, .06); --mpo-ombre: 0 2px 10px rgba(0, 0, 0, .45); }
 .mpo .mpo__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .mpo .mpo__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -15,11 +15,11 @@ html[data-sombre="on"] .mpo .mpo__consigne { color: var(--encre-pale); }
 .mpo .mpo__barre { padding: .6rem 1.2rem .7rem; border-bottom: 1px solid var(--trait); }
 .mpo .mpo__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .mpo .mpo__segments, .mpo .mpo__annees { display: flex; flex-wrap: wrap; gap: .3rem; }
-.mpo .mpo__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .85rem; cursor: pointer; }
+.mpo .mpo__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .85rem; cursor: pointer; }
 .mpo .mpo__segment:hover { background: var(--matiere-voile); }
 .mpo .mpo__segment[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .mpo .mpo__segment[aria-pressed="true"] { color: #10171F; background: var(--matiere); border-color: var(--matiere); }
-.mpo .mpo__annee { font-family: var(--donnee); font-weight: 600; font-size: .75rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .28rem .5rem; cursor: pointer; font-variant-numeric: tabular-nums; }
+.mpo .mpo__annee { font-family: var(--donnee); font-weight: 600; font-size: .75rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .28rem .5rem; cursor: pointer; font-variant-numeric: tabular-nums; }
 .mpo .mpo__annee:hover { background: var(--matiere-voile); }
 .mpo .mpo__annee[aria-pressed="true"] { color: var(--encre); border-color: var(--signal); box-shadow: inset 0 -3px 0 var(--signal); }
 .mpo button:focus-visible, .mpo summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
@@ -53,23 +53,23 @@ html[data-sombre="on"] .mpo .mpo__segment[aria-pressed="true"] { color: #10171F;
 .mpo__svg .mpo__valeur.est-choisie { fill: var(--encre); font-weight: 700; }
 .mpo__svg .mpo__etiquette-x.est-choisie { fill: var(--encre); font-weight: 700; }
 .mpo__svg .mpo__cible { fill: transparent; cursor: pointer; }
-.mpo .mpo__bulle { position: absolute; z-index: 3; min-width: 9rem; max-width: 15rem; padding: .45rem .6rem; background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: var(--mpo-ombre); pointer-events: none; font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre-doux); }
+.mpo .mpo__bulle { position: absolute; z-index: 3; min-width: 9rem; max-width: 15rem; padding: .45rem .6rem; background: var(--surface); border: 1px solid var(--trait); border-radius: 0; box-shadow: var(--mpo-ombre); pointer-events: none; font-family: var(--titre); font-size: .78rem; line-height: 1.35; color: var(--encre-doux); }
 .mpo .mpo__bulle[hidden] { display: none; }
 .mpo .mpo__bulle-titre { display: block; margin: 0 0 .2rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); }
 .mpo .mpo__bulle-ligne { display: flex; align-items: center; gap: .4rem; }
 .mpo .mpo__bulle-ligne strong { color: var(--encre); font-weight: 700; font-variant-numeric: tabular-nums; }
-.mpo .mpo__trait { display: inline-block; width: .9rem; height: 2px; border-radius: 2px; flex: none; }
+.mpo .mpo__trait { display: inline-block; width: .9rem; height: 2px; border-radius: 0; flex: none; }
 .mpo .mpo__trait--ile { background: var(--mpo-s1); }
 .mpo .mpo__trait--ville { background: var(--mpo-s2); }
 .mpo .mpo__cles { display: flex; flex-wrap: wrap; gap: .35rem .5rem; margin: .5rem 0 0; }
 .mpo .mpo__cle { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--titre); font-size: .78rem; color: var(--encre-doux); }
-.mpo .mpo__serie { display: inline-flex; align-items: center; gap: .45rem; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .28rem .75rem .28rem .45rem; cursor: pointer; }
+.mpo .mpo__serie { display: inline-flex; align-items: center; gap: .45rem; text-align: left; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .28rem .75rem .28rem .45rem; cursor: pointer; }
 .mpo .mpo__serie:hover { background: var(--matiere-voile); }
 .mpo .mpo__serie[aria-pressed="false"] { color: var(--encre-pale); }
-.mpo .mpo__serie-case { position: relative; width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); }
+.mpo .mpo__serie-case { position: relative; width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); }
 .mpo .mpo__serie[aria-pressed="true"] .mpo__serie-case { background: var(--encre-doux); border-color: var(--encre-doux); }
 .mpo .mpo__serie[aria-pressed="true"] .mpo__serie-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid var(--surface); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.mpo .mpo__pastille { width: .8rem; height: .8rem; flex: none; border-radius: 2px; }
+.mpo .mpo__pastille { width: .8rem; height: .8rem; flex: none; border-radius: 0; }
 .mpo .mpo__pastille--fr { background: var(--mpo-s1); }
 .mpo .mpo__pastille--an { background: var(--mpo-s2); }
 .mpo .mpo__pastille--autre { background: var(--mpo-s3); }
@@ -78,16 +78,16 @@ html[data-sombre="on"] .mpo .mpo__segment[aria-pressed="true"] { color: #10171F;
 .mpo .mpo__rang { display: grid; grid-template-columns: minmax(6.5rem, 10rem) minmax(0, 1fr); align-items: center; gap: .6rem; font-family: var(--titre); font-size: .82rem; color: var(--encre); }
 .mpo .mpo__rang-nom { display: block; min-width: 0; overflow-wrap: anywhere; line-height: 1.2; }
 .mpo .mpo__rang-piste { display: flex; align-items: center; gap: .4rem; min-width: 0; }
-.mpo .mpo__rang-barre { display: block; height: 14px; min-width: 2px; flex: none; background: var(--mpo-s1); border-radius: 0 4px 4px 0; }
+.mpo .mpo__rang-barre { display: block; height: 14px; min-width: 2px; flex: none; background: var(--mpo-s1); border-radius: 0; }
 .mpo .mpo__rang-val { display: block; flex: none; font-weight: 600; font-size: .78rem; color: var(--encre-doux); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .mpo .mpo__rang:hover .mpo__rang-barre { opacity: .8; }
 .mpo .mpo__piles { display: flex; flex-direction: column; gap: .35rem; }
-.mpo .mpo__pile { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: .5rem; width: 100%; padding: .2rem .3rem; text-align: left; font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: var(--rayon); cursor: pointer; }
+.mpo .mpo__pile { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: .5rem; width: 100%; padding: .2rem .3rem; text-align: left; font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 0; cursor: pointer; }
 .mpo .mpo__pile:hover { background: var(--matiere-voile); }
 .mpo .mpo__pile[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .mpo .mpo__pile-annee { display: block; font-family: var(--donnee); font-weight: 600; font-size: .78rem; color: var(--encre-doux); font-variant-numeric: tabular-nums; }
 .mpo .mpo__pile[aria-pressed="true"] .mpo__pile-annee { color: var(--encre); font-weight: 700; }
-.mpo .mpo__pile-barre { display: flex; gap: 2px; height: 26px; border-radius: 4px; overflow: hidden; background: var(--surface); }
+.mpo .mpo__pile-barre { display: flex; gap: 2px; height: 26px; border-radius: 0; overflow: hidden; background: var(--surface); }
 .mpo .mpo__part { display: flex; align-items: center; justify-content: center; min-width: 0; font-family: var(--titre); font-size: .75rem; font-weight: 600; color: var(--mpo-sur-fonce); white-space: nowrap; }
 .mpo .mpo__part--fr { background: var(--mpo-s1); }
 .mpo .mpo__part--an { background: var(--mpo-s2); color: var(--mpo-sur-clair); }
@@ -98,12 +98,12 @@ html[data-sombre="on"] .mpo .mpo__segment[aria-pressed="true"] { color: #10171F;
 .mpo .mpo__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .mpo .mpo__intertitre { margin: 0 0 .6rem; font-family: var(--titre); font-weight: 700; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); }
 .mpo .mpo__paragraphe { margin: 0 0 .8rem; font-size: .95rem; line-height: 1.55; }
-.mpo .mpo__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.mpo .mpo__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .mpo .mpo__chiffres > div { min-width: 0; }
 .mpo .mpo__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .mpo .mpo__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); }
 .mpo .mpo__chiffres dd.est-vide { font-weight: 400; font-size: .86rem; color: var(--encre-doux); }
-.mpo .mpo__retenir { margin: 0 0 .9rem; padding: .7rem .85rem; border-left: 3px solid var(--matiere); background: var(--matiere-voile); border-radius: 0 var(--rayon) var(--rayon) 0; }
+.mpo .mpo__retenir { margin: 0 0 .9rem; padding: .7rem .85rem; border-left: 3px solid var(--matiere); background: var(--matiere-voile); border-radius: 0; }
 .mpo .mpo__rubrique { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-doux); }
 .mpo .mpo__retenir .mpo__paragraphe { margin: 0; font-size: .92rem; }
 .mpo .mpo__retenir .mpo__paragraphe + .mpo__paragraphe { margin-top: .45rem; }

@@ -1,6 +1,6 @@
 <section class="hqr" id="hydro-quebec-reseau" data-reinitialiser aria-label="Carte du réseau d'Hydro-Québec">
 <style>
-.hqr { --hqr-terre: #E6E1D2; --hqr-qc: #F1ECDF; --hqr-voisin: #DDD8CB; --hqr-mer: #A9CBE6; --hqr-lac: #A9CBE6; --hqr-lac-trait: #7DA7CB; --hqr-riviere: #8DB6D8; --hqr-eau-nom: #2D5F8A; --hqr-frontiere: #9B9384; --hqr-halo: #FBFBF8; --hqr-lieu: #2A3440; --hqr-amenagee: #1F64A8; --hqr-ligne: #D3243B; --hqr-cc: #7A2E8E; --hqr-reservoir: #1D3557; --hqr-fil: #9CC9DD; --hqr-centrale-trait: #FFFFFF; --hqr-lieu: #2A3440; --hqr-halo: #FBFBF8; --hqr-eau-nom: #23527C; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: hqr / inline-size; }
+.hqr { --hqr-terre: #E6E1D2; --hqr-qc: #F1ECDF; --hqr-voisin: #DDD8CB; --hqr-mer: #A9CBE6; --hqr-lac: #A9CBE6; --hqr-lac-trait: #7DA7CB; --hqr-riviere: #8DB6D8; --hqr-eau-nom: #2D5F8A; --hqr-frontiere: #9B9384; --hqr-halo: #FBFBF8; --hqr-lieu: #2A3440; --hqr-amenagee: #1F64A8; --hqr-ligne: #D3243B; --hqr-cc: #7A2E8E; --hqr-reservoir: #1D3557; --hqr-fil: #9CC9DD; --hqr-centrale-trait: #FFFFFF; --hqr-lieu: #2A3440; --hqr-halo: #FBFBF8; --hqr-eau-nom: #23527C; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: hqr / inline-size; }
 html[data-sombre="on"] .hqr { --hqr-terre: #333D47; --hqr-qc: #3B4651; --hqr-voisin: #2B343D; --hqr-mer: #1B3550; --hqr-lac: #1F3D5A; --hqr-lac-trait: #31597C; --hqr-riviere: #3F6688; --hqr-eau-nom: #9CC7EC; --hqr-frontiere: #7C766B; --hqr-halo: #18222D; --hqr-lieu: #E7E2D6; --hqr-amenagee: #5AA9E6; --hqr-ligne: #FF6B78; --hqr-cc: #C99BE0; --hqr-reservoir: #F3EFE4; --hqr-fil: #6E9FC0; --hqr-centrale-trait: #10171F; --hqr-lieu: #E7E2D6; --hqr-halo: #18222D; --hqr-eau-nom: #9CC7EC; }
 .hqr .hqr__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .hqr .hqr__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -28,7 +28,7 @@ html[data-sombre="on"] .hqr .hqr__consigne { color: var(--encre-pale); }
 .hqr__etiquette--choisie { font-weight: 700; fill: var(--encre); }
 .hqr__ville { fill: var(--hqr-lieu); stroke: var(--hqr-halo); stroke-width: 1.2px; vector-effect: non-scaling-stroke; pointer-events: none; }
 .hqr .hqr__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.hqr .hqr__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.hqr .hqr__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .hqr .hqr__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .hqr .hqr__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .hqr .hqr__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -41,10 +41,10 @@ html[data-sombre="on"] .hqr .hqr__consigne { color: var(--encre-pale); }
 .hqr ul > li::marker, .hqr ol > li::marker { content: none; }
 .hqr .hqr__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .hqr .hqr__couches > li { margin: 0; padding: 0; }
-.hqr .hqr__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.hqr .hqr__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .hqr .hqr__couche:hover { background: var(--matiere-voile); }
 .hqr .hqr__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.hqr .hqr__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.hqr .hqr__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .hqr .hqr__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .hqr .hqr__couche[aria-pressed="true"] .hqr__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .hqr .hqr__couche[aria-pressed="true"] .hqr__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
@@ -55,7 +55,7 @@ html[data-sombre="on"] .hqr .hqr__couche[aria-pressed="true"] .hqr__couche-case:
 .hqr .hqr__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .hqr .hqr__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
 .hqr .hqr__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); }
-.hqr .hqr__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.hqr .hqr__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .hqr .hqr__chiffres > div { min-width: 0; }
 .hqr .hqr__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .hqr .hqr__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -63,7 +63,7 @@ html[data-sombre="on"] .hqr .hqr__couche[aria-pressed="true"] .hqr__couche-case:
 .hqr .hqr__rubrique { display: block; margin: .2rem 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .hqr .hqr__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .hqr .hqr__liste > li { margin: 0; padding: 0; }
-.hqr .hqr__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.hqr .hqr__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .hqr .hqr__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .hqr .hqr__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .hqr .hqr__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
@@ -71,8 +71,8 @@ html[data-sombre="on"] .hqr .hqr__couche[aria-pressed="true"] .hqr__couche-case:
 .hqr .hqr__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
 .hqr .hqr__toutes { margin: 0 0 .9rem; border-top: 1px solid var(--trait); padding-top: .55rem; }
 .hqr .hqr__toutes > summary { cursor: pointer; font-family: var(--titre); font-weight: 600; font-size: .86rem; color: var(--matiere-fonce); }
-.hqr .hqr__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 3px; }
-.hqr .hqr__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.hqr .hqr__toutes > summary:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 0; }
+.hqr .hqr__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .hqr .hqr__retour:hover { background: var(--matiere-voile); }
 .hqr .hqr__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .hqr .hqr__actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .85rem; }

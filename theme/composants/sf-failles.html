@@ -1,6 +1,6 @@
 <section class="sff" id="sf-failles" data-reinitialiser aria-label="Carte interactive : San Francisco, ses failles et les zones touchées par les séismes de 1906 et de 1989">
 <style>
-.sff { --sff-hors: #EEF3F6; --sff-terre: #ECE7DC; --sff-terre-trait: #C9C0AE; --sff-eau: #A9CBE3; --sff-eau-nom: #2D5F8A; --sff-halo: #FBFBF8; --sff-encre-carte: #2F3A44; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: sff / inline-size; }
+.sff { --sff-hors: #EEF3F6; --sff-terre: #ECE7DC; --sff-terre-trait: #C9C0AE; --sff-eau: #A9CBE3; --sff-eau-nom: #2D5F8A; --sff-halo: #FBFBF8; --sff-encre-carte: #2F3A44; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: sff / inline-size; }
 html[data-sombre="on"] .sff { --sff-hors: #1B2732; --sff-terre: #36414C; --sff-terre-trait: #56626E; --sff-eau: #1C3A55; --sff-eau-nom: #9CC7EC; --sff-halo: #18222D; --sff-encre-carte: #E3DED3; }
 .sff .sff__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .sff .sff__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -23,7 +23,7 @@ html[data-sombre="on"] .sff .sff__consigne { color: var(--encre-pale); }
 .sff__etiquette--eau { font-style: italic; font-weight: 500; fill: var(--sff-eau-nom); }
 .sff__etiquette--pale { font-style: italic; fill: var(--encre-pale); }
 .sff .sff__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.sff .sff__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.sff .sff__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .sff .sff__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .sff .sff__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .sff .sff__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -38,16 +38,16 @@ html[data-sombre="on"] .sff .sff__consigne { color: var(--encre-pale); }
 .sff ul > li::marker, .sff ol > li::marker { content: none; }
 .sff .sff__couches { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .sff .sff__couches > li { margin: 0; padding: 0; }
-.sff .sff__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
+.sff .sff__couche { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem .3rem .45rem; cursor: pointer; }
 .sff .sff__couche:hover { background: var(--matiere-voile); }
 .sff .sff__couche:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
-.sff .sff__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.sff .sff__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .sff .sff__couche[aria-pressed="true"] { color: var(--matiere-fonce); border-color: var(--matiere); }
 .sff .sff__couche[aria-pressed="true"] .sff__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .sff .sff__couche[aria-pressed="true"] .sff__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 html[data-sombre="on"] .sff .sff__couche[aria-pressed="true"] .sff__couche-case::after { border-color: #10171F; }
 .sff .sff__segments { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; list-style: none; }
-.sff .sff__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .85rem; cursor: pointer; }
+.sff .sff__segment { font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .85rem; cursor: pointer; }
 .sff .sff__segment:hover { background: var(--matiere-voile); }
 .sff .sff__segment:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .sff .sff__segment[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
@@ -57,8 +57,8 @@ html[data-sombre="on"] .sff .sff__segment[aria-pressed="true"] { color: #10171F;
 .sff .sff__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
 .sff .sff__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .sff .sff__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
-.sff .sff__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
-.sff .sff__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.sff .sff__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.18); }
+.sff .sff__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .sff .sff__chiffres > div { min-width: 0; }
 .sff .sff__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .sff .sff__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -69,13 +69,13 @@ html[data-sombre="on"] .sff .sff__segment[aria-pressed="true"] { color: #10171F;
 .sff .sff__points { margin: 0 0 .9rem; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .35rem; }
 .sff .sff__points > li { margin: 0; padding: 0 0 0 1rem; position: relative; font-size: .92rem; line-height: 1.5; }
 .sff .sff__points > li::before { content: "" !important; display: block !important; position: absolute; left: .1rem; top: .62em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--matiere); }
-.sff .sff__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.sff .sff__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .sff .sff__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .sff .sff__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .sff .sff__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .sff .sff__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
 .sff .sff__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
-.sff .sff__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.sff .sff__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .sff .sff__retour:hover { background: var(--matiere-voile); }
 .sff .sff__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .sff .sff__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
@@ -149,8 +149,8 @@ html[data-sombre="on"] .sff { --sff-mmi6: #8C7A2E; --sff-mmi7: #9B6022; --sff-mm
 .sff__legende { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .sff__legende > li { margin: 0; padding: 0; }
 .sff__legende .sff__choisir { padding: .35rem .55rem; font-size: .82rem; }
-.sff__puce { width: 1rem; height: 1rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.2); }
-.sff__puce--trait { height: .3rem; border: 0; border-radius: 2px; }
+.sff__puce { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.2); }
+.sff__puce--trait { height: .3rem; border: 0; border-radius: 0; }
 .sff__cles { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .45rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .76rem; color: var(--encre-doux); }
 .sff__cles > li { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
 </style>

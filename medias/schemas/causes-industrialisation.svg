@@ -9,27 +9,27 @@
     .ci-l { stroke: var(--schema-trait); stroke-width: 2; fill: none; }
   </style>
 
-  <rect x="20" y="40" width="196" height="110" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="20" y="40" width="196" height="110" fill="var(--bloc-pale)"/>
   <text class="ci-t ci-h" x="118" y="75" text-anchor="middle">Les enclosures</text>
   <text class="ci-t ci-e" x="118" y="102" text-anchor="middle">Des paysans sans terre</text>
   <text class="ci-t ci-e" x="118" y="122" text-anchor="middle">arrivent en ville.</text>
 
-  <rect x="236" y="40" width="196" height="110" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="236" y="40" width="196" height="110" fill="var(--bloc-pale)"/>
   <text class="ci-t ci-h" x="334" y="75" text-anchor="middle">Le charbon</text>
   <text class="ci-t ci-e" x="334" y="102" text-anchor="middle">Les bassins houillers</text>
   <text class="ci-t ci-e" x="334" y="122" text-anchor="middle">fournissent l'énergie.</text>
 
-  <rect x="452" y="40" width="196" height="110" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="452" y="40" width="196" height="110" fill="var(--bloc-pale)"/>
   <text class="ci-t ci-h" x="550" y="75" text-anchor="middle">Les inventions</text>
   <text class="ci-t ci-e" x="550" y="102" text-anchor="middle">La vapeur remplace</text>
   <text class="ci-t ci-e" x="550" y="122" text-anchor="middle">la force des bras.</text>
 
-  <rect x="668" y="40" width="196" height="110" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="668" y="40" width="196" height="110" fill="var(--bloc-pale)"/>
   <text class="ci-t ci-h" x="766" y="75" text-anchor="middle">Les banques</text>
   <text class="ci-t ci-e" x="766" y="102" text-anchor="middle">Le crédit finance</text>
   <text class="ci-t ci-e" x="766" y="122" text-anchor="middle">la construction.</text>
 
-  <rect x="884" y="40" width="196" height="110" rx="6" fill="var(--bloc-pale)"/>
+  <rect x="884" y="40" width="196" height="110" fill="var(--bloc-pale)"/>
   <text class="ci-t ci-h" x="982" y="75" text-anchor="middle">Les colonies</text>
   <text class="ci-t ci-e" x="982" y="102" text-anchor="middle">L'empire fournit</text>
   <text class="ci-t ci-e" x="982" y="122" text-anchor="middle">matières et marchés.</text>
@@ -43,7 +43,7 @@
   <path class="ci-l" d="M 550 220 L 550 288"/>
   <path d="M 538 288 L 562 288 L 550 306 Z" fill="var(--schema-trait)"/>
 
-  <rect x="20" y="310" width="1060" height="86" rx="6" fill="var(--bloc)"/>
+  <rect x="20" y="310" width="1060" height="86" fill="var(--bloc)"/>
   <text class="ci-t ci-r" x="550" y="348" text-anchor="middle">L'industrialisation de l'Angleterre</text>
   <text class="ci-t ci-s" x="550" y="376" text-anchor="middle">Une économie agricole devient une économie industrielle.</text>
 </svg>

@@ -1,6 +1,6 @@
 <section class="grc" id="grece-cites" data-reinitialiser aria-label="Carte interactive : les cités grecques et leurs mers vers -450">
 <style>
-.grc { --k: 1; --km: 1; --grc-mer: #C7DCEE; --grc-mer-survol: #B4D0E9; --grc-mer-choisie: #8FBBE2; --grc-terre: #F4EEE2; --grc-cote: #7C9FC0; --grc-fleuve: #2A68A3; --grc-fleuve-fort: #123F6B; --grc-eau-texte: #1D5687; --grc-halo: #F4EEE2; --grc-cite: #9A3A30; --grc-colonie: #2C5A7A; --grc-sanctuaire: #8A6A1F; --grc-region: #6B6356; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; }
+.grc { --k: 1; --km: 1; --grc-mer: #C7DCEE; --grc-mer-survol: #B4D0E9; --grc-mer-choisie: #8FBBE2; --grc-terre: #F4EEE2; --grc-cote: #7C9FC0; --grc-fleuve: #2A68A3; --grc-fleuve-fort: #123F6B; --grc-eau-texte: #1D5687; --grc-halo: #F4EEE2; --grc-cite: #9A3A30; --grc-colonie: #2C5A7A; --grc-sanctuaire: #8A6A1F; --grc-region: #6B6356; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; }
 html[data-sombre="on"] .grc { --grc-mer: #17324A; --grc-mer-survol: #1F4262; --grc-mer-choisie: #2D5F8E; --grc-terre: #2C3642; --grc-cote: #4E6E8E; --grc-fleuve: #6AAAE4; --grc-fleuve-fort: #B4D9F7; --grc-eau-texte: #A2CDF1; --grc-halo: #2C3642; --grc-cite: #F2917A; --grc-colonie: #8DB8DA; --grc-sanctuaire: #E5C060; --grc-region: #ABA496; }
 .grc .grc__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .grc .grc__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -8,7 +8,7 @@ html[data-sombre="on"] .grc { --grc-mer: #17324A; --grc-mer-survol: #1F4262; --g
 .grc__carte { position: relative; background: var(--grc-mer); border-bottom: 1px solid var(--trait); }
 .grc__vues { display: flex; gap: .3rem; flex-wrap: wrap; padding: .55rem .65rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); }
 .grc.est-plein-ecran .grc__vues { padding-right: 9.5rem; }
-.grc__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.grc__vue { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .grc__vue:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .grc__vue[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .grc__svg { display: block; width: 100%; height: auto; }
@@ -54,7 +54,7 @@ html[data-sombre="on"] .grc { --grc-mer: #17324A; --grc-mer-survol: #1F4262; --g
 .grc__vague { fill: none; stroke: var(--grc-fleuve); stroke-width: 2.6; stroke-linecap: round; }
 .grc__groupe-tete { display: flex; align-items: center; gap: .5rem; min-height: 2.15rem; }
 .grc .grc__groupe-nom { font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
-.grc__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.grc__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .grc__bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .grc__bouton[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .grc__contenu { padding: 1.3rem 1.4rem 1.4rem; }
@@ -63,15 +63,15 @@ html[data-sombre="on"] .grc { --grc-mer: #17324A; --grc-mer-survol: #1F4262; --g
 .grc__panneau + .grc__panneau { margin-top: 1.2rem; }
 .grc.est-pret .grc__panneau + .grc__panneau { margin-top: 0; }
 .grc__colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
-.grc__fiche { background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .95rem 1.15rem; }
-.grc__fiche--cite { border-left-color: var(--grc-cite); }
-.grc__fiche--colonie { border-left-color: var(--grc-colonie); }
-.grc__fiche--sanctuaire { border-left-color: var(--grc-sanctuaire); }
-.grc__fiche--eau { border-left-color: var(--grc-fleuve); }
+.grc__fiche { background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .95rem 1.15rem; }
+.grc__fiche--cite { border-top-color: var(--grc-cite); }
+.grc__fiche--colonie { border-top-color: var(--grc-colonie); }
+.grc__fiche--sanctuaire { border-top-color: var(--grc-sanctuaire); }
+.grc__fiche--eau { border-top-color: var(--grc-fleuve); }
 .grc .grc__lieu { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .35rem; }
 .grc .grc__role { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; color: var(--matiere-fonce); margin-bottom: .45rem; }
 .grc .grc__detail { display: block; margin: 0; font-size: .97rem; line-height: 1.6; }
-.grc .grc__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.55; }
+.grc .grc__auj { margin: 1rem 0 0; padding: .8rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.55; }
 .grc .grc__auj strong { color: var(--matiere-fonce); }
 .grc .grc__source { margin: 0; padding: .4rem .9rem .5rem; font-family: var(--donnee); font-size: .75rem; line-height: 1.5; letter-spacing: .02em; color: var(--encre-pale); }
 html[data-sombre="on"] .grc .grc__entete { background: var(--matiere-voile); }
@@ -79,7 +79,7 @@ html[data-sombre="on"] .grc .grc__titre { color: var(--encre); }
 html[data-sombre="on"] .grc .grc__consigne { color: var(--encre-pale); }
 html[data-sombre="on"] .grc__vue[aria-pressed="true"], html[data-sombre="on"] .grc__bouton[aria-pressed="true"] { color: #10171F; }
 html[data-sombre="on"] .grc .grc__role, html[data-sombre="on"] .grc .grc__auj strong { color: var(--encre); }
-.grc__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.grc__replier { position: absolute; top: .65rem; right: .65rem; z-index: 1; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .grc__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .grc:not(.est-plein-ecran) .grc__replier { display: none; }
 /* Deux colonnes dès que le composant est assez large : la carte reste visible
@@ -92,9 +92,9 @@ html[data-sombre="on"] .grc .grc__role, html[data-sombre="on"] .grc .grc__auj st
 .grc__groupe-tete { display: none; }
 .grc__bouton { display: inline-flex; align-items: center; gap: .38rem; font-size: .78rem; padding: .26rem .65rem; }
 .grc__pastille { flex: none; width: .55rem; height: .55rem; border-radius: 50%; background: var(--grc-cite); }
-.grc__pastille--colonie { border-radius: 1px; background: var(--grc-colonie); }
-.grc__pastille--sanctuaire { border-radius: 1px; transform: rotate(45deg) scale(.85); background: var(--grc-sanctuaire); }
-.grc__pastille--eau { width: .7rem; height: .26rem; border-radius: 1rem; background: var(--grc-fleuve); }
+.grc__pastille--colonie { border-radius: 0; background: var(--grc-colonie); }
+.grc__pastille--sanctuaire { border-radius: 0; transform: rotate(45deg) scale(.85); background: var(--grc-sanctuaire); }
+.grc__pastille--eau { width: .7rem; height: .26rem; border-radius: 0; background: var(--grc-fleuve); }
 .grc__pastille--nord { background: var(--grc-nord); } .grc__pastille--centre { background: var(--grc-centre); } .grc__pastille--pelo { background: var(--grc-pelo); } .grc__pastille--iles { background: var(--grc-iles); } .grc__pastille--asie { background: var(--grc-asie); }
 .grc__bouton[aria-pressed="true"] .grc__pastille { background: currentColor; }
 .grc .grc__legende { display: none; flex-basis: 100%; flex-wrap: wrap; gap: .15rem .7rem; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--encre-pale); }
@@ -166,8 +166,8 @@ html[data-sombre="on"] .grc__region { fill: color-mix(in srgb, var(--ton) 62%, v
 .grc__regions:has(.est-choisi) .grc__region:not(.est-choisi):hover { fill-opacity: .7; }
 .grc__region.est-choisi { stroke: var(--encre); stroke-width: 2.4px; filter: saturate(1.2); }
 .grc__svg--regions .grc__terre { fill: color-mix(in srgb, var(--grc-terre) 80%, var(--grc-cote)); }
-.grc__fiche--region { border-left-color: var(--grc-centre); }
-.grc__fiche--nord { border-left-color: var(--grc-nord); } .grc__fiche--centre { border-left-color: var(--grc-centre); } .grc__fiche--pelo { border-left-color: var(--grc-pelo); } .grc__fiche--iles { border-left-color: var(--grc-iles); } .grc__fiche--asie { border-left-color: var(--grc-asie); }
+.grc__fiche--region { border-top-color: var(--grc-centre); }
+.grc__fiche--nord { border-top-color: var(--grc-nord); } .grc__fiche--centre { border-top-color: var(--grc-centre); } .grc__fiche--pelo { border-top-color: var(--grc-pelo); } .grc__fiche--iles { border-top-color: var(--grc-iles); } .grc__fiche--asie { border-top-color: var(--grc-asie); }
 .grc__etiq--reg { font-weight: 700; font-size: calc(var(--k) * 12px); fill: #1B2530; stroke: rgba(255, 255, 255, .6); stroke-width: calc(var(--k) * 2.4px); }
 .grc__etiq--reg.est-choisi { font-size: calc(var(--k) * 13.5px); fill: #1B2530; stroke: rgba(255, 255, 255, .85); }
 html[data-sombre="on"] .grc__etiq--reg.est-choisi { fill: #fff; }
@@ -184,22 +184,22 @@ html[data-sombre="on"] .grc__etiq--reg { fill: #fff; stroke: rgba(16, 23, 31, .7
 .grc .grc__exercice { display: none; padding: 1.3rem 1.4rem 1.2rem; }
 .grc.est-exercice .grc__exercice { display: block; }
 .grc.est-exercice .grc__choix, .grc.est-exercice .grc__contenu { display: none; }
-.grc__fiche--exercice { border-left-color: var(--matiere); }
+.grc__fiche--exercice { border-top-color: var(--matiere); }
 .grc .grc__etapes, .grc .grc__banque, .grc .grc__ex-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
 .grc .grc__etapes { margin: 1rem 0 .8rem; }
-.grc .grc__banque { min-height: 2.4rem; padding: .7rem; border: 1px dashed var(--trait); border-radius: var(--rayon); background: var(--surface-2); }
+.grc .grc__banque { min-height: 2.4rem; padding: .7rem; border: 1px dashed var(--trait); border-radius: 0; background: var(--surface-2); }
 .grc .grc__banque:empty::after { content: "Toutes les étiquettes sont placées."; align-self: center; font-size: .86rem; color: var(--encre-pale); }
-.grc .grc__etape, .grc .grc__etiquette, .grc .grc__ex-bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .4rem .9rem; cursor: pointer; }
+.grc .grc__etape, .grc .grc__etiquette, .grc .grc__ex-bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .4rem .9rem; cursor: pointer; }
 .grc .grc__etape:hover, .grc .grc__etiquette:hover, .grc .grc__ex-bouton:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .grc .grc__etape[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
-.grc .grc__etiquette { border-radius: 6px; border-color: var(--encre-pale); }
+.grc .grc__etiquette { border-radius: 0; border-color: var(--encre-pale); }
 .grc .grc__etiquette[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); box-shadow: 0 0 0 3px var(--matiere-voile); }
 .grc .grc__ex-verifier { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .grc .grc__ex-verifier:hover { color: #fff; background: var(--matiere-fonce); }
 .grc .grc__ex-actions { margin-top: .8rem; }
 .grc .grc__ex-bilan { margin: .8rem 0 0; font-size: .95rem; line-height: 1.5; }
 .grc .grc__ex-bilan:empty { display: none; }
-.grc .grc__ex-bilan.est-reussi { padding: .6rem .9rem; border-radius: var(--rayon); background: var(--matiere-voile); }
+.grc .grc__ex-bilan.est-reussi { padding: .6rem .9rem; border-radius: 0; background: var(--matiere-voile); }
 html[data-sombre="on"] .grc .grc__etape[aria-pressed="true"], html[data-sombre="on"] .grc .grc__etiquette[aria-pressed="true"], html[data-sombre="on"] .grc .grc__ex-verifier { color: #10171F; }
 .grc__case { cursor: pointer; }
 .grc__case:focus { outline: none; }

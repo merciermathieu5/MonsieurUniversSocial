@@ -1,6 +1,6 @@
 <section class="epq" id="energie-portrait" data-reinitialiser aria-label="Portrait énergétique du Québec : production d'électricité, énergie consommée et secteurs qui la consomment">
 <style>
-.epq { clear: both; --epq-eau: #2D6A9F; --epq-vent: #5FA3C9; --epq-bio: #6E9A54; --epq-autre: #A8B3BC; --epq-petrole: #6B4E3D; --epq-gaz: #8D6344; --epq-fossile-autre: #C9AE97; --epq-secteur: var(--matiere); --epq-choix: var(--signal); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.epq { clear: both; --epq-eau: #2D6A9F; --epq-vent: #5FA3C9; --epq-bio: #6E9A54; --epq-autre: #A8B3BC; --epq-petrole: #6B4E3D; --epq-gaz: #8D6344; --epq-fossile-autre: #C9AE97; --epq-secteur: var(--matiere); --epq-choix: var(--signal); margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 html[data-sombre="on"] .epq { --epq-eau: #5B9BD5; --epq-vent: #8EC3E0; --epq-bio: #8DBA73; --epq-autre: #6F7D89; --epq-petrole: #A07A63; --epq-gaz: #C79C79; --epq-fossile-autre: #E0C7B1; }
 .epq [hidden] { display: none !important; }
 .epq .epq__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -11,7 +11,7 @@ html[data-sombre="on"] .epq .epq__titre { color: var(--encre); }
 html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
 .epq__corps { padding: 1rem 1.2rem 1.2rem; }
 .epq .epq__tuiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .7rem; margin: 0 0 1.3rem; padding: 0; list-style: none; }
-.epq .epq__tuiles > li { margin: 0; padding: .75rem .85rem; background: var(--matiere-voile); border-radius: 8px; }
+.epq .epq__tuiles > li { margin: 0; padding: .75rem .85rem; background: var(--matiere-voile); border-radius: 0; }
 .epq .epq__tuiles > li::before, .epq .epq__tuiles > li::marker { content: none; }
 .epq__chiffre { display: block; font-family: var(--titre); font-weight: 700; font-size: 1.55rem; line-height: 1.1; color: var(--encre); font-variant-numeric: tabular-nums; }
 .epq__chiffre small { font-size: .9rem; font-weight: 600; }
@@ -25,8 +25,8 @@ html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
 .epq__groupe { flex-basis: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; box-sizing: border-box; padding: 0 .3rem .2rem; border-bottom: 2px solid var(--encre-pale); color: var(--encre-doux); white-space: nowrap; }
 .epq__barre { display: flex; gap: 2px; height: 2.6rem; }
 .epq__seg { position: relative; flex-shrink: 1; flex-basis: 0; min-width: 6px; margin: 0; padding: 0 .4rem; border: 0; border-radius: 0; font-family: var(--titre); font-weight: 700; font-size: .82rem; color: #fff; text-align: left; overflow: hidden; white-space: nowrap; cursor: pointer; background: var(--c); transition: filter .15s, box-shadow .15s; }
-.epq__seg:first-child { border-radius: 6px 0 0 6px; }
-.epq__seg:last-child { border-radius: 0 6px 6px 0; }
+.epq__seg:first-child { border-radius: 0; }
+.epq__seg:last-child { border-radius: 0; }
 .epq__seg:hover { filter: brightness(1.08); }
 .epq__seg:focus-visible { outline: 3px solid var(--epq-choix); outline-offset: 2px; }
 .epq__seg[aria-pressed="true"], .epq__secteur[aria-pressed="true"] { box-shadow: inset 0 0 0 3px var(--epq-choix); }
@@ -34,14 +34,14 @@ html[data-sombre="on"] .epq .epq__consigne { color: var(--encre-pale); }
 .epq .epq__cles { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: .5rem 0 0; padding: 0; list-style: none; font-family: var(--titre); font-size: .8rem; color: var(--encre-doux); }
 .epq .epq__cles > li { display: flex; align-items: center; gap: .35rem; margin: 0; padding: 0; }
 .epq .epq__cles > li::before, .epq .epq__cles > li::marker { content: none; }
-.epq__cle { width: .8rem; height: .8rem; border-radius: 3px; background: var(--c); flex: none; }
+.epq__cle { width: .8rem; height: .8rem; border-radius: 0; background: var(--c); flex: none; }
 .epq__cles strong { color: var(--encre); font-variant-numeric: tabular-nums; }
 .epq__secteurs { display: grid; gap: .4rem; }
-.epq__secteur { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); align-items: center; gap: .6rem; width: 100%; margin: 0; padding: .15rem .2rem; border: 0; border-radius: 6px; background: none; font-family: var(--titre); font-size: .85rem; color: var(--encre); text-align: left; cursor: pointer; }
+.epq__secteur { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); align-items: center; gap: .6rem; width: 100%; margin: 0; padding: .15rem .2rem; border: 0; border-radius: 0; background: none; font-family: var(--titre); font-size: .85rem; color: var(--encre); text-align: left; cursor: pointer; }
 .epq__secteur:hover { background: var(--matiere-voile); }
 .epq__secteur:focus-visible { outline: 3px solid var(--epq-choix); outline-offset: 1px; }
 .epq__piste { display: flex; align-items: center; gap: .45rem; }
-.epq__trait { display: block; flex-shrink: 1; max-width: calc(100% - 3.4rem); height: 1.1rem; border-radius: 0 4px 4px 0; background: var(--epq-secteur); }
+.epq__trait { display: block; flex-shrink: 1; max-width: calc(100% - 3.4rem); height: 1.1rem; border-radius: 0; background: var(--epq-secteur); }
 .epq__pct { flex: none; white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
 .epq__detail { min-height: 2.6rem; margin: .7rem 0 0; padding: .6rem .8rem; border-left: 4px solid var(--epq-choix); border-radius: 0; background: var(--surface-2, var(--matiere-voile)); font-family: var(--corps); font-size: .98rem; line-height: 1.45; color: var(--encre); }
 .epq__detail strong { font-family: var(--titre); }

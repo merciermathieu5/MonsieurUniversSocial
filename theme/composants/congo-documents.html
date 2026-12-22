@@ -1,6 +1,6 @@
 <section class="cgo" id="congo-documents" aria-label="Le Congo de Léopold II en documents">
 <style>
-.cgo { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; container: cgo / inline-size; }
+.cgo { margin: 1.4rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; container: cgo / inline-size; }
 .cgo ul, .cgo ol { list-style: none; margin: 0; padding: 0; }
 .cgo ul > li::before, .cgo ol > li::before { content: none; }
 .cgo li::marker { content: none; }
@@ -12,12 +12,12 @@ html[data-sombre="on"] .cgo .cgo__titre { color: var(--encre); }
 html[data-sombre="on"] .cgo .cgo__consigne { color: var(--encre-pale); }
 .cgo__barre { display: flex; align-items: center; gap: .6rem; padding: .6rem 1rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
 .cgo__onglets { display: flex; flex-wrap: wrap; gap: .35rem; flex: 1 1 auto; }
-.cgo .cgo__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; text-align: left; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .85rem; cursor: pointer; transition: background .12s, color .12s; }
+.cgo .cgo__onglet { font-family: var(--titre); font-weight: 600; font-size: .8rem; line-height: 1.2; text-align: left; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .85rem; cursor: pointer; transition: background .12s, color .12s; }
 .cgo .cgo__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cgo .cgo__onglet[aria-selected="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .cgo .cgo__onglet[aria-selected="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--matiere); }
 .cgo__num { font-family: var(--donnee); font-size: .7em; letter-spacing: .06em; margin-right: .35rem; opacity: .8; }
-.cgo .cgo__replier { flex: none; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cgo .cgo__replier { flex: none; font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 .cgo .cgo__replier:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .cgo:not(.est-plein-ecran) .cgo__replier { display: none; }
 .cgo__panneau { display: grid; grid-template-columns: minmax(0, 1fr); }
@@ -29,18 +29,18 @@ html[data-sombre="on"] .cgo .cgo__onglet[aria-selected="true"] { color: var(--en
   .cgo__aide { border-top: 0; border-left: 1px solid var(--trait); }
 }
 .cgo__fiche { display: flex; flex-wrap: wrap; gap: .35rem .5rem; margin: 0 0 .8rem; }
-.cgo__fiche li { font-family: var(--donnee); font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--matiere-fonce); background: var(--matiere-voile); border-radius: 100px; padding: .2rem .6rem; }
+.cgo__fiche li { font-family: var(--donnee); font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--matiere-fonce); background: var(--matiere-voile); border-radius: 0; padding: .2rem .6rem; }
 html[data-sombre="on"] .cgo__fiche li { color: var(--encre); }
 .cgo .cgo__doc-titre { margin: 0 0 .25rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; color: var(--encre); }
 .cgo .cgo__auteur { margin: 0 0 1rem; font-size: .9rem; color: var(--encre-doux); }
-.cgo .cgo__extrait { margin: 0 0 .8rem; padding: 1rem 1.2rem; border-left: 4px solid var(--matiere); background: var(--surface-2); border-radius: 0 var(--rayon) var(--rayon) 0; }
+.cgo .cgo__extrait { margin: 0 0 .8rem; padding: 1rem 1.2rem; border-left: 4px solid var(--matiere); background: var(--surface-2); border-radius: 0; }
 .cgo .cgo__extrait p { margin: 0 0 .7rem; font-family: var(--texte, inherit); font-size: 1.05rem; line-height: 1.65; }
 .cgo .cgo__extrait p:last-child { margin-bottom: 0; }
 .cgo .cgo__etiquette { display: block; margin-bottom: .45rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
-.cgo .cgo__original-bouton, .cgo .cgo__question-bouton, .cgo .cgo__choix { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: transparent; border: 1px solid var(--matiere); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; }
+.cgo .cgo__original-bouton, .cgo .cgo__question-bouton, .cgo .cgo__choix { font-family: var(--titre); font-weight: 600; font-size: .78rem; color: var(--matiere-fonce); background: transparent; border: 1px solid var(--matiere); border-radius: 0; padding: .3rem .8rem; cursor: pointer; }
 html[data-sombre="on"] .cgo .cgo__original-bouton, html[data-sombre="on"] .cgo .cgo__question-bouton, html[data-sombre="on"] .cgo .cgo__choix { color: var(--encre); }
 .cgo .cgo__original-bouton:hover, .cgo .cgo__question-bouton:hover, .cgo .cgo__choix:hover { background: var(--matiere-voile); }
-.cgo .cgo__original { margin: .7rem 0 0; padding: .8rem 1rem; border: 1px dashed var(--trait); border-radius: var(--rayon); font-size: .92rem; line-height: 1.6; color: var(--encre-doux); }
+.cgo .cgo__original { margin: .7rem 0 0; padding: .8rem 1rem; border: 1px dashed var(--trait); border-radius: 0; font-size: .92rem; line-height: 1.6; color: var(--encre-doux); }
 .cgo .cgo__original p { margin: 0 0 .5rem; }
 .cgo .cgo__original p:last-child { margin-bottom: 0; }
 .cgo .cgo__source { margin: 1rem 0 0; font-family: var(--donnee); font-size: .75rem; line-height: 1.6; color: var(--encre-doux); }
@@ -54,7 +54,7 @@ html[data-sombre="on"] .cgo__lexique b { color: var(--encre); }
 .cgo__questions > li { margin: 0 0 .9rem; padding: 0 0 .9rem; border-bottom: 1px solid var(--trait); }
 .cgo__questions > li:last-child { border-bottom: 0; margin-bottom: 0; }
 .cgo .cgo__question { margin: 0 0 .45rem; font-weight: 600; line-height: 1.5; font-size: .95rem; }
-.cgo .cgo__piste { margin: .55rem 0 0; padding: .6rem .8rem; background: var(--surface); border-radius: var(--rayon); font-size: .9rem; line-height: 1.55; }
+.cgo .cgo__piste { margin: .55rem 0 0; padding: .6rem .8rem; background: var(--surface); border-radius: 0; font-size: .9rem; line-height: 1.55; }
 .cgo__bilan { padding: 1.3rem 1.5rem; }
 .cgo .cgo__bilan > p { margin: 0 0 1rem; line-height: 1.6; }
 .cgo__tri > li { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; padding: .8rem 0; border-top: 1px solid var(--trait); }
@@ -64,7 +64,7 @@ html[data-sombre="on"] .cgo__lexique b { color: var(--encre); }
 .cgo__groupe-nom { width: 100%; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .cgo .cgo__choix[aria-pressed="true"] { color: #fff; background: var(--matiere-fonce); border-color: var(--matiere-fonce); }
 html[data-sombre="on"] .cgo .cgo__choix[aria-pressed="true"] { color: var(--encre); background: var(--matiere-voile); border-color: var(--matiere); }
-.cgo .cgo__retour { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.5; padding: .5rem .8rem; border-radius: var(--rayon); background: var(--surface-2); }
+.cgo .cgo__retour { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.5; padding: .5rem .8rem; border-radius: 0; background: var(--surface-2); }
 .cgo .cgo__retour:empty { display: none; }
 .cgo .cgo__retour.est-juste { border-left: 4px solid #2F855A; }
 .cgo .cgo__retour.est-faux { border-left: 4px solid #B7791F; }

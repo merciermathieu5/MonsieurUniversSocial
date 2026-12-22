@@ -1,6 +1,6 @@
 <section class="tcp" id="tourisme-comparaison" data-reinitialiser aria-label="Comparaison de la Gaspésie et de l&#x27;Île-de-France comme territoires touristiques">
 <style>
-.tcp { --tcp-a: #2D5A97; --tcp-a-voile: #E3EBF5; --tcp-a-encre: #1F4170; --tcp-b: #B5561F; --tcp-b-voile: #F8E6D9; --tcp-b-encre: #7C3A12; --tcp-signal: #D2952E; --tcp-signal-voile: #FFF6DF; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.tcp { --tcp-a: #2D5A97; --tcp-a-voile: #E3EBF5; --tcp-a-encre: #1F4170; --tcp-b: #B5561F; --tcp-b-voile: #F8E6D9; --tcp-b-encre: #7C3A12; --tcp-signal: #D2952E; --tcp-signal-voile: #FFF6DF; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .tcp [hidden] { display: none !important; }
 .tcp .tcp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .tcp .tcp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -11,13 +11,13 @@
 .tcp .tcp__legende > li { display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0; }
 .tcp .tcp__legende > li::marker { content: none; }
 .tcp .tcp__legende > li::before { content: none; }
-.tcp__cle { width: 1.05rem; height: 1.05rem; border-radius: 4px; background: var(--tcp-a); flex: none; }
+.tcp__cle { width: 1.05rem; height: 1.05rem; border-radius: 0; background: var(--tcp-a); flex: none; }
 .tcp__legende > li + li > .tcp__cle { background: var(--tcp-b); }
-.tcp__outil { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .82rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem .95rem; cursor: pointer; }
+.tcp__outil { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .82rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .95rem; cursor: pointer; }
 .tcp__outil:hover { color: var(--encre); background: var(--matiere-voile); }
 .tcp__outil:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .tcp__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(15.5rem, 30%), 1fr)); grid-auto-flow: row dense; gap: .85rem; }
-.tcp__tuile { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
+.tcp__tuile { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 0; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
 .tcp__tuile.est-active { border-color: var(--tcp-signal); box-shadow: 0 0 0 3px var(--tcp-signal); }
 .tcp__tuile-tete { display: flex; align-items: center; gap: .55rem; width: 100%; margin: 0; padding: .7rem .85rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; text-align: left; color: var(--matiere-fonce); background: none; border: 0; cursor: pointer; }
 .tcp__tuile-tete:hover { background: var(--matiere-voile); }
@@ -38,12 +38,12 @@
 .tcp__moitie[aria-expanded="false"] .tcp__moitie-nom { font-weight: 700; font-size: .95rem; }
 .tcp__moitie[aria-expanded="false"] .tcp__oeil { display: block; }
 .tcp__sr, .tcp__annonce { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.tcp__detail { grid-column: 1 / -1; display: flex; flex-direction: column; border: 3px solid var(--tcp-signal); border-radius: 10px; overflow: hidden; animation: tcp-ouvre .22s ease-out; }
+.tcp__detail { grid-column: 1 / -1; display: flex; flex-direction: column; border: 3px solid var(--tcp-signal); border-radius: 0; overflow: hidden; animation: tcp-ouvre .22s ease-out; }
 @keyframes tcp-ouvre { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 .tcp__cotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); flex: 1 1 auto; }
 .tcp__cote { display: flex; flex-direction: column; min-height: 5.4rem; padding: .9rem 1.05rem 1rem; box-sizing: border-box; background: var(--tcp-a-voile); }
 .tcp__cote--b { background: var(--tcp-b-voile); }
-.tcp__voile { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; width: 100%; margin: 0; padding: .7rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; color: var(--tcp-a-encre); background: none; border: 2px dashed currentColor; border-radius: 8px; cursor: pointer; }
+.tcp__voile { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; width: 100%; margin: 0; padding: .7rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; color: var(--tcp-a-encre); background: none; border: 2px dashed currentColor; border-radius: 0; cursor: pointer; }
 .tcp__cote--b .tcp__voile { color: var(--tcp-b-encre); }
 .tcp__voile > small { font-weight: 500; font-size: .78rem; }
 .tcp__voile:hover { background: rgba(255,255,255,.55); }
@@ -55,9 +55,9 @@
 .tcp__ecart { display: flex; flex-direction: column; padding: .85rem 1.05rem; background: var(--tcp-signal-voile); }
 .tcp__ecart .tcp__voile { flex-direction: row; flex-wrap: wrap; gap: .3rem .7rem; color: var(--encre); border-color: var(--tcp-signal); }
 .tcp .tcp__ecart-texte { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .5rem .85rem; margin: 0; font-size: .97rem; line-height: 1.55; color: var(--encre); }
-.tcp__ecart-texte > strong { flex: none; padding: .22rem .65rem; border-radius: 100px; background: var(--tcp-signal); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .78rem; line-height: 1.4; }
+.tcp__ecart-texte > strong { flex: none; padding: .22rem .65rem; border-radius: 0; background: var(--tcp-signal); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .78rem; line-height: 1.4; }
 .tcp__ecart-texte > span { flex: 1 1 16rem; }
-.tcp .tcp__attente { display: none; grid-column: 1 / -1; align-items: center; justify-content: center; margin: 0; padding: 1rem; border: 2px dashed var(--trait); border-radius: 10px; font-family: var(--titre); font-weight: 600; font-size: 1.15rem; color: var(--encre-pale); text-align: center; }
+.tcp .tcp__attente { display: none; grid-column: 1 / -1; align-items: center; justify-content: center; margin: 0; padding: 1rem; border: 2px dashed var(--trait); border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: 1.15rem; color: var(--encre-pale); text-align: center; }
 /* Plein écran : la mosaïque en haut, le critère choisi en grand en bas, sur tout l'écran. */
 .tcp.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; overflow: auto; }
 .tcp.est-plein-ecran .tcp__corps { width: 100%; max-width: none; box-sizing: border-box; }

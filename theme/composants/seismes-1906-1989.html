@@ -1,16 +1,16 @@
 <section class="cmp" id="seismes-1906-1989" aria-label="Comparateur des séismes de 1906 et de 1989">
 <style>
-.cmp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.cmp { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .cmp .cmp__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .cmp .cmp__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .cmp__legende { display: flex; gap: 1rem; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,255,.85); }
-.cmp__puce { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .35rem; vertical-align: -1px; }
+.cmp__puce { display: inline-block; width: .7rem; height: .7rem; border-radius: 0; margin-right: .35rem; vertical-align: -1px; }
 .cmp__puce--1906 { background: #C79239; }
 .cmp__puce--1989 { background: #2B5773; outline: 1px solid rgba(255,255,255,.45); }
 .cmp__choix { padding: .9rem 1.2rem; background: var(--surface-2); border-bottom: 1px solid var(--trait); display: grid; gap: .55rem; }
 .cmp__famille { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .cmp__etiquette { flex: 0 0 12.6rem; white-space: nowrap; margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .07em; text-transform: uppercase; color: var(--encre-pale); }
-.cmp__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .32rem .85rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.cmp__bouton { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .32rem .85rem; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
 .cmp__bouton:hover { border-color: var(--matiere); }
 .cmp__bouton[aria-pressed="true"] { background: var(--matiere-fonce); border-color: var(--matiere-fonce); color: #fff; }
 .cmp__panneau { padding: 1.2rem 1.2rem 1.1rem; }
@@ -18,11 +18,11 @@
 .cmp__unite { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--encre-pale); margin: .15rem 0 .9rem; }
 .cmp__barre { display: grid; grid-template-columns: 3.2rem minmax(6rem, 1fr) minmax(11rem, auto); align-items: center; gap: .75rem; margin-bottom: .5rem; }
 .cmp__annee { font-family: var(--donnee); font-size: .75rem; letter-spacing: .05em; color: var(--encre-doux); }
-.cmp__piste { position: relative; height: 1.6rem; background: var(--surface-2); border: 1px solid var(--trait); border-radius: 3px; }
-.cmp__remplissage { position: absolute; top: -1px; bottom: -1px; left: -1px; border: 1px solid rgba(0,0,0,.28); border-radius: 3px 0 0 3px; }
+.cmp__piste { position: relative; height: 1.6rem; background: var(--surface-2); border: 1px solid var(--trait); border-radius: 0; }
+.cmp__remplissage { position: absolute; top: -1px; bottom: -1px; left: -1px; border: 1px solid rgba(0,0,0,.28); border-radius: 0; }
 .cmp__remplissage--1906 { background: #C79239; }
 .cmp__remplissage--1989 { background: #2B5773; }
-.cmp__marge { position: absolute; top: -1px; bottom: -1px; border: 1px solid rgba(0,0,0,.28); border-left: none; border-radius: 0 3px 3px 0; opacity: .55; background-image: repeating-linear-gradient(135deg, currentColor 0 4px, transparent 4px 8px); }
+.cmp__marge { position: absolute; top: -1px; bottom: -1px; border: 1px solid rgba(0,0,0,.28); border-left: none; border-radius: 0; opacity: .55; background-image: repeating-linear-gradient(135deg, currentColor 0 4px, transparent 4px 8px); }
 .cmp__marge--1906 { color: #C79239; }
 .cmp__marge--1989 { color: #2B5773; }
 /* La valeur vit hors de la piste : posée dessus, elle devenait illisible sur

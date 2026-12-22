@@ -1,6 +1,6 @@
 <section class="glc" id="grands-lacs-comparaison" data-reinitialiser aria-label="Comparaison du territoire industriel des Grands Lacs entre les années 1970 et aujourd&#x27;hui">
 <style>
-.glc { --glc-a: #2D5A97; --glc-a-voile: #E3EBF5; --glc-a-encre: #1F4170; --glc-b: #B5561F; --glc-b-voile: #F8E6D9; --glc-b-encre: #7C3A12; --glc-signal: #D2952E; --glc-signal-voile: #FFF6DF; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.glc { --glc-a: #2D5A97; --glc-a-voile: #E3EBF5; --glc-a-encre: #1F4170; --glc-b: #B5561F; --glc-b-voile: #F8E6D9; --glc-b-encre: #7C3A12; --glc-signal: #D2952E; --glc-signal-voile: #FFF6DF; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .glc [hidden] { display: none !important; }
 .glc .glc__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .glc .glc__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
@@ -11,13 +11,13 @@
 .glc .glc__legende > li { display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0; }
 .glc .glc__legende > li::marker { content: none; }
 .glc .glc__legende > li::before { content: none; }
-.glc__cle { width: 1.05rem; height: 1.05rem; border-radius: 4px; background: var(--glc-a); flex: none; }
+.glc__cle { width: 1.05rem; height: 1.05rem; border-radius: 0; background: var(--glc-a); flex: none; }
 .glc__legende > li + li > .glc__cle { background: var(--glc-b); }
-.glc__outil { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .82rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .42rem .95rem; cursor: pointer; }
+.glc__outil { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .82rem; line-height: 1.2; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .95rem; cursor: pointer; }
 .glc__outil:hover { color: var(--encre); background: var(--matiere-voile); }
 .glc__outil:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .glc__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(15.5rem, 30%), 1fr)); grid-auto-flow: row dense; gap: .85rem; }
-.glc__tuile { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
+.glc__tuile { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 0; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
 .glc__tuile.est-active { border-color: var(--glc-signal); box-shadow: 0 0 0 3px var(--glc-signal); }
 .glc__tuile-tete { display: flex; align-items: center; gap: .55rem; width: 100%; margin: 0; padding: .7rem .85rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; text-align: left; color: var(--matiere-fonce); background: none; border: 0; cursor: pointer; }
 .glc__tuile-tete:hover { background: var(--matiere-voile); }
@@ -38,12 +38,12 @@
 .glc__moitie[aria-expanded="false"] .glc__moitie-nom { font-weight: 700; font-size: .95rem; }
 .glc__moitie[aria-expanded="false"] .glc__oeil { display: block; }
 .glc__sr, .glc__annonce { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.glc__detail { grid-column: 1 / -1; display: flex; flex-direction: column; border: 3px solid var(--glc-signal); border-radius: 10px; overflow: hidden; animation: glc-ouvre .22s ease-out; }
+.glc__detail { grid-column: 1 / -1; display: flex; flex-direction: column; border: 3px solid var(--glc-signal); border-radius: 0; overflow: hidden; animation: glc-ouvre .22s ease-out; }
 @keyframes glc-ouvre { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 .glc__cotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); flex: 1 1 auto; }
 .glc__cote { display: flex; flex-direction: column; min-height: 5.4rem; padding: .9rem 1.05rem 1rem; box-sizing: border-box; background: var(--glc-a-voile); }
 .glc__cote--b { background: var(--glc-b-voile); }
-.glc__voile { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; width: 100%; margin: 0; padding: .7rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; color: var(--glc-a-encre); background: none; border: 2px dashed currentColor; border-radius: 8px; cursor: pointer; }
+.glc__voile { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; width: 100%; margin: 0; padding: .7rem; box-sizing: border-box; font-family: var(--titre); font-weight: 700; font-size: .95rem; line-height: 1.25; color: var(--glc-a-encre); background: none; border: 2px dashed currentColor; border-radius: 0; cursor: pointer; }
 .glc__cote--b .glc__voile { color: var(--glc-b-encre); }
 .glc__voile > small { font-weight: 500; font-size: .78rem; }
 .glc__voile:hover { background: rgba(255,255,255,.55); }
@@ -55,9 +55,9 @@
 .glc__ecart { display: flex; flex-direction: column; padding: .85rem 1.05rem; background: var(--glc-signal-voile); }
 .glc__ecart .glc__voile { flex-direction: row; flex-wrap: wrap; gap: .3rem .7rem; color: var(--encre); border-color: var(--glc-signal); }
 .glc .glc__ecart-texte { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .5rem .85rem; margin: 0; font-size: .97rem; line-height: 1.55; color: var(--encre); }
-.glc__ecart-texte > strong { flex: none; padding: .22rem .65rem; border-radius: 100px; background: var(--glc-signal); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .78rem; line-height: 1.4; }
+.glc__ecart-texte > strong { flex: none; padding: .22rem .65rem; border-radius: 0; background: var(--glc-signal); color: #1A2530; font-family: var(--titre); font-weight: 700; font-size: .78rem; line-height: 1.4; }
 .glc__ecart-texte > span { flex: 1 1 16rem; }
-.glc .glc__attente { display: none; grid-column: 1 / -1; align-items: center; justify-content: center; margin: 0; padding: 1rem; border: 2px dashed var(--trait); border-radius: 10px; font-family: var(--titre); font-weight: 600; font-size: 1.15rem; color: var(--encre-pale); text-align: center; }
+.glc .glc__attente { display: none; grid-column: 1 / -1; align-items: center; justify-content: center; margin: 0; padding: 1rem; border: 2px dashed var(--trait); border-radius: 0; font-family: var(--titre); font-weight: 600; font-size: 1.15rem; color: var(--encre-pale); text-align: center; }
 /* Plein écran : la mosaïque en haut, le critère choisi en grand en bas, sur tout l'écran. */
 .glc.est-plein-ecran { display: flex; flex-direction: column; height: 100vh; overflow: auto; }
 .glc.est-plein-ecran .glc__corps { width: 100%; max-width: none; box-sizing: border-box; }

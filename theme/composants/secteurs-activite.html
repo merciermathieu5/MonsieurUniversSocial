@@ -1,11 +1,11 @@
 <section class="sac" id="secteurs-activite" aria-label="Les trois secteurs d'activité économique">
 <style>
-.sac { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; }
+.sac { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; }
 .sac .sac__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .sac .sac__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .sac__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
 .sac__onglets { display: flex; flex-wrap: wrap; gap: .4rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); background: var(--surface-2); }
-.sac__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.sac__onglet { font-family: var(--titre); font-weight: 600; font-size: .84rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem .95rem; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .sac__onglet:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .sac__onglet.est-actif { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 .sac__panneau { display: none; padding: 1.3rem 1.4rem 1.4rem; }
@@ -14,12 +14,12 @@
 .sac__grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .75rem; }
 .sac li::before { content: none; display: none; }
 .sac__grille > li::marker { content: ""; }
-.sac__bloc { list-style: none; background: var(--surface-2); border-left: 3px solid var(--matiere); border-radius: 0 var(--rayon) var(--rayon) 0; padding: .9rem 1.1rem; }
+.sac__bloc { list-style: none; background: var(--surface-2); border-top: 3px solid var(--matiere); border-radius: 0; padding: .9rem 1.1rem; }
 .sac__bloc::marker { content: ""; }
-.sac__bloc--ici { border-left-color: var(--encre-pale); }
+.sac__bloc--ici { border-top-color: var(--encre-pale); }
 .sac__quoi { display: block; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); margin-bottom: .3rem; }
 .sac__texte { display: block; margin: 0; font-size: .93rem; line-height: 1.55; }
-.sac__part { margin: 1.1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: var(--rayon); font-size: .93rem; line-height: 1.6; }
+.sac__part { margin: 1.1rem 0 0; padding: .85rem 1.1rem; background: var(--matiere-voile); border-radius: 0; font-size: .93rem; line-height: 1.6; }
 .sac__part strong { color: var(--matiere-fonce); }
 html[data-sombre="on"] .sac .sac__entete { background: var(--matiere-voile); }
 html[data-sombre="on"] .sac .sac__titre { color: var(--encre); }

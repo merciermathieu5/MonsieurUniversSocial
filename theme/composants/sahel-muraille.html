@@ -1,6 +1,6 @@
 <section class="smv" id="sahel-muraille" data-reinitialiser aria-label="Carte interactive&nbsp;: le Sahel et la Grande Muraille verte">
 <style>
-.smv { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; clear: both; container: smv / inline-size; }
+.smv { margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; clear: both; container: smv / inline-size; }
 .smv .smv__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .smv .smv__titre { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; color: #fff; }
 .smv .smv__consigne { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.65); }
@@ -20,7 +20,7 @@ html[data-sombre="on"] .smv .smv__consigne { color: var(--encre-pale); }
 .smv__terre { fill: var(--smv-terre); stroke: var(--smv-cote); stroke-width: .6px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .smv__etiquettes text { font-family: var(--titre); paint-order: stroke; stroke: var(--smv-halo); stroke-linejoin: round; pointer-events: none; }
 .smv .smv__outils { position: absolute; right: .55rem; bottom: .55rem; z-index: 2; display: flex; flex-direction: column; gap: .3rem; }
-.smv .smv__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
+.smv .smv__bouton-carte { font-family: var(--titre); font-weight: 600; font-size: .78rem; line-height: 1; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .7rem; cursor: pointer; box-shadow: 0 1px 3px rgba(20, 30, 40, .12); }
 .smv .smv__bouton-carte:hover { color: var(--matiere-fonce); background: var(--matiere-voile); }
 .smv .smv__bouton-carte:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__zoom { width: 2rem; height: 2rem; padding: 0; font-size: 1.05rem; }
@@ -31,14 +31,14 @@ html[data-sombre="on"] .smv .smv__consigne { color: var(--encre-pale); }
 .smv .smv__barre-titre { margin: 0 0 .35rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__puces { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: 0; list-style: none; }
 .smv .smv__puces > li { margin: 0; padding: 0; }
-.smv .smv__puce { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .3rem .8rem; cursor: pointer; font-variant-numeric: tabular-nums; }
+.smv .smv__puce { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--titre); font-weight: 600; font-size: .8rem; color: var(--encre-doux); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .3rem .8rem; cursor: pointer; font-variant-numeric: tabular-nums; }
 .smv .smv__puce:hover { background: var(--matiere-voile); }
 .smv .smv__puce:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__puce[aria-pressed="true"] { color: #fff; background: var(--matiere); border-color: var(--matiere); }
 html[data-sombre="on"] .smv .smv__puce[aria-pressed="true"] { color: #10171F; }
 .smv .smv__puce:disabled { opacity: .4; cursor: not-allowed; }
 .smv .smv__couche { padding-left: .45rem; }
-.smv .smv__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 4px; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
+.smv .smv__couche-case { width: 1rem; height: 1rem; flex: none; border-radius: 0; border: 1.5px solid var(--encre-pale); background: var(--surface); position: relative; }
 .smv .smv__couche[aria-pressed="true"] { color: var(--matiere-fonce); background: var(--surface); border-color: var(--matiere); }
 .smv .smv__couche[aria-pressed="true"] .smv__couche-case { background: var(--matiere); border-color: var(--matiere); }
 .smv .smv__couche[aria-pressed="true"] .smv__couche-case::after { content: ""; position: absolute; left: .28rem; top: .08rem; width: .28rem; height: .55rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
@@ -49,8 +49,8 @@ html[data-sombre="on"] .smv .smv__couche[aria-pressed="true"] .smv__couche-case:
 .smv .smv__vue:focus-visible { outline: 2px solid var(--matiere); outline-offset: -3px; }
 .smv .smv__surtitre { display: block; margin: 0 0 .3rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__intertitre { margin: 0 0 .7rem; font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.25; letter-spacing: -.01em; color: var(--matiere-fonce); display: flex; align-items: center; gap: .5rem; }
-.smv .smv__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 3px; border: 1px solid rgba(0,0,0,.18); }
-.smv .smv__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: var(--rayon); }
+.smv .smv__pastille { width: .85rem; height: .85rem; flex: none; border-radius: 0; border: 1px solid rgba(0,0,0,.18); }
+.smv .smv__chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; margin: 0 0 .9rem; padding: .7rem .8rem; background: var(--surface-2); border-radius: 0; }
 .smv .smv__chiffres > div { min-width: 0; }
 .smv .smv__chiffres dt { margin: 0; font-family: var(--donnee); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__chiffres dd { margin: .1rem 0 0; font-family: var(--titre); font-weight: 600; font-size: .98rem; color: var(--encre); font-variant-numeric: tabular-nums; }
@@ -58,13 +58,13 @@ html[data-sombre="on"] .smv .smv__couche[aria-pressed="true"] .smv__couche-case:
 .smv .smv__rubrique { display: block; margin: .2rem 0 .4rem; font-family: var(--donnee); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--encre-pale); }
 .smv .smv__liste { display: flex; flex-direction: column; gap: .3rem; margin: 0 0 .9rem; padding: 0; list-style: none; }
 .smv .smv__liste > li { margin: 0; padding: 0; }
-.smv .smv__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); padding: .42rem .65rem; cursor: pointer; }
+.smv .smv__choisir { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; font-family: var(--titre); font-size: .88rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .42rem .65rem; cursor: pointer; }
 .smv .smv__choisir:hover { background: var(--matiere-voile); border-color: var(--matiere); }
 .smv .smv__choisir:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__choisir[aria-pressed="true"] { border-color: var(--signal); box-shadow: inset 3px 0 0 var(--signal); }
 .smv .smv__choisir-nom { flex: 1; min-width: 0; font-weight: 600; }
 .smv .smv__choisir-val { flex: none; font-family: var(--donnee); font-size: .75rem; color: var(--encre-pale); font-variant-numeric: tabular-nums; }
-.smv .smv__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .38rem .9rem; cursor: pointer; }
+.smv .smv__retour { font-family: var(--titre); font-weight: 600; font-size: .82rem; color: var(--matiere-fonce); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .38rem .9rem; cursor: pointer; }
 .smv .smv__retour:hover { background: var(--matiere-voile); }
 .smv .smv__retour:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .smv .smv__actions { display: flex; flex-wrap: wrap; gap: .4rem; }
@@ -131,10 +131,10 @@ html[data-sombre="on"] .smv__etiquette--mer { fill: #9CC7EC; }
 .smv .smv__jauges { margin: 0 0 1rem; display: grid; gap: .7rem; }
 .smv .smv__jauge-nom { display: flex; justify-content: space-between; gap: .5rem; font-family: var(--titre); font-size: .82rem; color: var(--encre-doux); margin-bottom: .25rem; }
 .smv .smv__jauge-nom strong { color: var(--encre); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.smv .smv__jauge { height: .6rem; border-radius: 100px; background: var(--surface-2); overflow: hidden; }
-.smv .smv__jauge > span { display: block; height: 100%; min-width: 3px; background: var(--smv-ggw-fort); border-radius: 100px; }
+.smv .smv__jauge { height: .6rem; border-radius: 0; background: var(--surface-2); overflow: hidden; }
+.smv .smv__jauge > span { display: block; height: 100%; min-width: 3px; background: var(--smv-ggw-fort); border-radius: 0; }
 .smv .smv__jauge--objectif > span { background: repeating-linear-gradient(90deg, var(--smv-ggw) 0 6px, transparent 6px 9px); border: 1px solid var(--smv-ggw-fort); box-sizing: border-box; }
-.smv .smv__definition { margin: 0 0 .85rem; padding: .6rem .8rem; border-radius: var(--rayon); background: var(--matiere-voile); font-size: .9rem; line-height: 1.5; }
+.smv .smv__definition { margin: 0 0 .85rem; padding: .6rem .8rem; border-radius: 0; background: var(--matiere-voile); font-size: .9rem; line-height: 1.5; }
 @media (max-width: 40rem) {
   .smv .smv__groupe { flex: 1 1 100%; min-width: 0; }
   .smv .smv__puces { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }

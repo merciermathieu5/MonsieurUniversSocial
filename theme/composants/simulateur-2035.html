@@ -1,6 +1,6 @@
 <section class="s35" id="simulateur-2035" data-reinitialiser aria-label="Simulateur : combler les besoins en électricité du Québec d'ici 2035">
 <style>
-.s35 { clear: both; --s35-econ: #6E9A54; --s35-vent: #5FA3C9; --s35-eau: #2D6A9F; --s35-soleil: #D2952E; --s35-gaz: #8A6A57; --s35-cible: rgba(46, 125, 79, .16); --s35-ok: #2E7D4F; --s35-alerte: #B5561F; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); overflow: hidden; overflow: clip; }
+.s35 { clear: both; --s35-econ: #6E9A54; --s35-vent: #5FA3C9; --s35-eau: #2D6A9F; --s35-soleil: #D2952E; --s35-gaz: #8A6A57; --s35-cible: rgba(46, 125, 79, .16); --s35-ok: #2E7D4F; --s35-alerte: #B5561F; margin: 1.2rem 0 2rem; border: 1px solid var(--trait); border-radius: 0; background: var(--surface); overflow: hidden; overflow: clip; }
 html[data-sombre="on"] .s35 { --s35-econ: #8DBA73; --s35-vent: #8EC3E0; --s35-eau: #5B9BD5; --s35-soleil: #E5AC44; --s35-gaz: #B9957F; --s35-cible: rgba(127, 203, 156, .18); --s35-ok: #7FCB9C; --s35-alerte: #F0B48C; }
 .s35 [hidden] { display: none !important; }
 .s35 .s35__entete { background: var(--matiere-fonce); color: #fff; padding: .55rem 1.2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -15,7 +15,7 @@ html[data-sombre="on"] .s35 .s35__consigne { color: var(--encre-pale); }
 .s35__total { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin: 0 0 .45rem; font-family: var(--titre); }
 .s35__total-valeur { font-weight: 700; font-size: 1.45rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .s35__total-cible { font-size: .82rem; color: var(--encre-doux); }
-.s35__jauge { position: relative; height: 1.9rem; border-radius: 6px; background: var(--fond-creux, var(--trait)); overflow: hidden; }
+.s35__jauge { position: relative; height: 1.9rem; border-radius: 0; background: var(--fond-creux, var(--trait)); overflow: hidden; }
 .s35__zone { position: absolute; z-index: 1; top: 0; bottom: 0; pointer-events: none; background: var(--s35-cible); border-left: 2px dashed var(--s35-ok); border-right: 2px dashed var(--s35-ok); box-sizing: border-box; }
 .s35__pile { position: absolute; top: 0; bottom: 0; left: 0; right: 0; display: flex; gap: 2px; }
 .s35__morceau { flex: none; }
@@ -30,24 +30,24 @@ html[data-sombre="on"] .s35 .s35__consigne { color: var(--encre-pale); }
 .s35__plan-legende { margin: 0 0 .2rem; font-family: var(--titre); font-size: .78rem; font-weight: 700; color: var(--encre-doux); }
 .s35__plan .s35__jauge { height: 1.1rem; }
 .s35__moyens { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .75rem; }
-.s35__moyen { display: flex; flex-direction: column; gap: .4rem; margin: 0; padding: .75rem .85rem .8rem; border: 1px solid var(--trait); border-left: 6px solid var(--c); border-radius: 0 8px 8px 0; background: var(--surface); }
+.s35__moyen { display: flex; flex-direction: column; gap: .4rem; margin: 0; padding: .75rem .85rem .8rem; border: 1px solid var(--trait); border-left: 6px solid var(--c); border-radius: 0; background: var(--surface); }
 .s35__moyen-tete { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
 .s35 .s35__nom { margin: 0; font-family: var(--titre); font-weight: 700; font-size: .95rem; color: var(--encre); }
 .s35__valeur { flex: none; font-family: var(--titre); font-weight: 700; font-size: .95rem; color: var(--encre); font-variant-numeric: tabular-nums; }
 .s35 .s35__quoi { margin: 0; font-family: var(--corps); font-size: .92rem; line-height: 1.4; color: var(--encre-doux); }
 .s35__moyen input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 1.4rem; margin: .1rem 0; background: transparent; cursor: pointer; }
-.s35__moyen input[type="range"]::-webkit-slider-runnable-track { height: .45rem; border-radius: 1rem; background: var(--trait); }
-.s35__moyen input[type="range"]::-moz-range-track { height: .45rem; border-radius: 1rem; background: var(--trait); }
-.s35__moyen input[type="range"]::-moz-range-progress { height: .45rem; border-radius: 1rem; background: var(--c); }
+.s35__moyen input[type="range"]::-webkit-slider-runnable-track { height: .45rem; border-radius: 0; background: var(--trait); }
+.s35__moyen input[type="range"]::-moz-range-track { height: .45rem; border-radius: 0; background: var(--trait); }
+.s35__moyen input[type="range"]::-moz-range-progress { height: .45rem; border-radius: 0; background: var(--c); }
 .s35__moyen input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; box-sizing: border-box; width: 1.2rem; height: 1.2rem; margin-top: -.375rem; border-radius: 50%; background: var(--c); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
 .s35__moyen input[type="range"]::-moz-range-thumb { box-sizing: border-box; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--c); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--encre-pale); }
-.s35__moyen input[type="range"]:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 1rem; }
+.s35__moyen input[type="range"]:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; border-radius: 0; }
 .s35 .s35__compte { margin: 0; font-family: var(--titre); font-size: .78rem; color: var(--encre-pale); }
-.s35 .s35__territoire { margin: .1rem 0 0; padding: .45rem .6rem; border-radius: 6px; background: var(--matiere-voile); font-family: var(--corps); font-size: .9rem; line-height: 1.4; color: var(--encre-doux); transition: color .2s; }
+.s35 .s35__territoire { margin: .1rem 0 0; padding: .45rem .6rem; border-radius: 0; background: var(--matiere-voile); font-family: var(--corps); font-size: .9rem; line-height: 1.4; color: var(--encre-doux); transition: color .2s; }
 .s35 .s35__territoire strong { font-family: var(--titre); font-size: .78rem; letter-spacing: .02em; }
 .s35__moyen.est-actif .s35__territoire { color: var(--encre); }
 .s35__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
-.s35__bouton { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 100px; padding: .45rem 1rem; cursor: pointer; }
+.s35__bouton { margin: 0; font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--encre); background: var(--surface); border: 1px solid var(--trait); border-radius: 0; padding: .45rem 1rem; cursor: pointer; }
 .s35__bouton:hover { background: var(--matiere-voile); }
 .s35__bouton:focus-visible { outline: 2px solid var(--matiere); outline-offset: 2px; }
 .s35 .s35__bilan { margin: .8rem 0 0; padding: .65rem .85rem; border-left: 4px solid var(--matiere); border-radius: 0; background: var(--matiere-voile); font-family: var(--corps); font-size: .98rem; line-height: 1.45; color: var(--encre); }
