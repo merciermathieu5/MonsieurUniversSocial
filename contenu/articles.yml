@@ -24,6 +24,56 @@
 
 articles:
 
+  # ---------------- À JUGER ----------------
+  - adresse: "https://ici.radio-canada.ca/article/info/2308963/parcs-canada-coupes-postes-restructuration"
+    fiche: "13"
+    media: "Radio-Canada"
+    date: "2026-12-22"
+    titre: "La restructuration de Parcs Canada épargnera 800 postes"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/actualites/environnement/2026-12-22/camions-nacelles-d-hydro-quebec/la-difficile-electrification-d-un-symbole.php"
+    fiche: "07"
+    media: "La Presse"
+    date: "2026-12-22"
+    titre: "Camions-nacelles d’Hydro-Québec | La difficile électrification d’un symbole"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/actualites/2026-12-22/une-nuit-a-un-barrage-routier/caline-j-ai-pete-la-balloune.php"
+    fiche: "07"
+    media: "La Presse"
+    date: "2026-12-22"
+    titre: "Une nuit à un barrage routier | « Câline, j’ai pété la balloune ! »"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2561918/transformer-fumier-vache-en-gaz-naturel-pari-reussi-13-producteurs"
+    fiche: "10"
+    media: "Radio-Canada"
+    date: "2026-12-21"
+    titre: "Transformer le fumier de vache en gaz naturel : le pari réussi de plusieurs producteurs"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/videos/1-10841524/trois-brise-glaces-prets-a-partir-dans-port-quebec-malgre-absence-glace"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-21"
+    titre: "Trois brise-glaces prêts à partir dans le port de Québec malgré l'absence de glace"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2308914/brise-glace-quebec-garde-cotiere"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-21"
+    titre: "« On attend la glace! » : les brise-glaces prêts à partir dans le port de Québec"
+    garder: ""
+    note: ""
+
+
   # ---------------- PUBLIÉS (O) ----------------
   - adresse: "https://ici.radio-canada.ca/article/info/2308612/parcs-canada-emplois-gaspesie"
     fiche: "13"
@@ -48,6 +98,7 @@ articles:
     titre: "Que reste-t-il de l’industrie automobile canadienne?"
     garder: "O"
     note: ""
+    echecs: 1
 
   - adresse: "https://www.journaldemontreal.com/2026/12/18/puissant-seisme-de-magnitude-71-pres-du-japon"
     fiche: "04"
