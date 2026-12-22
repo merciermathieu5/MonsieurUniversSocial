@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/geographie/02-metropole">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--fiche">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie est-actif"
 aria-current="page">Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole" aria-current="page"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -60,6 +128,8 @@ aria-current="page">Géographie</a>
 <li>Montréal (obligatoire)</li>          </ul>
         </div>
       <div class="actions">
+        <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
+                aria-controls="parcours">Territoires <span aria-hidden="true">&#9662;</span></button>
         <button type="button" class="declencheur" data-bascule="classe"
                 aria-pressed="false"><span aria-hidden="true">&#8599;</span> Mode classe</button>
         <button type="button" class="declencheur" data-bascule="diapo"
@@ -72,13 +142,7 @@ aria-current="page">Géographie</a>
     <img class="mascotte" src="/medias/mascotte/longue-vue.png" alt="" aria-hidden="true">
   </header>
 
-  <nav class="frise" aria-label="Territoires">
-    <button type="button" class="frise__bascule" aria-expanded="false"
-            aria-controls="frise-piste">
-      <span class="frise__etiquette">Territoires</span>
-      <span class="frise__compteur donnee">1 / 11</span>
-      <span class="frise__chevron" aria-hidden="true">&#9662;</span>
-    </button>
+  <nav class="frise" id="parcours" hidden aria-label="Territoires">
     <div class="frise__contenu" id="frise-piste" style="--crans: 7">
     <p class="frise__cycle">Territoire urbain et territoire région</p>
     <ol class="frise__piste">
@@ -196,7 +260,7 @@ aria-current="page">
 
     <div class="texte">
       <h2 id="mise-en-contexte">Mise en contexte</h2>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Une ville concentre les habitants, les services et les activités" src="../medias/02-metropole/contexte-metropole.jpg" /><figcaption><span class="figure-legende">Une ville concentre les habitants, les services et les activités</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Contexte, dossier documentaire Territoire urbain : la métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/contexte-metropole" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:1.778"><img loading="lazy" decoding="async" alt="Une ville concentre les habitants, les services et les activités" src="../medias/02-metropole/contexte-metropole.jpg" /><figcaption><span class="figure-legende">Une ville concentre les habitants, les services et les activités</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Contexte, dossier documentaire Territoire urbain : la métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/contexte-metropole" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
 <p>Le territoire urbain occupe une place de plus en plus grande dans le monde.
 Selon les définitions utilisées par les pays eux-mêmes, 58 % de la population
 mondiale vivait en ville en 2025, contre 20 % en 1950. L'étude de différents
@@ -255,7 +319,7 @@ s'entassent dans des bidonvilles.</p>
 </ol>
 </aside>
 <h2 id="situer-montreal">Situer Montréal</h2>
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="L'île de Montréal, le fleuve Saint-Laurent et les rivières qui l'entourent" src="../medias/02-metropole/carte-ile-montreal.png" /><figcaption><span class="figure-legende">L'île de Montréal, le fleuve Saint-Laurent et les rivières qui l'entourent</span></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:0.963"><img loading="lazy" decoding="async" alt="L'île de Montréal, le fleuve Saint-Laurent et les rivières qui l'entourent" src="../medias/02-metropole/carte-ile-montreal.png" /><figcaption><span class="figure-legende">L'île de Montréal, le fleuve Saint-Laurent et les rivières qui l'entourent</span></figcaption></figure>
 <p>Trois territoires portent le nom de Montréal et il faut les distinguer, parce
 que leurs chiffres de population et de densité ne sont pas les mêmes.</p>
 <div class="cartes">
@@ -1368,7 +1432,7 @@ html[data-sombre="on"] .mtt .mtt__retour--principal, html[data-sombre="on"] .mtt
 </ol>
 </aside>
 <h2 id="la-population-de-la-metropole">La population de la métropole</h2>
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="La population de la région métropolitaine" src="../medias/02-metropole/population-rmm.png" /><figcaption><span class="figure-legende">La population de la région métropolitaine</span></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:1.895"><img loading="lazy" decoding="async" alt="La population de la région métropolitaine" src="../medias/02-metropole/population-rmm.png" /><figcaption><span class="figure-legende">La population de la région métropolitaine</span></figcaption></figure>
 <p>La métropole montréalaise demeure le principal pôle de population au Québec. Sa
 région métropolitaine concentre environ la moitié des habitants de la province.
 Après un ralentissement marqué pendant la pandémie, la croissance a rebondi
@@ -2007,7 +2071,7 @@ l'île, dépassent la ville de Montréal.</p>
 </figure></div>
 
 <h3 id="une-population-multiethnique">Une population multiethnique</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'intersection de la rue Sainte-Catherine, au centre-ville" src="../medias/02-metropole/sainte-catherine.jpg" /><figcaption><span class="figure-legende">L'intersection de la rue Sainte-Catherine, au centre-ville</span><details class="credit"><summary>Source</summary><span>D. Benjamin Miller, Intersection of Ste-Catherine and City Councillors, Montréal (2023), <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-5-montreal-capitale-economique-de-la-province" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons Universal Public Domain Dedication.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.499"><img loading="lazy" decoding="async" alt="L'intersection de la rue Sainte-Catherine, au centre-ville" src="../medias/02-metropole/sainte-catherine.jpg" /><figcaption><span class="figure-legende">L'intersection de la rue Sainte-Catherine, au centre-ville</span><details class="credit"><summary>Source</summary><span>D. Benjamin Miller, Intersection of Ste-Catherine and City Councillors, Montréal (2023), <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-5-montreal-capitale-economique-de-la-province" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons Universal Public Domain Dedication.</span></details></figcaption></figure>
 <p>La population de Montréal est très diversifiée. Une part importante des
 Montréalais n'est pas née au Canada, et leur première langue n'est ni le
 français ni l'anglais. Ce phénomène porte le nom de multiethnicité. Le
@@ -2041,7 +2105,7 @@ Repère ton quartier ou celui d'un membre de ta famille.</p>
 </ol>
 </aside>
 <h2 id="se-deplacer-dans-la-metropole">Se déplacer dans la métropole</h2>
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Entrer dans l'île de Montréal et en sortir" src="../medias/02-metropole/ponts-montreal.jpg" /><figcaption><span class="figure-legende">Entrer dans l'île de Montréal et en sortir</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Entrer et sortir de Montréal, dossier Montréal, se déplacer dans une métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-1-entrer-et-sortir-de-montreal" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:1.794"><img loading="lazy" decoding="async" alt="Entrer dans l'île de Montréal et en sortir" src="../medias/02-metropole/ponts-montreal.jpg" /><figcaption><span class="figure-legende">Entrer dans l'île de Montréal et en sortir</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Entrer et sortir de Montréal, dossier Montréal, se déplacer dans une métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-1-entrer-et-sortir-de-montreal" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
 <p>Une grande densité de population et une forte concentration d'emplois et de
 services exigent des infrastructures de transport nombreuses et variées.
 Toutes les métropoles de la planète vivent avec cette réalité et Montréal ne
@@ -3926,7 +3990,7 @@ métropole d'une ville ordinaire. New York, pour sa part, se déplace surtout en
 transport en commun : un New-Yorkais sur quatre les utilise pour se rendre au
 travail, découragé par le prix du stationnement et par les péages.</p>
 <p class="source-texte">Source : Service national du RÉCIT, domaine de l'univers social</p>
-<div class="galerie"><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Le Montréal souterrain" src="../medias/02-metropole/plan-reso.png" /><figcaption><span class="figure-legende">Le Montréal souterrain</span></figcaption></figure><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Les autoroutes de la région métropolitaine" src="../medias/02-metropole/reseau-routier-rmm.png" /><figcaption><span class="figure-legende">Les autoroutes de la région métropolitaine</span></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="La gare Grand Central, à New York" src="../medias/02-metropole/grand-central.jpg" /><figcaption><span class="figure-legende">La gare Grand Central, à New York</span><details class="credit"><summary>Source</summary><span>Alex Proimos, Grand Central Terminal (2011), repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-4-transport" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--carte" style="--r:1.319"><img loading="lazy" decoding="async" alt="Le Montréal souterrain" src="../medias/02-metropole/plan-reso.png" /><figcaption><span class="figure-legende">Le Montréal souterrain</span></figcaption></figure><figure class="illustration illustration--carte" style="--r:1.312"><img loading="lazy" decoding="async" alt="Les autoroutes de la région métropolitaine" src="../medias/02-metropole/reseau-routier-rmm.png" /><figcaption><span class="figure-legende">Les autoroutes de la région métropolitaine</span></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.499"><img loading="lazy" decoding="async" alt="La gare Grand Central, à New York" src="../medias/02-metropole/grand-central.jpg" /><figcaption><span class="figure-legende">La gare Grand Central, à New York</span><details class="credit"><summary>Source</summary><span>Alex Proimos, Grand Central Terminal (2011), repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-4-transport" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
@@ -4182,7 +4246,7 @@ personnes qui font ce trajet chaque jour, dont 94 % en automobile.</p>
 <figcaption>Contrer l'étalement urbain, pourquoi et comment?</figcaption>
 </figure>
 
-<div class="galerie"><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'étalement du bâti autour de Montréal" src="../medias/02-metropole/etalement-urbain.png" /><figcaption><span class="figure-legende">L'étalement du bâti autour de Montréal</span></figcaption></figure><figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Montréal vue de nuit depuis l'espace" src="../medias/02-metropole/montreal-nuit-satellite.jpg" /><figcaption><span class="figure-legende">Montréal vue de nuit depuis l'espace</span><details class="credit"><summary>Source</summary><span>NASA's Earth Observatory, Montreal at Night - NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Montreal_at_Night_-_NASA_Earth_Observatory.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--flottant" style="--r:1.875"><img loading="lazy" decoding="async" alt="L'étalement du bâti autour de Montréal" src="../medias/02-metropole/etalement-urbain.png" /><figcaption><span class="figure-legende">L'étalement du bâti autour de Montréal</span></figcaption></figure><figure class="illustration illustration--large" style="--r:1.5"><img loading="lazy" decoding="async" alt="Montréal vue de nuit depuis l'espace" src="../medias/02-metropole/montreal-nuit-satellite.jpg" /><figcaption><span class="figure-legende">Montréal vue de nuit depuis l'espace</span><details class="credit"><summary>Source</summary><span>NASA's Earth Observatory, Montreal at Night - NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Montreal_at_Night_-_NASA_Earth_Observatory.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
 <h3 id="letalement-urbain-et-les-terres-agricoles">L'étalement urbain et les terres agricoles</h3>
 <p>Le gouvernement de René Lévesque, porté au pouvoir en 1976, fait adopter la
 <strong>Loi sur la protection du territoire agricole</strong>, sanctionnée le 22 décembre
@@ -5008,7 +5072,7 @@ html[data-sombre="on"] .enj__etape--bout[aria-current="step"] > .enj__etape-nom 
 </section>
 
 <h3 id="la-gestion-des-dechets">La gestion des déchets</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'enfouissement des déchets du Grand Montréal" src="../medias/02-metropole/dechets-grand-montreal.jpg" /><figcaption><span class="figure-legende">L'enfouissement des déchets du Grand Montréal</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Enfouissement des déchets, dossier Territoire urbain : la métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-13-enfouissement-des-dechets" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.2"><img loading="lazy" decoding="async" alt="L'enfouissement des déchets du Grand Montréal" src="../medias/02-metropole/dechets-grand-montreal.jpg" /><figcaption><span class="figure-legende">L'enfouissement des déchets du Grand Montréal</span><details class="credit"><summary>Source</summary><span>Service national du RÉCIT, domaine de l'univers social, Enfouissement des déchets, dossier Territoire urbain : la métropole, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-13-enfouissement-des-dechets" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
 <p>La concentration de population produit aussi une concentration de déchets. En
 2020, le Grand Montréal produisait environ 758 kg de déchets par personne par
 année, tous secteurs confondus. Plus de la moitié des ordures de la région sont
@@ -5081,7 +5145,7 @@ concentration de lieux de pouvoir. Ce sont les espaces physiques où se prennent
 les décisions qui influencent un territoire à l'échelle régionale, nationale ou
 internationale. On les range habituellement en trois catégories.</p>
 <h3 id="le-pouvoir-politique-et-administratif">Le pouvoir politique et administratif</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le siège des Nations unies, à New York" src="../medias/02-metropole/siege-onu.jpg" /><figcaption><span class="figure-legende">Le siège des Nations unies, à New York</span><details class="credit"><summary>Source</summary><span>qwesy qwesy, Le siège des Nations unies, repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-10-des-lieux-de-pouvoir-politique" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.333"><img loading="lazy" decoding="async" alt="Le siège des Nations unies, à New York" src="../medias/02-metropole/siege-onu.jpg" /><figcaption><span class="figure-legende">Le siège des Nations unies, à New York</span><details class="credit"><summary>Source</summary><span>qwesy qwesy, Le siège des Nations unies, repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-10-des-lieux-de-pouvoir-politique" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
 <p>Ce pouvoir se concentre dans des institutions comme l'hôtel de ville, les
 ministères et les consulats. Ces lieux se trouvent souvent dans le centre
 historique de la ville. Les métropoles accueillent aussi les sièges
@@ -5103,9 +5167,9 @@ National, le Groupe Jean Coutu, la Banque Nationale ou Dollarama. Des zones
 commerciales majeures comme la rue Sainte-Catherine, les Galeries d'Anjou ou
 le Royalmount appartiennent au même ensemble.</p>
 <p class="source-texte">Source : Service national du RÉCIT, domaine de l'univers social</p>
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="La Bourse de New York" src="../medias/02-metropole/bourse-new-york.jpg" /><figcaption><span class="figure-legende">La Bourse de New York</span><details class="credit"><summary>Source</summary><span>Bones64, Bourse de New York (2016), Pixabay, reprise dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-9-des-lieux-de-pouvoir-financier" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Libre de droits.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le centre-ville de Montréal vu du mont Royal" src="../medias/02-metropole/centre-ville-mont-royal.jpg" /><figcaption><span class="figure-legende">Le centre-ville de Montréal vu du mont Royal</span><details class="credit"><summary>Source</summary><span>Taxiarchos228, Montreal - QC - Skyline, <a href="https://commons.wikimedia.org/wiki/File:Montreal_-_QC_-_Skyline.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 3.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.499"><img loading="lazy" decoding="async" alt="La Bourse de New York" src="../medias/02-metropole/bourse-new-york.jpg" /><figcaption><span class="figure-legende">La Bourse de New York</span><details class="credit"><summary>Source</summary><span>Bones64, Bourse de New York (2016), Pixabay, reprise dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-9-des-lieux-de-pouvoir-financier" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Libre de droits.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.548"><img loading="lazy" decoding="async" alt="Le centre-ville de Montréal vu du mont Royal" src="../medias/02-metropole/centre-ville-mont-royal.jpg" /><figcaption><span class="figure-legende">Le centre-ville de Montréal vu du mont Royal</span><details class="credit"><summary>Source</summary><span>Taxiarchos228, Montreal - QC - Skyline, <a href="https://commons.wikimedia.org/wiki/File:Montreal_-_QC_-_Skyline.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 3.0.</span></details></figcaption></figure></div>
 <h3 id="le-pouvoir-culturel-et-de-savoirs">Le pouvoir culturel et de savoirs</h3>
-<figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="La Bibliothèque nationale de France, à Paris" src="../medias/02-metropole/services-paris.jpg" /><figcaption><span class="figure-legende">La Bibliothèque nationale de France, à Paris</span><details class="credit"><summary>Source</summary><span>Thesupermat, Vue globale de la BNF (2009), reprise dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-3-concentration-services" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--gauche" style="--r:1.333"><img loading="lazy" decoding="async" alt="La Bibliothèque nationale de France, à Paris" src="../medias/02-metropole/services-paris.jpg" /><figcaption><span class="figure-legende">La Bibliothèque nationale de France, à Paris</span><details class="credit"><summary>Source</summary><span>Thesupermat, Vue globale de la BNF (2009), reprise dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-3-concentration-services" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
 <p>Les universités, les grands musées et les sièges des médias forment des pôles
 d'influence culturels qui participent à la diffusion de la culture et des
 savoirs. Montréal compte deux hôpitaux universitaires, le CUSM et le CHUM,
@@ -5155,7 +5219,7 @@ une immunité de juridiction civile pour les décisions liées à sa mission.</p
 </figure></div>
 
 <h3 id="le-festival-international-de-jazz-de-montreal">Le Festival international de jazz de Montréal</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le Festival international de jazz de Montréal" src="../medias/02-metropole/jazz-montreal.jpg" /><figcaption><span class="figure-legende">Le Festival international de jazz de Montréal</span><details class="credit"><summary>Source</summary><span>Matias Garabedian, Festival international de jazz de Montréal (2012), repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-7-evenements-culturels" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.509"><img loading="lazy" decoding="async" alt="Le Festival international de jazz de Montréal" src="../medias/02-metropole/jazz-montreal.jpg" /><figcaption><span class="figure-legende">Le Festival international de jazz de Montréal</span><details class="credit"><summary>Source</summary><span>Matias Garabedian, Festival international de jazz de Montréal (2012), repris dans le dossier du RÉCIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-7-evenements-culturels" rel="noopener" target="_blank">Service national du RÉCIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
 <p>Le Festival international de jazz de Montréal occupe la Place des festivals,
 dans le Quartier des spectacles, un espace d'un kilomètre carré aménagé par la
 Ville de Montréal depuis 2002. Le quartier compte près de 30 salles de
@@ -5195,7 +5259,7 @@ deux millions de visites par année.</p>
 </ol>
 </aside>
 <h2 id="les-activites-et-les-services">Les activités et les services</h2>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le stade des Yankees, à New York, vu du ciel" src="../medias/02-metropole/stade-yankees-vue.jpg" /><figcaption><span class="figure-legende">Le stade des Yankees, à New York, vu du ciel</span><details class="credit"><summary>Source</summary><span>Severin St. Martin, Yankee Stadium aerial from Blackhawk, <a href="https://commons.wikimedia.org/wiki/File:Yankee_Stadium_aerial_from_Blackhawk.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.319"><img loading="lazy" decoding="async" alt="Le stade des Yankees, à New York, vu du ciel" src="../medias/02-metropole/stade-yankees-vue.jpg" /><figcaption><span class="figure-legende">Le stade des Yankees, à New York, vu du ciel</span><details class="credit"><summary>Source</summary><span>Severin St. Martin, Yankee Stadium aerial from Blackhawk, <a href="https://commons.wikimedia.org/wiki/File:Yankee_Stadium_aerial_from_Blackhawk.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure>
 <p>Quand il est question de Montréal, le terme concentration revient sans cesse. S'y
 concentrent les emplois, les entreprises, les habitants, les infrastructures de
 transport, les services, les activités et les lieux de pouvoir.</p>
@@ -5222,7 +5286,7 @@ spectateurs. New York compte au moins deux organisations professionnelles par
 discipline, au baseball, au basketball, au football, au hockey et au soccer.</p>
 <p class="source-texte">Source : Service national du RÉCIT, domaine de l'univers social</p>
 <h2 id="pour-aller-plus-loin">Pour aller plus loin</h2>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Une métropole représentée en plan isométrique" src="../medias/02-metropole/plan-isometrique.png" /><figcaption><span class="figure-legende">Une métropole représentée en plan isométrique</span></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:2.201"><img loading="lazy" decoding="async" alt="Une métropole représentée en plan isométrique" src="../medias/02-metropole/plan-isometrique.png" /><figcaption><span class="figure-legende">Une métropole représentée en plan isométrique</span></figcaption></figure>
 <p>Le plan isométrique permet de représenter un territoire en maquette, à l'aide du
 logiciel Icograms. C'est une façon de vérifier si tu as bien saisi ce qui
 caractérise une métropole, parce qu'il faut placer toi-même les éléments.</p>

@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/geographie/06-territoire-forestier">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--fiche">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie est-actif"
 aria-current="page">Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier" aria-current="page"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -60,6 +128,8 @@ aria-current="page">Géographie</a>
 <li>L&#39;Amazonie</li>          </ul>
         </div>
       <div class="actions">
+        <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
+                aria-controls="parcours">Territoires <span aria-hidden="true">&#9662;</span></button>
         <button type="button" class="declencheur" data-bascule="classe"
                 aria-pressed="false"><span aria-hidden="true">&#8599;</span> Mode classe</button>
         <button type="button" class="declencheur" data-bascule="diapo"
@@ -72,13 +142,7 @@ aria-current="page">Géographie</a>
     <img class="mascotte" src="/medias/mascotte/longue-vue.png" alt="" aria-hidden="true">
   </header>
 
-  <nav class="frise" aria-label="Territoires">
-    <button type="button" class="frise__bascule" aria-expanded="false"
-            aria-controls="frise-piste">
-      <span class="frise__etiquette">Territoires</span>
-      <span class="frise__compteur donnee">5 / 11</span>
-      <span class="frise__chevron" aria-hidden="true">&#9662;</span>
-    </button>
+  <nav class="frise" id="parcours" hidden aria-label="Territoires">
     <div class="frise__contenu" id="frise-piste" style="--crans: 7">
     <p class="frise__cycle">Territoire urbain et territoire région</p>
     <ol class="frise__piste">
@@ -269,7 +333,7 @@ morceau de forêt.</p>
 </ol>
 </aside>
 <h2 id="les-forets-du-monde">Les forêts du monde</h2>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="La canopée de la forêt amazonienne, au nord de Manaus" src="../medias/06-territoire-forestier/foret-amazonienne.jpg" /><figcaption><span class="figure-legende">La canopée de la forêt amazonienne, au nord de Manaus</span><details class="credit"><summary>Source</summary><span>Phil P Harris., Amazon Manaus forest, <a href="https://commons.wikimedia.org/wiki/File:Amazon_Manaus_forest.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: CC BY-SA 2.5.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:2.323"><img loading="lazy" decoding="async" alt="La canopée de la forêt amazonienne, au nord de Manaus" src="../medias/06-territoire-forestier/foret-amazonienne.jpg" /><figcaption><span class="figure-legende">La canopée de la forêt amazonienne, au nord de Manaus</span><details class="credit"><summary>Source</summary><span>Phil P Harris., Amazon Manaus forest, <a href="https://commons.wikimedia.org/wiki/File:Amazon_Manaus_forest.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: CC BY-SA 2.5.</span></details></figcaption></figure>
 <p>Il existe plusieurs types de forêts. Chacun dépend des espèces d'arbres qui
 s'y trouvent, mais aussi du climat qui y règne. Plus le climat est chaud et
 humide, plus les arbres gagnent en taille et plus la forêt gagne en densité.
@@ -502,7 +566,7 @@ tout le biome, avec ses forêts inondées, ses pentes andines et ses mangroves.<
 en possèdent chacun de 5 à 7 %.</p>
 </div>
 <h3 id="le-climat-et-le-type-de-foret">Le climat et le type de forêt</h3>
-<figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="L'Amazone et la forêt vus du ciel" src="../medias/06-territoire-forestier/amazonie-vue-aerienne.jpg" /><figcaption><span class="figure-legende">L'Amazone et la forêt vus du ciel</span><details class="credit"><summary>Source</summary><span>lubasi, Aerial view of the Amazon Rainforest, <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--gauche" style="--r:1.628"><img loading="lazy" decoding="async" alt="L'Amazone et la forêt vus du ciel" src="../medias/06-territoire-forestier/amazonie-vue-aerienne.jpg" /><figcaption><span class="figure-legende">L'Amazone et la forêt vus du ciel</span><details class="credit"><summary>Source</summary><span>lubasi, Aerial view of the Amazon Rainforest, <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
 <p>La forêt amazonienne est une forêt tropicale humide, sous un climat
 équatorial. Ce climat ne connaît pas d'hiver : la température reste élevée
 toute l'année et la moyenne avoisine les 27 degrés Celsius. Les pluies sont
@@ -510,7 +574,7 @@ abondantes. À Manaus, au cœur de la forêt, la saison des pluies s'étend de
 décembre à mai. De juillet à octobre vient une saison relativement sèche, qui
 reste chaude et humide.</p>
 <h3 id="le-fleuve-amazone">Le fleuve Amazone</h3>
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Le biome amazonien et le bassin de l'Amazone" src="../medias/06-territoire-forestier/carte-amazonie.png" /><figcaption><span class="figure-legende">Le biome amazonien et le bassin de l'Amazone</span><details class="credit"><summary>Source</summary><span>Aymatth2, Amazon biome outline map, <a href="https://commons.wikimedia.org/wiki/File:Amazon_biome_outline_map.svg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:1.326"><img loading="lazy" decoding="async" alt="Le biome amazonien et le bassin de l'Amazone" src="../medias/06-territoire-forestier/carte-amazonie.png" /><figcaption><span class="figure-legende">Le biome amazonien et le bassin de l'Amazone</span><details class="credit"><summary>Source</summary><span>Aymatth2, Amazon biome outline map, <a href="https://commons.wikimedia.org/wiki/File:Amazon_biome_outline_map.svg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
 <p>L'Amazone prend sa source au Pérou, dans la cordillère des Andes, et se jette
 dans l'Atlantique au nord du Brésil, à hauteur de l'équateur. Sur son parcours
 de plus de 6 000 kilomètres, il traverse le Pérou, la Colombie et le Brésil.
@@ -524,7 +588,7 @@ fleuve, est le plus vaste du monde. Il couvre environ 7 millions de kilomètres
 carrés, près de 40 % de la superficie de l'Amérique du Sud. Il déborde donc
 largement de la forêt elle-même.</p>
 <h3 id="les-forets-inondees">Les forêts inondées</h3>
-<figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="La rencontre des eaux du Rio Negro et du Solimões, près de Manaus" src="../medias/06-territoire-forestier/rencontre-des-eaux.jpg" /><figcaption><span class="figure-legende">La rencontre des eaux du Rio Negro et du Solimões, près de Manaus</span><details class="credit"><summary>Source</summary><span>Immelman284, Meeting of waters from the air manaus brazil, <a href="https://commons.wikimedia.org/wiki/File:Meeting_of_waters_from_the_air_manaus_brazil.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--gauche" style="--r:1.333"><img loading="lazy" decoding="async" alt="La rencontre des eaux du Rio Negro et du Solimões, près de Manaus" src="../medias/06-territoire-forestier/rencontre-des-eaux.jpg" /><figcaption><span class="figure-legende">La rencontre des eaux du Rio Negro et du Solimões, près de Manaus</span><details class="credit"><summary>Source</summary><span>Immelman284, Meeting of waters from the air manaus brazil, <a href="https://commons.wikimedia.org/wiki/File:Meeting_of_waters_from_the_air_manaus_brazil.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure>
 <p>La plus grande partie de l'Amazonie est une forêt de terre ferme, que les
 crues n'atteignent jamais. Le long des cours d'eau, la forêt est inondée une
 partie de l'année. Selon la couleur de la rivière qui la submerge, on parle de
@@ -534,7 +598,7 @@ ou claires, comme le Rio Negro, pauvres en nutriments, forment l'igapó. Dans
 ces forêts, les arbres se sont adaptés à des crues qui peuvent durer jusqu'à
 neuf ou dix mois par année.</p>
 <h3 id="les-mangroves-amazoniennes">Les mangroves amazoniennes</h3>
-<figure class="illustration illustration--petit"><img loading="lazy" decoding="async" alt="Les fleurs du palétuvier rouge, l'arbre des mangroves" src="../medias/06-territoire-forestier/mangrove-paletuvier.jpg" /><figcaption><span class="figure-legende">Les fleurs du palétuvier rouge, l'arbre des mangroves</span><details class="credit"><summary>Source</summary><span>Dr Mary Gillham Archive Project, Red mangrove, Rhizophora mangle flowers, <a href="https://commons.wikimedia.org/wiki/File:Red_mangrove,_Rhizophora_mangle_flowers.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--petit" style="--r:1.487"><img loading="lazy" decoding="async" alt="Les fleurs du palétuvier rouge, l'arbre des mangroves" src="../medias/06-territoire-forestier/mangrove-paletuvier.jpg" /><figcaption><span class="figure-legende">Les fleurs du palétuvier rouge, l'arbre des mangroves</span><details class="credit"><summary>Source</summary><span>Dr Mary Gillham Archive Project, Red mangrove, Rhizophora mangle flowers, <a href="https://commons.wikimedia.org/wiki/File:Red_mangrove,_Rhizophora_mangle_flowers.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure>
 <p>À l'embouchure de l'Amazone se forme la mangrove, un écosystème de marais
 inondé par les marées. Ses arbres les plus caractéristiques sont les
 palétuviers, dont les racines aériennes retiennent le sol. La mangrove rend
@@ -543,7 +607,7 @@ carbone et elle réduit les risques de catastrophes liées aux changements
 climatiques. Ses racines luttent contre l'érosion des berges. Ces milieux
 comptent parmi les écosystèmes les plus productifs de la planète.</p>
 <h3 id="une-biodiversite-exceptionnelle">Une biodiversité exceptionnelle</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le dauphin rose de l'Amazone, ou boto" src="../medias/06-territoire-forestier/dauphin-rose.jpg" /><figcaption><span class="figure-legende">Le dauphin rose de l'Amazone, ou boto</span><details class="credit"><summary>Source</summary><span>Michelle Bender, Amazon river dolphin, <a href="https://commons.wikimedia.org/wiki/File:Amazon_river_dolphin.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.502"><img loading="lazy" decoding="async" alt="Le dauphin rose de l'Amazone, ou boto" src="../medias/06-territoire-forestier/dauphin-rose.jpg" /><figcaption><span class="figure-legende">Le dauphin rose de l'Amazone, ou boto</span><details class="credit"><summary>Source</summary><span>Michelle Bender, Amazon river dolphin, <a href="https://commons.wikimedia.org/wiki/File:Amazon_river_dolphin.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
 <p>Les forêts abritent la majorité des espèces terrestres de la planète, et les
 forêts tropicales à elles seules renferment environ 60 % de toutes les plantes
 vasculaires. Dans ce lot, l'Amazonie héberge une biodiversité phénoménale.</p>
@@ -1623,7 +1687,7 @@ html[data-sombre="on"] .fam__rayon { fill-opacity: .06; }
 </ol>
 </aside>
 <h2 id="les-habitants-de-lamazonie">Les habitants de l'Amazonie</h2>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Manaus, la plus grande ville de l'Amazonie" src="../medias/06-territoire-forestier/manaus-ville.jpg" /><figcaption><span class="figure-legende">Manaus, la plus grande ville de l'Amazonie</span><details class="credit"><summary>Source</summary><span>Ridiculopathy, Architecture in Manaus, Brazil. March 2024 01, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_Manaus,_Brazil._March_2024_01.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons Zero.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.778"><img loading="lazy" decoding="async" alt="Manaus, la plus grande ville de l'Amazonie" src="../medias/06-territoire-forestier/manaus-ville.jpg" /><figcaption><span class="figure-legende">Manaus, la plus grande ville de l'Amazonie</span><details class="credit"><summary>Source</summary><span>Ridiculopathy, Architecture in Manaus, Brazil. March 2024 01, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_Manaus,_Brazil._March_2024_01.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons Zero.</span></details></figcaption></figure>
 <p>L'Amazonie est habitée depuis au moins 11 000 ans et compte aujourd'hui environ
 34 millions d'habitants, dont les deux tiers vivent en ville. Les principales
 villes sont Belém et Manaus.</p>
@@ -2437,7 +2501,7 @@ html[data-sombre="on"] .nam .nam__pastille { background: var(--fs); }
 </ol>
 </aside>
 <h2 id="les-uru-eu-wau-wau-gardiens-dun-territoire">Les Uru-Eu-Wau-Wau, gardiens d'un territoire</h2>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le territoire indigène Uru-Eu-Wau-Wau, au Rondônia" src="../medias/06-territoire-forestier/terre-uru-eu-wau-wau.jpg" /><figcaption><span class="figure-legende">Le territoire indigène Uru-Eu-Wau-Wau, au Rondônia</span><details class="credit"><summary>Source</summary><span>Coordenação-Geral de Observação da Terra/INPE, Indigenous Land Uru-eu-wau-wau area, Rondônia, <a href="https://commons.wikimedia.org/wiki/File:Indigenous_Land_Uru-eu-wau-wau_area,_Rond%C3%B4nia.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.786"><img loading="lazy" decoding="async" alt="Le territoire indigène Uru-Eu-Wau-Wau, au Rondônia" src="../medias/06-territoire-forestier/terre-uru-eu-wau-wau.jpg" /><figcaption><span class="figure-legende">Le territoire indigène Uru-Eu-Wau-Wau, au Rondônia</span><details class="credit"><summary>Source</summary><span>Coordenação-Geral de Observação da Terra/INPE, Indigenous Land Uru-eu-wau-wau area, Rondônia, <a href="https://commons.wikimedia.org/wiki/File:Indigenous_Land_Uru-eu-wau-wau_area,_Rond%C3%B4nia.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure>
 <p>Reconnaître un territoire autochtone sur une carte ne suffit pas à le protéger.
 La terre indigène Uru-Eu-Wau-Wau, dans l'État de Rondônia, le montre mieux que
 n'importe quel chiffre. Homologuée en 1991, elle couvre environ 19 000
@@ -2515,7 +2579,7 @@ limites de la forêt, c'est le domaine de l'hévéa : de la sève de cet arbre o
 extrait le latex, transformé ensuite en caoutchouc. Le marché du caoutchouc
 connaît un boom énorme, et c'est lui qui enrichit Manaus au point d'y faire
 bâtir un opéra en pleine forêt.</p>
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Le Théâtre amazonien de Manaus, bâti à l'époque du caoutchouc" src="../medias/06-territoire-forestier/manaus-theatre.jpg" /><figcaption><span class="figure-legende">Le Théâtre amazonien de Manaus, bâti à l'époque du caoutchouc</span><details class="credit"><summary>Source</summary><span>Ridiculopathy, Amazon Theatre, Teatro Amazonas. Manaus, Brazil. 01, <a href="https://commons.wikimedia.org/wiki/File:Amazon_Theatre,_Teatro_Amazonas._Manaus,_Brazil._01.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons Zero.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Les feuilles de l'hévéa, l'arbre à caoutchouc" src="../medias/06-territoire-forestier/hevea.jpg" /><figcaption><span class="figure-legende">Les feuilles de l'hévéa, l'arbre à caoutchouc</span><details class="credit"><summary>Source</summary><span>Auteur inconnu, Rubber tree leaves, <a href="https://commons.wikimedia.org/wiki/File:Rubber_tree_leaves.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.778"><img loading="lazy" decoding="async" alt="Le Théâtre amazonien de Manaus, bâti à l'époque du caoutchouc" src="../medias/06-territoire-forestier/manaus-theatre.jpg" /><figcaption><span class="figure-legende">Le Théâtre amazonien de Manaus, bâti à l'époque du caoutchouc</span><details class="credit"><summary>Source</summary><span>Ridiculopathy, Amazon Theatre, Teatro Amazonas. Manaus, Brazil. 01, <a href="https://commons.wikimedia.org/wiki/File:Amazon_Theatre,_Teatro_Amazonas._Manaus,_Brazil._01.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons Zero.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.333"><img loading="lazy" decoding="async" alt="Les feuilles de l'hévéa, l'arbre à caoutchouc" src="../medias/06-territoire-forestier/hevea.jpg" /><figcaption><span class="figure-legende">Les feuilles de l'hévéa, l'arbre à caoutchouc</span><details class="credit"><summary>Source</summary><span>Auteur inconnu, Rubber tree leaves, <a href="https://commons.wikimedia.org/wiki/File:Rubber_tree_leaves.JPG" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
 <h3 id="la-route-transamazonienne">La route transamazonienne</h3>
 <p>Dans les années 1970, les généraux au pouvoir lancent un immense projet
 routier pour relier le Pérou au Brésil. La transamazonienne devait traverser
@@ -2540,7 +2604,7 @@ d'<em>Envoyé spécial</em>, suit la filière du boeuf brésilien depuis les pâ
 gagnés sur la forêt jusqu'à nos assiettes.</p>
 </aside>
 <h3 id="deux-facons-de-couper">Deux façons de couper</h3>
-<figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Une parcelle déboisée au Brésil" src="../medias/06-territoire-forestier/deforestation-bresil.jpg" /><figcaption><span class="figure-legende">Une parcelle déboisée au Brésil</span><details class="credit"><summary>Source</summary><span>European Union , Copernicus Sentinel-2 imagery, Deforestation in Brazil (deforestation-brazil), <a href="https://commons.wikimedia.org/wiki/File:Deforestation_in_Brazil_(deforestation-brazil).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Attribution.</span></details></figcaption></figure>
+<figure class="illustration illustration--gauche" style="--r:1.387"><img loading="lazy" decoding="async" alt="Une parcelle déboisée au Brésil" src="../medias/06-territoire-forestier/deforestation-bresil.jpg" /><figcaption><span class="figure-legende">Une parcelle déboisée au Brésil</span><details class="credit"><summary>Source</summary><span>European Union , Copernicus Sentinel-2 imagery, Deforestation in Brazil (deforestation-brazil), <a href="https://commons.wikimedia.org/wiki/File:Deforestation_in_Brazil_(deforestation-brazil).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Attribution.</span></details></figcaption></figure>
 <div class="cartes">
 <p><strong>La coupe sélective</strong> consiste à n'abattre qu'une espèce ou qu'un type d'arbres
 choisis, généralement ceux dont la valeur marchande est la plus élevée. La forêt
@@ -3453,7 +3517,7 @@ intéressante bien au-delà du Brésil. Ces activités laissent des conséquence
 que la seule superficie ne dit pas : la perte de biodiversité, le déplacement
 de populations autochtones, l'épuisement des sols, la pollution de l'eau et de
 l'air ainsi que des inondations plus fréquentes.</p>
-<div class="galerie"><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="La déforestation vue du ciel au Rondônia, en arêtes de poisson" src="../medias/06-territoire-forestier/deforestation-rondonia.jpg" /><figcaption><span class="figure-legende">La déforestation vue du ciel au Rondônia, en arêtes de poisson</span><details class="credit"><summary>Source</summary><span>O.V.E.R.V.I.E.W., Rondônia Deforestation Composite (July 2016), Brazil (35120418435), <a href="https://commons.wikimedia.org/wiki/File:Rond%C3%B4nia_Deforestation_Composite_(July_2016),_Brazil_(35120418435).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Ce qui cause la perte de forêt dans l'Amazonie brésilienne" src="../medias/06-territoire-forestier/causes-deforestation.jpg" /><figcaption><span class="figure-legende">Ce qui cause la perte de forêt dans l'Amazonie brésilienne</span><details class="credit"><summary>Source</summary><span>Qin Wang, Drivers of forest loss in Brazilian amazon 2001-2013, <a href="https://commons.wikimedia.org/wiki/File:Drivers_of_forest_loss_in_Brazilian_amazon_2001-2013.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Feux et déboisement sur le front pionnier du Rondônia" src="../medias/06-territoire-forestier/feux-rondonia.jpg" /><figcaption><span class="figure-legende">Feux et déboisement sur le front pionnier du Rondônia</span><details class="credit"><summary>Source</summary><span>Jesse Allen and Robert Simmon, Fires and Deforestation on the Amazon Frontier, Rondonia, Brazil - August 12, 2007, <a href="https://commons.wikimedia.org/wiki/File:Fires_and_Deforestation_on_the_Amazon_Frontier,_Rondonia,_Brazil_-_August_12,_2007.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="Les conditions climatiques qui déterminent le risque de feux" src="../medias/06-territoire-forestier/risque-feux-amazonie.jpg" /><figcaption><span class="figure-legende">Les conditions climatiques qui déterminent le risque de feux</span><details class="credit"><summary>Source</summary><span>NASA's Earth Observatory, Climate Conditions Determine Amazon Fire Risk, <a href="https://commons.wikimedia.org/wiki/File:Climate_Conditions_Determine_Amazon_Fire_Risk.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--carte" style="--r:1.025"><img loading="lazy" decoding="async" alt="La déforestation vue du ciel au Rondônia, en arêtes de poisson" src="../medias/06-territoire-forestier/deforestation-rondonia.jpg" /><figcaption><span class="figure-legende">La déforestation vue du ciel au Rondônia, en arêtes de poisson</span><details class="credit"><summary>Source</summary><span>O.V.E.R.V.I.E.W., Rondônia Deforestation Composite (July 2016), Brazil (35120418435), <a href="https://commons.wikimedia.org/wiki/File:Rond%C3%B4nia_Deforestation_Composite_(July_2016),_Brazil_(35120418435).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--large" style="--r:1.475"><img loading="lazy" decoding="async" alt="Ce qui cause la perte de forêt dans l'Amazonie brésilienne" src="../medias/06-territoire-forestier/causes-deforestation.jpg" /><figcaption><span class="figure-legende">Ce qui cause la perte de forêt dans l'Amazonie brésilienne</span><details class="credit"><summary>Source</summary><span>Qin Wang, Drivers of forest loss in Brazilian amazon 2001-2013, <a href="https://commons.wikimedia.org/wiki/File:Drivers_of_forest_loss_in_Brazilian_amazon_2001-2013.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.279"><img loading="lazy" decoding="async" alt="Feux et déboisement sur le front pionnier du Rondônia" src="../medias/06-territoire-forestier/feux-rondonia.jpg" /><figcaption><span class="figure-legende">Feux et déboisement sur le front pionnier du Rondônia</span><details class="credit"><summary>Source</summary><span>Jesse Allen and Robert Simmon, Fires and Deforestation on the Amazon Frontier, Rondonia, Brazil - August 12, 2007, <a href="https://commons.wikimedia.org/wiki/File:Fires_and_Deforestation_on_the_Amazon_Frontier,_Rondonia,_Brazil_-_August_12,_2007.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--carte" style="--r:1.891"><img loading="lazy" decoding="async" alt="Les conditions climatiques qui déterminent le risque de feux" src="../medias/06-territoire-forestier/risque-feux-amazonie.jpg" /><figcaption><span class="figure-legende">Les conditions climatiques qui déterminent le risque de feux</span><details class="credit"><summary>Source</summary><span>NASA's Earth Observatory, Climate Conditions Determine Amazon Fire Risk, <a href="https://commons.wikimedia.org/wiki/File:Climate_Conditions_Determine_Amazon_Fire_Risk.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
 <h3 id="ce-qui-explique-le-retournement">Ce qui explique le retournement</h3>
 <p>Une courbe qui plie de moitié en quatre ans ne tient pas au hasard ni au
 climat. Elle suit de près les décisions du gouvernement fédéral brésilien. De
@@ -3508,7 +3572,7 @@ riveraines, les entrepreneurs forestiers, les agriculteurs et le gouvernement
 brésilien. Ils n'attendent pas la même chose de la forêt et ne s'entendent donc
 pas sur les moyens. Plusieurs voies se sont ouvertes.</p>
 <h3 id="pourquoi-cest-urgent">Pourquoi c'est urgent</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge" src="../medias/06-territoire-forestier/secheresse-tefe.jpg" /><figcaption><span class="figure-legende">Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge</span><details class="credit"><summary>Source</summary><span>Union européenne, imagerie Copernicus Sentinel-2, Brazilian Amazon gripped by a severe drought, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_Amazon_gripped_by_a_severe_drought.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Attribution.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:0.985"><img loading="lazy" decoding="async" alt="Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge" src="../medias/06-territoire-forestier/secheresse-tefe.jpg" /><figcaption><span class="figure-legende">Le lac Tefé en octobre 2021 (en haut) puis pendant la sécheresse d'octobre 2022 (en bas). Image satellite en fausses couleurs : la végétation paraît en rouge</span><details class="credit"><summary>Source</summary><span>Union européenne, imagerie Copernicus Sentinel-2, Brazilian Amazon gripped by a severe drought, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_Amazon_gripped_by_a_severe_drought.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Attribution.</span></details></figcaption></figure>
 <p>Une étude publiée dans la revue <em>Nature</em> en mai 2026 a calculé jusqu'où la forêt
 peut reculer avant de changer de nature. Si la déforestation atteint 22 à 28 % de
 l'Amazonie et que le réchauffement de la planète atteint 1,5 à 1,9 degré, de 62 à
@@ -3577,7 +3641,7 @@ défend ses intérêts et privilégie les moyens qui les servent.</p>
 monde ne pense pas de la même façon. Garde-le sous les yeux en lisant les voies
 qui suivent et demande-toi chaque fois qui y gagne et qui y perd.</p>
 <h3 id="le-projet-agroecologique-de-la-transamazonienne">Le projet agroécologique de la transamazonienne</h3>
-<figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="La route transamazonienne dans l'État du Pará" src="../medias/06-territoire-forestier/transamazonienne-para.jpg" /><figcaption><span class="figure-legende">La route transamazonienne dans l'État du Pará</span><details class="credit"><summary>Source</summary><span>Túllio F, BR-230 Vitória do Xingu 02, <a href="https://commons.wikimedia.org/wiki/File:BR-230_Vit%C3%B3ria_do_Xingu_02.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--gauche" style="--r:1.333"><img loading="lazy" decoding="async" alt="La route transamazonienne dans l'État du Pará" src="../medias/06-territoire-forestier/transamazonienne-para.jpg" /><figcaption><span class="figure-legende">La route transamazonienne dans l'État du Pará</span><details class="credit"><summary>Source</summary><span>Túllio F, BR-230 Vitória do Xingu 02, <a href="https://commons.wikimedia.org/wiki/File:BR-230_Vit%C3%B3ria_do_Xingu_02.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
 <p>Lancé en 1996, ce projet réunit des chercheurs et des environnementalistes autour
 d'un même but : promouvoir des pratiques agricoles durables et une meilleure
 gestion des ressources forestières pour les quelque 40 000 familles qui vivent le
@@ -3590,7 +3654,7 @@ réserves écologiques pour protéger certains secteurs, surtout afin d'étudier
 milieu encore mal connu. Les limites d'exploitation et les habitudes de coupe
 n'ont pas été modifiées pour autant à l'extérieur de ces réserves.</p>
 <h3 id="les-territoires-autochtones">Les territoires autochtones</h3>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Le territoire autochtone du Xingu, au Mato Grosso, vu par satellite en mai 2022 : le bloc de forêt vert foncé au centre est entouré de terres déboisées" src="../medias/06-territoire-forestier/xingu-satellite.jpg" /><figcaption><span class="figure-legende">Le territoire autochtone du Xingu, au Mato Grosso, vu par satellite en mai 2022 : le bloc de forêt vert foncé au centre est entouré de terres déboisées</span><details class="credit"><summary>Source</summary><span>MODIS Land Rapid Response Team, NASA GSFC, Deforestation around Xingu National Park in Brazil (MODIS 2022-05-04), <a href="https://commons.wikimedia.org/wiki/File:Deforestation_around_Xingu_National_Park_in_Brazil_(MODIS_2022-05-04).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:1.231"><img loading="lazy" decoding="async" alt="Le territoire autochtone du Xingu, au Mato Grosso, vu par satellite en mai 2022 : le bloc de forêt vert foncé au centre est entouré de terres déboisées" src="../medias/06-territoire-forestier/xingu-satellite.jpg" /><figcaption><span class="figure-legende">Le territoire autochtone du Xingu, au Mato Grosso, vu par satellite en mai 2022 : le bloc de forêt vert foncé au centre est entouré de terres déboisées</span><details class="credit"><summary>Source</summary><span>MODIS Land Rapid Response Team, NASA GSFC, Deforestation around Xingu National Park in Brazil (MODIS 2022-05-04), <a href="https://commons.wikimedia.org/wiki/File:Deforestation_around_Xingu_National_Park_in_Brazil_(MODIS_2022-05-04).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure>
 <p>Une autre voie ne consiste pas à vider la forêt de ses habitants, mais à
 reconnaître les droits de ceux qui y vivent déjà. Les images satellites en
 montrent l'effet. MapBiomas, un réseau brésilien qui suit l'évolution de la
@@ -3651,7 +3715,7 @@ développement durable sur le Rio Negro, un bûcheron du nom de Roberto Brito
 Mendonça a abandonné l'exploitation forestière pour fonder une entreprise
 d'écotourisme. Le même homme, la même forêt, deux façons d'en vivre.</p>
 </aside>
-<div class="galerie"><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="Un bateau arrivant sur l'Amazone, à Manaus" src="../medias/06-territoire-forestier/bateau-amazone.jpg" /><figcaption><span class="figure-legende">Un bateau arrivant sur l'Amazone, à Manaus</span><details class="credit"><summary>Source</summary><span>lubasi, Barco chegando (6126927092), <a href="https://commons.wikimedia.org/wiki/File:Barco_chegando_(6126927092).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche"><img loading="lazy" decoding="async" alt="La réserve de développement durable de Mamirauá" src="../medias/06-territoire-forestier/reserve-mamiraua.jpg" /><figcaption><span class="figure-legende">La réserve de développement durable de Mamirauá</span><details class="credit"><summary>Source</summary><span>ThiagoALacerda, Reserva Sustentavel Mamiraua ThiagoALacerda (09), <a href="https://commons.wikimedia.org/wiki/File:Reserva_Sustentavel_Mamiraua_ThiagoALacerda_(09).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--gauche" style="--r:1.782"><img loading="lazy" decoding="async" alt="Un bateau arrivant sur l'Amazone, à Manaus" src="../medias/06-territoire-forestier/bateau-amazone.jpg" /><figcaption><span class="figure-legende">Un bateau arrivant sur l'Amazone, à Manaus</span><details class="credit"><summary>Source</summary><span>lubasi, Barco chegando (6126927092), <a href="https://commons.wikimedia.org/wiki/File:Barco_chegando_(6126927092).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--gauche" style="--r:1.501"><img loading="lazy" decoding="async" alt="La réserve de développement durable de Mamirauá" src="../medias/06-territoire-forestier/reserve-mamiraua.jpg" /><figcaption><span class="figure-legende">La réserve de développement durable de Mamirauá</span><details class="credit"><summary>Source</summary><span>ThiagoALacerda, Reserva Sustentavel Mamiraua ThiagoALacerda (09), <a href="https://commons.wikimedia.org/wiki/File:Reserva_Sustentavel_Mamiraua_ThiagoALacerda_(09).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure></div>
 <h3 id="exploiter-autrement">Exploiter autrement</h3>
 <p>Certaines solutions ne cherchent pas à fermer la forêt. Elles visent plutôt à
 changer la façon de l'exploiter ou d'acheter ce qu'elle produit.</p>
@@ -3703,7 +3767,7 @@ poissons. Les quotas de pêche, eux, ont été multipliés par dix. Ce qui prot�
 la ressource, ce n'est pas une interdiction, c'est l'intérêt des pêcheurs, qui
 gagnent davantage quand le poisson abonde.</p>
 <p class="source-texte">Source : Castello et collab., 2009</p>
-<div class="galerie"><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Du bétail et un champ de soja sur des terres déboisées près de Porto Velho, au Rondônia, en 2020" src="../medias/06-territoire-forestier/soja-rondonia.jpg" /><figcaption><span class="figure-legende">Du bétail et un champ de soja sur des terres déboisées près de Porto Velho, au Rondônia, en 2020</span><details class="credit"><summary>Source</summary><span>Bruno Kelly, Amazônia Real, SOBREVVO EM RONDONIA DIA 07-08-2020 (FOTO BRUNO KELLY) (1) (50224385336), <a href="https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(1)_(50224385336).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="La pêche du pirarucu dans la région de Tefé, dans l'État d'Amazonas" src="../medias/06-territoire-forestier/peche-pirarucu.jpg" /><figcaption><span class="figure-legende">La pêche du pirarucu dans la région de Tefé, dans l'État d'Amazonas</span><details class="credit"><summary>Source</summary><span>Ana Claudia Jatahy, MTur, AnaClaudiaJatahy PescaPirarucu Tefe AM (41138691991), <a href="https://commons.wikimedia.org/wiki/File:AnaClaudiaJatahy_PescaPirarucu_Tefe_AM_(41138691991).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--flottant" style="--r:1.501"><img loading="lazy" decoding="async" alt="Du bétail et un champ de soja sur des terres déboisées près de Porto Velho, au Rondônia, en 2020" src="../medias/06-territoire-forestier/soja-rondonia.jpg" /><figcaption><span class="figure-legende">Du bétail et un champ de soja sur des terres déboisées près de Porto Velho, au Rondônia, en 2020</span><details class="credit"><summary>Source</summary><span>Bruno Kelly, Amazônia Real, SOBREVVO EM RONDONIA DIA 07-08-2020 (FOTO BRUNO KELLY) (1) (50224385336), <a href="https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(1)_(50224385336).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.357"><img loading="lazy" decoding="async" alt="La pêche du pirarucu dans la région de Tefé, dans l'État d'Amazonas" src="../medias/06-territoire-forestier/peche-pirarucu.jpg" /><figcaption><span class="figure-legende">La pêche du pirarucu dans la région de Tefé, dans l'État d'Amazonas</span><details class="credit"><summary>Source</summary><span>Ana Claudia Jatahy, MTur, AnaClaudiaJatahy PescaPirarucu Tefe AM (41138691991), <a href="https://commons.wikimedia.org/wiki/File:AnaClaudiaJatahy_PescaPirarucu_Tefe_AM_(41138691991).jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure></div>
 <h3 id="payer-pour-garder-la-foret-debout">Payer pour garder la forêt debout</h3>
 <p>Pour beaucoup de propriétaires, une forêt rapporte davantage une fois coupée que
 debout. Le Brésil a voulu renverser ce calcul. Le 6 novembre 2025, à Belém, lors du

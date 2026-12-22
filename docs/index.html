@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--accueil">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie"
 >Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -42,29 +110,62 @@
 <section class="ouverture">
   <div class="ouverture__interieur">
     <p class="ouverture__eyebrow">Histoire et géographie · Premier cycle du secondaire</p>
-    <h1 class="ouverture__titre">Tout le programme,<br>une fiche à la fois.</h1>
+    <h1 class="ouverture__titre">Tout le programme,<br> une fiche à la fois.</h1>
     <p class="ouverture__texte">
       Ce site accompagne mes élèves tout au long de leur cheminement. Tu y trouves
       les réalités sociales en histoire et les types de territoires en géographie,
       présentés de la même façon d'une fiche à l'autre : le contexte, les concepts,
       les grandes idées et des questions pour vérifier ta compréhension.
     </p>
-    <div class="ouverture__portes">
-      <a class="porte porte--histoire" href="/histoire/">
-        <span class="porte__compte donnee">12 réalités sociales</span>
-        <span class="porte__titre">Histoire</span>
-        <span class="porte__texte">Les douze réalités sociales du programme, de la sédentarisation au Néolithique jusqu&#39;à la reconnaissance des libertés et des droits civils.</span>
-      </a>
-      <a class="porte porte--geographie" href="/geographie/">
-        <span class="porte__compte donnee">11 territoires</span>
-        <span class="porte__titre">Géographie</span>
-        <span class="porte__texte">Les types de territoires du programme, étudiés à partir de cas concrets d&#39;ici et d&#39;ailleurs.</span>
-      </a>
-    </div>
     <p class="ouverture__acces">
       <a href="/ressources">Ressources pédagogiques</a>
       <span>Des questionnaires interactifs et d'autres ressources, classés par matière et par thème.</span>
     </p>
+    <div class="ouverture__portes">
+      <div class="porte porte--histoire" data-couleur="histoire">
+      <img class="porte__fond" src="/medias/vignettes/accueil-histoire.jpg" alt="">
+      <a class="porte__lien" href="/histoire/">
+        <span class="porte__compte donnee">12 réalités sociales</span>
+        <span class="porte__titre">Histoire</span>
+        <span class="porte__texte">Les douze réalités sociales du programme, de la sédentarisation au Néolithique jusqu&#39;à la reconnaissance des libertés et des droits civils.</span>
+      </a>
+      <ol class="porte__fiches">
+        <li class="groupe--sec1"><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt=""><span class="porte__rang">1</span><span class="porte__nom">Sédentarisation</span><span class="porte__meta">Vers -10 000 à -3500</span></a></li>
+        <li class="groupe--sec1"><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt=""><span class="porte__rang">2</span><span class="porte__nom">Émergence d&#39;une civilisation</span><span class="porte__meta">Vers -3500 à -500</span></a></li>
+        <li class="groupe--sec1"><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt=""><span class="porte__rang">3</span><span class="porte__nom">Première expérience de démocratie</span><span class="porte__meta">Ve siècle av. J.-C.</span></a></li>
+        <li class="groupe--sec1"><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt=""><span class="porte__rang">4</span><span class="porte__nom">Romanisation</span><span class="porte__meta">-509 à 476</span></a></li>
+        <li class="groupe--sec1"><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt=""><span class="porte__rang">5</span><span class="porte__nom">Christianisation de l&#39;Occident</span><span class="porte__meta">Ve au XIe siècle</span></a></li>
+        <li class="groupe--sec1"><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt=""><span class="porte__rang">6</span><span class="porte__nom">Essor urbain et commercial</span><span class="porte__meta">XIe au XIVe siècle</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt=""><span class="porte__rang">7</span><span class="porte__nom">Renouvellement de la vision de l&#39;homme</span><span class="porte__meta">XVe et XVIe siècles</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt=""><span class="porte__rang">8</span><span class="porte__nom">Expansion européenne dans le monde</span><span class="porte__meta">XVe au XVIIe siècle</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt=""><span class="porte__rang">9</span><span class="porte__nom">Révolution américaine</span><span class="porte__meta">1763 à 1791</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt=""><span class="porte__rang">10</span><span class="porte__nom">Industrialisation</span><span class="porte__meta">XVIIIe et XIXe siècles</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt=""><span class="porte__rang">11</span><span class="porte__nom">Expansion du monde industriel</span><span class="porte__meta">1850 à 1914</span></a></li>
+        <li class="groupe--sec2"><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt=""><span class="porte__rang">12</span><span class="porte__nom">Libertés et droits civils</span><span class="porte__meta">XXe siècle</span></a></li>
+      </ol>
+      </div>
+      <div class="porte porte--geographie" data-couleur="geographie">
+      <img class="porte__fond" src="/medias/vignettes/accueil-geographie.jpg" alt="">
+      <a class="porte__lien" href="/geographie/">
+        <span class="porte__compte donnee">11 territoires</span>
+        <span class="porte__titre">Géographie</span>
+        <span class="porte__texte">Les types de territoires du programme, étudiés à partir de cas concrets d&#39;ici et d&#39;ailleurs.</span>
+      </a>
+      <ol class="porte__fiches">
+        <li class="groupe--urbain"><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt=""><span class="porte__rang">1</span><span class="porte__nom">La métropole</span><span class="porte__meta">Montréal</span></a></li>
+        <li class="groupe--urbain"><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt=""><span class="porte__rang">2</span><span class="porte__nom">La ville patrimoniale</span><span class="porte__meta">Québec intra-muros</span></a></li>
+        <li class="groupe--urbain"><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt=""><span class="porte__rang">3</span><span class="porte__nom">La ville soumise à des risques naturels</span><span class="porte__meta">San Francisco</span></a></li>
+        <li class="groupe--region"><a href="/geographie/05-territoire-touristique"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt=""><span class="porte__rang">4</span><span class="porte__nom">Le territoire touristique</span><span class="porte__meta">La Gaspésie, L&#39;Île-de-France</span></a></li>
+        <li class="groupe--region"><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt=""><span class="porte__rang">5</span><span class="porte__nom">Le territoire forestier</span><span class="porte__meta">L&#39;Amazonie</span></a></li>
+        <li class="groupe--region"><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt=""><span class="porte__rang">6</span><span class="porte__nom">Le territoire énergétique du Québec</span><span class="porte__meta">La Jamésie, La Côte-Nord</span></a></li>
+        <li class="groupe--region"><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt=""><span class="porte__rang">7</span><span class="porte__nom">Le territoire industriel des Grands Lacs</span><span class="porte__meta">La région des Grands Lacs américains et canadiens, L&#39;aluminium québécois</span></a></li>
+        <li class="groupe--agricole"><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt=""><span class="porte__rang">8</span><span class="porte__nom">Le territoire agricole national</span><span class="porte__meta">Le territoire agricole du Québec, La Californie</span></a></li>
+        <li class="groupe--agricole"><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt=""><span class="porte__rang">9</span><span class="porte__nom">Le territoire agricole soumis à des risques naturels</span><span class="porte__meta">Le Bangladesh, Le Sahel</span></a></li>
+        <li class="groupe--autochtone"><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt=""><span class="porte__rang">10</span><span class="porte__nom">Le territoire autochtone du Québec et du Canada</span><span class="porte__meta">Eeyou Istchee, le territoire des Cris, Le Nunavut</span></a></li>
+        <li class="groupe--protege"><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt=""><span class="porte__rang">11</span><span class="porte__nom">Le territoire protégé : le parc naturel</span><span class="porte__meta">Les îles Galápagos, L&#39;île d&#39;Anticosti</span></a></li>
+      </ol>
+      </div>
+    </div>
     <img class="mascotte" src="/medias/mascotte/loupe.png" alt="" aria-hidden="true">
   </div>
 </section>

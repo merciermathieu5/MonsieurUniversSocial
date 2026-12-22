@@ -8,25 +8,93 @@
 <link rel="canonical" href="https://muniverssocial.ca/geographie/05-territoire-touristique">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7851985e">
+<link rel="stylesheet" href="/habillage.css?v=7851985e">
 </head>
-<body>
+<body data-accueil="a" class="page--fiche">
 
 <a class="saut" href="#contenu">Aller au contenu</a>
 
 <header class="bandeau">
   <div class="bandeau__interieur">
     <a class="marque" href="/">
+      <span class="marque__tete" aria-hidden="true"></span>
       <span class="marque__nom">Monsieur Univers social</span>
     </a>
     <nav class="matieres" aria-label="Matières">
+      <div class="menu menu--histoire">
       <a href="/histoire/"
          class="matieres__lien matieres__lien--histoire"
 >Histoire</a>
+      <div class="menu__volet" data-couleur="histoire"><div class="menu__interieur">
+        <div class="menu__groupe groupe--sec1">
+          <p>1re secondaire</p>
+          <ul>
+            <li><a href="/histoire/01-sedentarisation"><img src="/medias/vignettes/01-sedentarisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">Sédentarisation</span></a></li>
+            <li><a href="/histoire/02-emergence-civilisation"><img src="/medias/vignettes/02-emergence-civilisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">Émergence d&#39;une civilisation</span></a></li>
+            <li><a href="/histoire/03-premiere-democratie"><img src="/medias/vignettes/03-premiere-democratie-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">Première expérience de démocratie</span></a></li>
+            <li><a href="/histoire/04-romanisation"><img src="/medias/vignettes/04-romanisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Romanisation</span></a></li>
+            <li><a href="/histoire/05-christianisation"><img src="/medias/vignettes/05-christianisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Christianisation de l&#39;Occident</span></a></li>
+            <li><a href="/histoire/06-essor-urbain"><img src="/medias/vignettes/06-essor-urbain-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Essor urbain et commercial</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--sec2">
+          <p>2e secondaire</p>
+          <ul>
+            <li><a href="/histoire/07-vision-de-lhomme"><img src="/medias/vignettes/07-vision-de-lhomme-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Renouvellement de la vision de l&#39;homme</span></a></li>
+            <li><a href="/histoire/08-expansion-europeenne"><img src="/medias/vignettes/08-expansion-europeenne-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Expansion européenne dans le monde</span></a></li>
+            <li><a href="/histoire/09-revolution-americaine"><img src="/medias/vignettes/09-revolution-americaine-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Révolution américaine</span></a></li>
+            <li><a href="/histoire/10-industrialisation"><img src="/medias/vignettes/10-industrialisation-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Industrialisation</span></a></li>
+            <li><a href="/histoire/11-expansion-monde-industriel"><img src="/medias/vignettes/11-expansion-monde-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Expansion du monde industriel</span></a></li>
+            <li><a href="/histoire/12-libertes-droits-civils"><img src="/medias/vignettes/12-libertes-droits-civils-mini.jpg" alt="" loading="lazy"><span class="menu__rang">12</span><span class="menu__nom">Libertés et droits civils</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
+      <div class="menu menu--geographie">
       <a href="/geographie/"
          class="matieres__lien matieres__lien--geographie est-actif"
 aria-current="page">Géographie</a>
+      <div class="menu__volet" data-couleur="geographie"><div class="menu__interieur">
+        <div class="menu__groupe groupe--urbain">
+          <p>Territoire urbain</p>
+          <ul>
+            <li><a href="/geographie/02-metropole"><img src="/medias/vignettes/02-metropole-mini.jpg" alt="" loading="lazy"><span class="menu__rang">1</span><span class="menu__nom">La métropole</span></a></li>
+            <li><a href="/geographie/03-ville-patrimoniale"><img src="/medias/vignettes/03-ville-patrimoniale-mini.jpg" alt="" loading="lazy"><span class="menu__rang">2</span><span class="menu__nom">La ville patrimoniale</span></a></li>
+            <li><a href="/geographie/04-ville-risques-naturels"><img src="/medias/vignettes/04-ville-risques-naturels-mini.jpg" alt="" loading="lazy"><span class="menu__rang">3</span><span class="menu__nom">La ville soumise à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--region">
+          <p>Territoire région</p>
+          <ul>
+            <li><a href="/geographie/05-territoire-touristique" aria-current="page"><img src="/medias/vignettes/05-territoire-touristique-mini.jpg" alt="" loading="lazy"><span class="menu__rang">4</span><span class="menu__nom">Le territoire touristique</span></a></li>
+            <li><a href="/geographie/06-territoire-forestier"><img src="/medias/vignettes/06-territoire-forestier-mini.jpg" alt="" loading="lazy"><span class="menu__rang">5</span><span class="menu__nom">Le territoire forestier</span></a></li>
+            <li><a href="/geographie/07-territoire-energetique-quebec"><img src="/medias/vignettes/07-territoire-energetique-quebec-mini.jpg" alt="" loading="lazy"><span class="menu__rang">6</span><span class="menu__nom">Le territoire énergétique du Québec</span></a></li>
+            <li><a href="/geographie/09-territoire-industriel"><img src="/medias/vignettes/09-territoire-industriel-mini.jpg" alt="" loading="lazy"><span class="menu__rang">7</span><span class="menu__nom">Le territoire industriel des Grands Lacs</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--agricole">
+          <p>Territoire agricole</p>
+          <ul>
+            <li><a href="/geographie/10-territoire-agricole-national"><img src="/medias/vignettes/10-territoire-agricole-national-mini.jpg" alt="" loading="lazy"><span class="menu__rang">8</span><span class="menu__nom">Le territoire agricole national</span></a></li>
+            <li><a href="/geographie/11-territoire-agricole-risque"><img src="/medias/vignettes/11-territoire-agricole-risque-mini.jpg" alt="" loading="lazy"><span class="menu__rang">9</span><span class="menu__nom">Le territoire agricole soumis à des risques naturels</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--autochtone">
+          <p>Territoire autochtone</p>
+          <ul>
+            <li><a href="/geographie/12-territoire-autochtone"><img src="/medias/vignettes/12-territoire-autochtone-mini.jpg" alt="" loading="lazy"><span class="menu__rang">10</span><span class="menu__nom">Le territoire autochtone du Québec et du Canada</span></a></li>
+          </ul>
+        </div>
+        <div class="menu__groupe groupe--protege">
+          <p>Territoire protégé</p>
+          <ul>
+            <li><a href="/geographie/13-territoire-protege"><img src="/medias/vignettes/13-territoire-protege-mini.jpg" alt="" loading="lazy"><span class="menu__rang">11</span><span class="menu__nom">Le territoire protégé : le parc naturel</span></a></li>
+          </ul>
+        </div>
+      </div></div>
+      </div>
       <a href="/ressources"
          class="matieres__lien matieres__lien--ressources"
 >Ressources pédagogiques</a>
@@ -60,6 +128,8 @@ aria-current="page">Géographie</a>
 <li>La Gaspésie (obligatoire)</li><li>L&#39;Île-de-France</li>          </ul>
         </div>
       <div class="actions">
+        <button type="button" class="declencheur declencheur--parcours" aria-expanded="false"
+                aria-controls="parcours">Territoires <span aria-hidden="true">&#9662;</span></button>
         <button type="button" class="declencheur" data-bascule="classe"
                 aria-pressed="false"><span aria-hidden="true">&#8599;</span> Mode classe</button>
         <button type="button" class="declencheur" data-bascule="diapo"
@@ -72,13 +142,7 @@ aria-current="page">Géographie</a>
     <img class="mascotte" src="/medias/mascotte/longue-vue.png" alt="" aria-hidden="true">
   </header>
 
-  <nav class="frise" aria-label="Territoires">
-    <button type="button" class="frise__bascule" aria-expanded="false"
-            aria-controls="frise-piste">
-      <span class="frise__etiquette">Territoires</span>
-      <span class="frise__compteur donnee">4 / 11</span>
-      <span class="frise__chevron" aria-hidden="true">&#9662;</span>
-    </button>
+  <nav class="frise" id="parcours" hidden aria-label="Territoires">
     <div class="frise__contenu" id="frise-piste" style="--crans: 7">
     <p class="frise__cycle">Territoire urbain et territoire région</p>
     <ol class="frise__piste">
@@ -208,7 +272,7 @@ Québec ou du Canada. Sur cette page, il sera question de la Gaspésie et de
 l'Île-de-France. Deux régions que presque tout oppose, sauf l'essentiel : elles
 vivent toutes les deux du regard que les autres portent sur elles.</p>
 <h2 id="concepts-a-letude">Concepts à l'étude</h2>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="Les concepts liés au territoire touristique" src="../medias/05-territoire-touristique/concepts-tourisme.png" /><figcaption><span class="figure-legende">Les concepts liés au territoire touristique</span></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:2.628"><img loading="lazy" decoding="async" alt="Les concepts liés au territoire touristique" src="../medias/05-territoire-touristique/concepts-tourisme.png" /><figcaption><span class="figure-legende">Les concepts liés au territoire touristique</span></figcaption></figure>
 <ul>
 <li><strong>Acculturation</strong> : la transformation d'une culture au contact prolongé d'une
   autre culture. Dans une région touristique, elle joue dans les deux sens : les
@@ -518,7 +582,7 @@ pendant le visionnement.</p>
 </ol>
 </aside>
 <h2 id="le-tourisme-dans-le-monde">Le tourisme dans le monde</h2>
-<figure class="illustration illustration--large"><img loading="lazy" decoding="async" alt="La diffusion du tourisme dans le monde depuis l'Europe occidentale" src="../medias/05-territoire-touristique/mondialisation-tourisme.jpg" /><figcaption><span class="figure-legende">La diffusion du tourisme dans le monde depuis l'Europe occidentale</span><details class="credit"><summary>Source</summary><span>Organisation mondiale du tourisme, Faits saillants OMT du tourisme, edition 2017, repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-1-mondialisation-et-tourisme" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--large" style="--r:1.589"><img loading="lazy" decoding="async" alt="La diffusion du tourisme dans le monde depuis l'Europe occidentale" src="../medias/05-territoire-touristique/mondialisation-tourisme.jpg" /><figcaption><span class="figure-legende">La diffusion du tourisme dans le monde depuis l'Europe occidentale</span><details class="credit"><summary>Source</summary><span>Organisation mondiale du tourisme, Faits saillants OMT du tourisme, edition 2017, repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-1-mondialisation-et-tourisme" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-NC-SA.</span></details></figcaption></figure>
 <p>Le tourisme international a changé d'échelle en une génération. On comptait
 435 millions de touristes internationaux en 1990. En 2024, l'activité retrouvait
 son niveau d'avant la pandémie avec environ 1,46 milliard de voyageurs, et 2025 a
@@ -1331,7 +1395,7 @@ et repère un article qui montre un territoire dépassé par sa propre popularit
 <figcaption>Le tourisme de masse et ses effets</figcaption>
 </figure></div>
 
-<div class="galerie"><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="La baie de Maya, en Thaïlande, fermée pour laisser ses récifs se rétablir" src="../medias/05-territoire-touristique/baie-maya.jpg" /><figcaption><span class="figure-legende">La baie de Maya, en Thaïlande, fermée pour laisser ses récifs se rétablir</span><details class="credit"><summary>Source</summary><span>Maksym Kozlenko, Vue panoramique de la baie de Maya (2016), reprise dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-4-baie-de-maya-thailande" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Un paquebot de croisière devant le bassin de Saint-Marc, à Venise" src="../medias/05-territoire-touristique/venise-paquebot.jpg" /><figcaption><span class="figure-legende">Un paquebot de croisière devant le bassin de Saint-Marc, à Venise</span><details class="credit"><summary>Source</summary><span>Wolfgang Moroder, Paquebot passant devant le bassin de Saint-Marc (2015), repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-5-venise-italie" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--flottant" style="--r:2.413"><img loading="lazy" decoding="async" alt="La baie de Maya, en Thaïlande, fermée pour laisser ses récifs se rétablir" src="../medias/05-territoire-touristique/baie-maya.jpg" /><figcaption><span class="figure-legende">La baie de Maya, en Thaïlande, fermée pour laisser ses récifs se rétablir</span><details class="credit"><summary>Source</summary><span>Maksym Kozlenko, Vue panoramique de la baie de Maya (2016), reprise dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-4-baie-de-maya-thailande" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.496"><img loading="lazy" decoding="async" alt="Un paquebot de croisière devant le bassin de Saint-Marc, à Venise" src="../medias/05-territoire-touristique/venise-paquebot.jpg" /><figcaption><span class="figure-legende">Un paquebot de croisière devant le bassin de Saint-Marc, à Venise</span><details class="credit"><summary>Source</summary><span>Wolfgang Moroder, Paquebot passant devant le bassin de Saint-Marc (2015), repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-5-venise-italie" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure></div>
 <aside class="encadre encadre--questions">
 <p class="encadre__titre">Questions</p>
 <ol>
@@ -2018,7 +2082,7 @@ lui sert d'argument de promotion.</p>
 de citer longtemps les distinctions qu'elle a reçues.</p>
 </aside>
 <h3 id="les-attraits-touristiques">Les attraits touristiques</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le rocher Percé, emblème de la Gaspésie" src="../medias/05-territoire-touristique/rocher-perce.jpg" /><figcaption><span class="figure-legende">Le rocher Percé, emblème de la Gaspésie</span><details class="credit"><summary>Source</summary><span>Dennis Jarvis, Rocher Perce (2010), repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-6-perce-quebec-canada" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:1.506"><img loading="lazy" decoding="async" alt="Le rocher Percé, emblème de la Gaspésie" src="../medias/05-territoire-touristique/rocher-perce.jpg" /><figcaption><span class="figure-legende">Le rocher Percé, emblème de la Gaspésie</span><details class="credit"><summary>Source</summary><span>Dennis Jarvis, Rocher Perce (2010), repris dans le dossier du RECIT, <a href="https://documents.recitus.qc.ca/1er-cyle/document/document-6-perce-quebec-canada" rel="noopener" target="_blank">Service national du RECIT, univers social</a>. Licence&nbsp;: Creative Commons BY-SA.</span></details></figcaption></figure>
 <h4 id="le-rocher-perce">Le rocher Percé</h4>
 <p>Le rocher Percé est un monolithe de calcaire situé à environ 750 kilomètres à
 l'est de Québec, près de la ville qui porte son nom. Il mesure 433 mètres de
@@ -2156,7 +2220,7 @@ résidents permanents, ne suffisent plus en haute saison.</p>
 </ol>
 </aside>
 <h2 id="lile-de-france">L'Île-de-France</h2>
-<figure class="illustration illustration--carte"><img loading="lazy" decoding="async" alt="La région Île-de-France et ses départements" src="../medias/05-territoire-touristique/carte-idf.gif" /><figcaption><span class="figure-legende">La région Île-de-France et ses départements</span></figcaption></figure>
+<figure class="illustration illustration--carte" style="--r:0.95"><img loading="lazy" decoding="async" alt="La région Île-de-France et ses départements" src="../medias/05-territoire-touristique/carte-idf.gif" /><figcaption><span class="figure-legende">La région Île-de-France et ses départements</span></figcaption></figure>
 <p>L'Île-de-France est la région française où se trouve Paris. Située au nord du
 pays, elle couvre 12 012 kilomètres carrés de terres fertiles et de relief plat,
 et compte environ 12 millions d'habitants, appelés les Franciliens. Son nom
@@ -2271,9 +2335,9 @@ et d'aqueducs à l'échelle de toute la région.</p>
 <figcaption>Les jardins de Versailles</figcaption>
 </figure></div>
 
-<div class="galerie"><figure class="illustration illustration--petit"><img loading="lazy" decoding="async" alt="La tour Eiffel, vue du Champ-de-Mars" src="../medias/05-territoire-touristique/tour-eiffel.jpg" /><figcaption><span class="figure-legende">La tour Eiffel, vue du Champ-de-Mars</span><details class="credit"><summary>Source</summary><span>Benh LIEU SONG, Tour Eiffel Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="L'Arc de triomphe de l'Étoile" src="../medias/05-territoire-touristique/arc-triomphe.jpg" /><figcaption><span class="figure-legende">L'Arc de triomphe de l'Étoile</span><details class="credit"><summary>Source</summary><span>Jiuguang Wang, Arc de Triomphe, Paris 21 October 2010, <a href="https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Paris_21_October_2010.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="La cathédrale Notre-Dame de Paris" src="../medias/05-territoire-touristique/notre-dame.jpg" /><figcaption><span class="figure-legende">La cathédrale Notre-Dame de Paris</span><details class="credit"><summary>Source</summary><span>Dietmar Rabich, Paris, Notre Dame -- 2014 -- 1458-65, <a href="https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1458-65.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Le château de Versailles" src="../medias/05-territoire-touristique/versailles.jpg" /><figcaption><span class="figure-legende">Le château de Versailles</span><details class="credit"><summary>Source</summary><span>Marc Vassal, Versailles chateau, <a href="https://commons.wikimedia.org/wiki/File:Versailles_chateau.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure></div>
+<div class="galerie"><figure class="illustration illustration--petit" style="--r:0.54"><img loading="lazy" decoding="async" alt="La tour Eiffel, vue du Champ-de-Mars" src="../medias/05-territoire-touristique/tour-eiffel.jpg" /><figcaption><span class="figure-legende">La tour Eiffel, vue du Champ-de-Mars</span><details class="credit"><summary>Source</summary><span>Benh LIEU SONG, Tour Eiffel Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Domaine public.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.323"><img loading="lazy" decoding="async" alt="L'Arc de triomphe de l'Étoile" src="../medias/05-territoire-touristique/arc-triomphe.jpg" /><figcaption><span class="figure-legende">L'Arc de triomphe de l'Étoile</span><details class="credit"><summary>Source</summary><span>Jiuguang Wang, Arc de Triomphe, Paris 21 October 2010, <a href="https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Paris_21_October_2010.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 2.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant illustration--panorama" style="--r:5.926"><img loading="lazy" decoding="async" alt="La cathédrale Notre-Dame de Paris" src="../medias/05-territoire-touristique/notre-dame.jpg" /><figcaption><span class="figure-legende">La cathédrale Notre-Dame de Paris</span><details class="credit"><summary>Source</summary><span>Dietmar Rabich, Paris, Notre Dame -- 2014 -- 1458-65, <a href="https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1458-65.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure><figure class="illustration illustration--flottant" style="--r:1.505"><img loading="lazy" decoding="async" alt="Le château de Versailles" src="../medias/05-territoire-touristique/versailles.jpg" /><figcaption><span class="figure-legende">Le château de Versailles</span><details class="credit"><summary>Source</summary><span>Marc Vassal, Versailles chateau, <a href="https://commons.wikimedia.org/wiki/File:Versailles_chateau.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 3.0.</span></details></figcaption></figure></div>
 <h3 id="se-deplacer-en-ile-de-france">Se déplacer en Île-de-France</h3>
-<figure class="illustration illustration--flottant"><img loading="lazy" decoding="async" alt="Un TGV en gare de Lyon, à Paris" src="../medias/05-territoire-touristique/tgv-gare-lyon.jpg" /><figcaption><span class="figure-legende">Un TGV en gare de Lyon, à Paris</span><details class="credit"><summary>Source</summary><span>Chabe01, TGV Lyria Gare Lyon Paris 1, <a href="https://commons.wikimedia.org/wiki/File:TGV_Lyria_Gare_Lyon_Paris_1.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
+<figure class="illustration illustration--flottant" style="--r:0.667"><img loading="lazy" decoding="async" alt="Un TGV en gare de Lyon, à Paris" src="../medias/05-territoire-touristique/tgv-gare-lyon.jpg" /><figcaption><span class="figure-legende">Un TGV en gare de Lyon, à Paris</span><details class="credit"><summary>Source</summary><span>Chabe01, TGV Lyria Gare Lyon Paris 1, <a href="https://commons.wikimedia.org/wiki/File:TGV_Lyria_Gare_Lyon_Paris_1.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>. Licence&nbsp;: Creative Commons BY-SA 4.0.</span></details></figcaption></figure>
 <p>L'Île-de-France dispose d'un vaste réseau de transport en commun géré par
 Île-de-France Mobilités : le métro, le RER, le Transilien, le tramway,
 l'autobus et, depuis 2025, un téléphérique urbain. L'ensemble compte plus de

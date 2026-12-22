@@ -21,12 +21,19 @@
     });
   }
 
-  // La frise reste repliée pour laisser la place au contenu.
-  var frise = document.querySelector(".frise__bascule");
-  if (frise) {
-    frise.addEventListener("click", function () {
-      var ouvert = frise.getAttribute("aria-expanded") === "true";
-      frise.setAttribute("aria-expanded", String(!ouvert));
+  // Le parcours (les autres réalités sociales ou territoires) est caché
+  // d'emblée. Le bouton de l'en-tête l'ouvre et le referme, Échap le referme.
+  var parcours = document.getElementById("parcours");
+  var boutonParcours = document.querySelector(".declencheur--parcours");
+  if (parcours && boutonParcours) {
+    var poserParcours = function (ouvrir) {
+      parcours.hidden = !ouvrir;
+      boutonParcours.setAttribute("aria-expanded", String(ouvrir));
+    };
+    boutonParcours.addEventListener("click", function () { poserParcours(parcours.hidden); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || parcours.hidden || corps.dataset.classe === "on" || !parcours.contains(document.activeElement) && document.activeElement !== boutonParcours) return;
+      poserParcours(false); boutonParcours.focus();
     });
   }
 
@@ -68,6 +75,30 @@
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && tiroirOuvert()) { poserTiroir(false); sommaire.focus(); }
+    });
+  }
+
+  // La section en cours de lecture se marque dans le sommaire.
+  var reperes = {};
+  Array.prototype.forEach.call(document.querySelectorAll(".sommaire ol a"), function (a) {
+    var id = decodeURIComponent(a.getAttribute("href").slice(1));
+    (reperes[id] = reperes[id] || []).push(a);
+  });
+  if ("IntersectionObserver" in window) {
+    var veille = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(reperes).forEach(function (id) {
+          reperes[id].forEach(function (a) {
+            if (id !== en.target.id) a.removeAttribute("aria-current");
+            else a.setAttribute("aria-current", "true");
+          });
+        });
+      });
+    }, { rootMargin: "-12% 0px -72% 0px" });
+    Object.keys(reperes).forEach(function (id) {
+      var t = document.getElementById(id);
+      if (t) veille.observe(t);
     });
   }
 
@@ -257,7 +288,8 @@
       bouton.setAttribute("aria-pressed", String(actif));
       bouton.querySelector(".plein-ecran__texte").textContent = actif ? "Quitter le plein écran" : "Plein écran";
     }
-    if (document.querySelector(".est-plein-ecran")) { corps.dataset.pleinEcran = "on"; } else { delete corps.dataset.pleinEcran; }
+    if (actif) { bloc.classList.remove("est-ajuste"); } else { window.setTimeout(ajusterInterfaces, 0); }
+    if (actif) { corps.dataset.pleinEcran = "on"; } else { delete corps.dataset.pleinEcran; }
   }
   function simulerPlein(bloc) {
     pleinSimule = bloc;
@@ -281,11 +313,32 @@
     }
     simulerPlein(bloc);
   }
+  /* ----------------------------------------------- interfaces ajustées
+     Une interface plus haute que l'écran prend, dans la page même, la
+     disposition qu'elle a déjà en plein écran : la carte d'un côté, ses textes
+     de l'autre, le tout visible d'un coup. Les petits écrans gardent la
+     disposition d'origine. */
+  function ajusterInterfaces() {
+    var haut = window.innerHeight - (bandeau ? bandeau.offsetHeight : 0) - 24;
+    var large = window.innerWidth >= 1100 && haut >= 560;
+    racine.style.setProperty("--cadre", haut + "px");
+    Array.prototype.forEach.call(document.querySelectorAll(".texte section[id]"), function (bloc) {
+      if (!bloc.querySelector(".plein-ecran")) return;
+      if (bloc === pleinSimule || (pleinApi && pleinApi.actif() === bloc)) return;
+      bloc.classList.remove("est-ajuste", "est-plein-ecran");
+      if (!large || bloc.offsetHeight <= haut) return;
+      bloc.classList.add("est-ajuste", "est-plein-ecran");
+      // Celles qui n'ont pas de disposition propre au plein écran resteraient
+      // coupées : elles reprennent leur hauteur naturelle.
+      if (bloc.scrollHeight > bloc.clientHeight + 4) bloc.classList.remove("est-ajuste", "est-plein-ecran");
+    });
+  }
+
   if (pleinApi) {
     document.addEventListener(pleinApi.evenement, function () {
       var actif = pleinApi.actif();
       Array.prototype.forEach.call(document.querySelectorAll(".est-plein-ecran"), function (b) {
-        if (b !== actif && b !== pleinSimule) marquerPlein(b, false);
+        if (b !== actif && b !== pleinSimule && b.querySelector(".plein-ecran[aria-pressed=\"true\"]")) marquerPlein(b, false);
       });
       if (actif && actif.querySelector(".plein-ecran")) marquerPlein(actif, true);
     });
@@ -332,6 +385,89 @@
       '<span class="plein-ecran__texte">Plein écran</span>';
     parent.appendChild(bouton);
     bouton.addEventListener("click", function () { basculerPlein(bloc); });
+  });
+
+  /* --------------------------------------------------- vides à côté des images
+     Une image plus haute que son texte laisse un trou sous le paragraphe. Dans
+     l'ordre : l'encadré suivant remonte à côté si cela réduit le vide, sinon la
+     légende passe à côté de l'image, puis l'image rapetisse un peu. */
+  function equilibrerImages() {
+    var texte = document.querySelector(".texte");
+    if (!texte) return;
+    texte.querySelectorAll(".a-cote").forEach(function (e) { e.classList.remove("a-cote"); });
+    var figures = Array.prototype.filter.call(texte.children, function (e) { return e.matches("figure.illustration"); });
+    figures.forEach(function (f) { f.classList.remove("legende-cote"); f.style.removeProperty("--h"); });
+    if (window.innerWidth < 1000 || corps.dataset.classe === "on") return;
+    var rem = parseFloat(getComputedStyle(racine).fontSize);
+    function flotte(e) { return getComputedStyle(e).float !== "none"; }
+    // Le bas du texte qui accompagne l'image, et le premier élément qui passe dessous.
+    function mesurer(f) {
+      var b = f.getBoundingClientRect(), bas = b.top, largeur = 0, e = f.nextElementSibling;
+      while (e) {
+        var s = getComputedStyle(e);
+        if (s.float === "none" && e.offsetHeight) {
+          if (s.clear !== "none") break;
+          var c = e.getBoundingClientRect();
+          bas = Math.max(bas, c.bottom);
+        }
+        e = e.nextElementSibling;
+      }
+      largeur = texte.clientWidth - b.width;
+      return { suivant: e, vide: b.bottom - bas, largeur: largeur, figure: b.width };
+    }
+    function perte(m) { return m.vide > 0 ? m.vide * m.largeur : -m.vide * m.figure; }
+    figures.forEach(function (f) {
+      if (!flotte(f)) return;
+      var m = mesurer(f), n = m.suivant;
+      if (m.vide < 45) return;
+      var remonte = n && n.matches(".encadre, .cartes, .colonnage, h3");
+      if (remonte && n.tagName === "H3") {
+        // Un sous-titre ne remonte que s'il n'amène ni image ni interface.
+        for (var e = n.nextElementSibling; e && !/^H[23]$/.test(e.tagName); e = e.nextElementSibling) {
+          if (!e.matches("p, ul, ol, .encadre")) { remonte = false; break; }
+        }
+      }
+      if (remonte) {
+        var avant = perte(m);
+        n.classList.add("a-cote");
+        var apres = mesurer(f);
+        if (perte(apres) > avant * .6) n.classList.remove("a-cote"); else { m = apres; }
+      }
+      if (m.vide < 45) return;
+      f.classList.add("legende-cote");
+      var d = mesurer(f);
+      if (d.vide >= m.vide - 20 || d.largeur < 34 * rem) f.classList.remove("legende-cote"); else m = d;
+      if (m.vide < 30) return;
+      var h = f.querySelector("img").offsetHeight;
+      f.style.setProperty("--h", Math.round(Math.max(h * .72, h - m.vide)) + "px");
+    });
+  }
+  /* Les schémas dessinés avec une marge vide en haut ou en bas sont recadrés
+     sur leur contenu. La largeur ne bouge pas, donc le texte garde sa taille. */
+  document.querySelectorAll(".texte .schema svg[viewBox]").forEach(function (svg) {
+    if (!svg.getBBox) return;
+    var v = svg.getAttribute("viewBox").trim().split(/[\s,]+/).map(Number), b = svg.getBBox();
+    if (v.length !== 4 || !b.height) return;
+    var haut = Math.max(v[1], b.y - 14), bas = Math.min(v[1] + v[3], b.y + b.height + 14);
+    if (v[3] - (bas - haut) > 12) svg.setAttribute("viewBox", [v[0], haut, v[2], bas - haut].join(" "));
+  });
+  equilibrerImages();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equilibrerImages);
+  if (window.MutationObserver) {
+    new MutationObserver(equilibrerImages).observe(corps, { attributes: true, attributeFilter: ["data-classe"] });
+  }
+
+  /* Dans la page, la molette fait toujours défiler la page. Pour zoomer sur une
+     carte ajustée : Ctrl + molette, les boutons, ou le vrai plein écran. */
+  document.addEventListener("wheel", function (e) {
+    var bloc = e.target.closest && e.target.closest(".est-ajuste");
+    if (bloc && !e.ctrlKey && !e.metaKey) e.stopPropagation();
+  }, { capture: true, passive: true });
+  ajusterInterfaces();
+  var attente = null;
+  window.addEventListener("resize", function () {
+    window.clearTimeout(attente);
+    attente = window.setTimeout(function () { ajusterInterfaces(); equilibrerImages(); }, 180);
   });
 
   /* ---------------------------------------------------------- visionneuse */
