@@ -206,7 +206,7 @@ chacune avec une vue aérienne actuelle prise à peu près sous le même angle.
 
 Le mot démocratie signifie le pouvoir, krâtos, au peuple, dêmos. Inventée par
 les Athéniens en même temps que le régime politique qui porte ce nom, elle
-apparaît en -507, lorsque la cité d'Athènes renverse la tyrannie. À l'époque,
+apparaît vers -507, lorsque la cité d'Athènes renverse la tyrannie. À l'époque,
 la démocratie signifie donc le pouvoir du peuple, qui doit assurer l'intérêt
 général. C'est aussi la possibilité pour tous les citoyens de participer aux
 différentes institutions de la cité.

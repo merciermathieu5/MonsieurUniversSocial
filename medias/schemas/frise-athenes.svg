@@ -1,5 +1,5 @@
 <svg viewBox="0 0 1100 390" xmlns="http://www.w3.org/2000/svg" role="img"
-     aria-label="Ligne du temps de la fondation d'Athènes à la naissance de la démocratie en -507">
+     aria-label="Ligne du temps de la fondation d'Athènes à la naissance de la démocratie vers -507">
   <style>
     .fa-t { font-family: Archivo, sans-serif; }
     .fa-e { font-size: 13.5px; fill: var(--encre); }
@@ -27,7 +27,7 @@
   <text class="fa-t fa-e" x="688.0" y="295" text-anchor="middle">pouvoir des aristocrates.</text>
   <circle cx="688.0" cy="190" r="6.5" fill="var(--bloc)" stroke="var(--surface)" stroke-width="2"/>
   <line x1="949.0" y1="198" x2="949.0" y2="216" stroke="var(--schema-accent)" stroke-width="2.5"/>
-  <text class="fa-t fa-d" x="949.0" y="236" text-anchor="middle">-507</text>
+  <text class="fa-t fa-d" x="949.0" y="236" text-anchor="middle">Vers -507</text>
   <text class="fa-t fa-e" x="949.0" y="257" text-anchor="middle">Clisthène réforme les institutions :</text>
   <text class="fa-t fa-e" x="949.0" y="276" text-anchor="middle">la démocratie naît. Tous les citoyens</text>
   <text class="fa-t fa-e" x="949.0" y="295" text-anchor="middle">deviennent égaux devant la loi.</text>
