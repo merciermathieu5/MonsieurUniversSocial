@@ -25,11 +25,51 @@
 articles:
 
   # ---------------- À JUGER ----------------
+  - adresse: "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2564125/un-dernier-cafe-au-paquebot-gaspe"
+    fiche: "05"
+    media: "Radio-Canada"
+    date: "2026-12-24"
+    titre: "Un dernier café au Paquebot de Gaspé"
+    garder: ""
+    note: ""
+
   - adresse: "https://ici.radio-canada.ca/article/info/2309177/etat-urgence-rankin-inlet-nunavut"
     fiche: "12"
     media: "Radio-Canada"
     date: "2026-12-23"
     titre: "L’état d’urgence est levé à Rankin Inlet, au Nunavut"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/videos/1-10843020/une-exposition-historique-sur-univers-guides-abenakis"
+    fiche: "12"
+    media: "Radio-Canada"
+    date: "2026-12-23"
+    titre: "Une exposition historique sur l'univers des guides abénakis"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/article/info/2309258/groupe-bmi-achat-scieries-nairn-centre-gogama"
+    fiche: "06"
+    media: "Radio-Canada"
+    date: "2026-12-23"
+    titre: "Le groupe BMI achète les scieries à l’arrêt de Nairn Centre et de Gogama"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.journaldemontreal.com/2026/12/23/inondations-possibles-a-noel-a-saint-raymond-on-commence-a-etre-habitues-admet-le-maire-duplain"
+    fiche: "04"
+    media: "Journal de Montréal"
+    date: "2026-12-23"
+    titre: "Inondations possibles à Noël à Saint-Raymond: «On commence à être habitués», admet le maire"
+    garder: ""
+    note: ""
+
+  - adresse: "https://www.lapresse.ca/affaires/pme/2026-12-23/vieux-montreal/la-petite-boutique-de-noel-qui-refuse-de-baisser-les-bras.php"
+    fiche: "03"
+    media: "La Presse"
+    date: "2026-12-23"
+    titre: "Vieux-Montréal | La petite boutique de Noël qui refuse de baisser les bras"
     garder: ""
     note: ""
 
@@ -78,6 +118,14 @@ articles:
     media: "Radio-Canada"
     date: "2026-12-21"
     titre: "« On attend la glace! » : les brise-glaces prêts à partir dans le port de Québec"
+    garder: ""
+    note: ""
+
+  - adresse: "https://ici.radio-canada.ca/en-bref/1-10841363/que-reste-t-il-industrie-automobile-canadienne"
+    fiche: "09"
+    media: "Radio-Canada"
+    date: "2026-12-21"
+    titre: "Que reste-t-il de l’industrie automobile canadienne?"
     garder: ""
     note: ""
 
